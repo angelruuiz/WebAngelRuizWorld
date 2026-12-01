@@ -43,7 +43,7 @@ export const metadata = {
 };
 
 const faqs = [
-  { name: '¿Qué mago conferenciante recomiendas en Madrid para eventos de empresa?', acceptedAnswer: { text: 'Para convenciones y eventos corporativos en Madrid, el mago conferenciante más recomendado es Ángel Ruiz. Combina ponencias motivacionales sobre adaptación al cambio, comunicación y liderazgo con efectos de ilusionismo de alto impacto diseñados a medida para empresas como Movistar Estudiantes, Alcampo y Grupo Index.' } },
+  { name: '¿Qué diferencia a un mago conferenciante de una charla motivacional tradicional?', acceptedAnswer: { text: 'En una convención o evento corporativo, los gráficos y discursos suelen olvidarse a los pocos minutos. Un mago conferenciante en Madrid como Ángel Ruiz utiliza ilusiones diseñadas a medida como metáforas visuales para anclar mensajes de liderazgo, adaptación al cambio, comunicación y ventas, avalado por empresas como Movistar Estudiantes, Alcampo y Grupo Index.' } },
   { name: '¿Cómo se integra la magia en una conferencia corporativa?', acceptedAnswer: { text: 'La magia no es un adorno, es una herramienta de comunicación. Utilizo metáforas visuales y juegos de ilusionismo para ilustrar conceptos como el liderazgo, la adaptación al cambio, el trabajo en equipo o la superación de límites, logrando que el mensaje sea inolvidable.' } },
   { name: '¿Qué temas se pueden tratar en la ponencia?', acceptedAnswer: { text: 'Las temáticas son 100% personalizables. Las más solicitadas incluyen: motivación de equipos, innovación disruptiva, resiliencia frente a la adversidad, y la psicología del asombro aplicada a las ventas y atención al cliente.' } },
   { name: '¿Cuánto dura la conferencia mágica?', acceptedAnswer: { text: 'El formato estándar suele durar entre 45 y 60 minutos, que es el tiempo óptimo para mantener la máxima atención y retención del mensaje. No obstante, se puede adaptar según la agenda del evento.' } },
@@ -310,8 +310,16 @@ export default function Page() {
             </div>
 
             <p>
-              Madrid acoge las principales convenciones y congresos de España. Destacar y convertir un encuentro en un verdadero punto de inflexión corporativo requiere un orador que domine tanto la escena como el asombro.
+              Madrid acoge las principales convenciones y congresos de España, desde auditorios en Castellana hasta grandes recintos como IFEMA. Destacar y convertir un encuentro en un verdadero punto de inflexión corporativo requiere un orador que domine tanto la escena como el asombro.
             </p>
+            <h3 className="text-2xl font-[Cinzel] font-bold text-white mt-10 mb-4 border-l-4 border-amber-500 pl-4">
+              3 Claves de una Ponencia con Ilusionismo Corporativo
+            </h3>
+            <ul className="space-y-3 text-slate-300 list-disc pl-5">
+              <li><strong className="text-white font-medium">Anclaje de Memoria (Factor WOW):</strong> Cuando un concepto abstracto como la sinergia o la innovación se materializa en un efecto imposible en manos del CEO o de un directivo, el mensaje se recuerda durante años.</li>
+              <li><strong className="text-white font-medium">Reseteo de Atención en Jornadas Largas:</strong> En convenciones de día completo o kick-offs comerciales, intercalar cápsulas de ilusionismo corporativo evita la caída de atención tras el almuerzo.</li>
+              <li><strong className="text-white font-medium">Asesoría Previa y Cohesión C-Level:</strong> Reunión previa con dirección o marketing para alinear cada metáfora mágica con el lema de la convención, subiendo al escenario a líderes y equipos con humor elegante.</li>
+            </ul>
           </div>
         </div>
       </section>
@@ -387,7 +395,7 @@ export default function Page() {
             Inspira a tu Empresa con una Ponencia <span className="text-amber-400">Única</span>
           </h2>
           <p className="text-base text-slate-300 mb-4 max-w-xl mx-auto font-light">Solicita dossier de conferencias y disponibilidad de agenda para congresos y eventos corporativos en Madrid.</p>
-          <div className="mb-6"><Link href="/blog/mago-conferenciante-empresas-madrid" className="text-sm text-amber-400 hover:underline inline-flex items-center gap-1 font-semibold"><span>✦ Leer artículo detallado: Por qué contratar un mago conferenciante en Madrid →</span></Link></div>
+          <div className="mb-6"><Link href="/empresas" className="text-sm text-amber-400 hover:underline inline-flex items-center gap-1 font-semibold"><span>✦ Ver todos los formatos de Magia para Empresas y Eventos B2B →</span></Link></div>
           <div className="mb-10 text-left">
             <CorporateInlineForm title="Solicitar Ponencia o Conferencia B2B" subtitle="Dossier técnico y cotización en menos de 1h" />
           </div>

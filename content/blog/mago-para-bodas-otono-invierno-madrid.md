@@ -75,7 +75,7 @@ Para conocer tarifas completas, formatos y disponibilidad, consulta nuestra [gu�
 
 ### 💍 Más artículos de inspiración para tu boda
 
-- [Mago para Bodas en Madrid: Preguntas Frecuentes y Guía](/blog/mago-para-bodas-madrid-faq)
+- [Mago para Bodas en Madrid: Preguntas Frecuentes y Guía](/particulares/bodas)
 - [¿Cuánto Cuesta un Mago para una Boda en Madrid?](/blog/cuanto-cuesta-mago-boda-madrid)
 - [Animación para el Cóctel de Boda en Madrid: Ideas Originales](/blog/animacion-coctel-boda-madrid-ideas)
 - [Mejores Fincas de Bodas en Madrid con Magia](/blog/mejores-fincas-bodas-madrid-magia)

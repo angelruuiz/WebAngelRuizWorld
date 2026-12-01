@@ -1,5 +1,6 @@
 import dynamic from 'next/dynamic';
 import Image from 'next/image';
+import Link from 'next/link';
 import FAQItem from '@/components/FAQItem';
 import NavFooterClient from '@/components/NavFooterClient';
 import Breadcrumbs from '@/components/Breadcrumbs';
@@ -13,22 +14,22 @@ const FadeIn = ({ children, className = "" }) => (
 );
 
 export const metadata = {
-    title: { absolute: 'Mago para Bodas en Madrid: Cero Clichés, Asombro en el Cóctel' },
-    description: '¿Fotos eternas? Tus invitados no mirarán el reloj. Magia de cerca elegante a 20 cm que rompe el hielo y une a todos en tu boda en Madrid. Mira los vídeos.',
+    title: { absolute: 'Mago para Bodas en Madrid | Magia de Cerca en Cóctel · Ángel Ruiz' },
+    description: 'Mago profesional para bodas en Madrid y la Sierra. Magia de cerca elegante en cóctel y banquete (450€–650€) sin agencias. +60 reseñas 5★. Consulta tu fecha.',
     keywords: ['mago para bodas', 'mago para bodas madrid', 'mago bodas madrid', 'contratar mago boda madrid', 'mago coctel boda madrid', 'ilusionista bodas madrid', 'mago para bodas precio madrid', 'mago boda noroeste madrid', 'entretenimiento bodas madrid', 'mago para mi boda madrid'],
     alternates: {
         canonical: 'https://angelruiz.world/particulares/bodas',
     },
     openGraph: {
         url: 'https://angelruiz.world/particulares/bodas',
-        title: 'Mago para Bodas en Madrid: Cero Clichés, Asombro en el Cóctel',
-        description: '¿Fotos eternas? Tus invitados no mirarán el reloj. Magia de cerca elegante a 20 cm que rompe el hielo y une a todos en tu boda en Madrid. Mira los vídeos.',
+        title: 'Mago para Bodas en Madrid | Magia de Cerca en Cóctel · Ángel Ruiz',
+        description: 'Mago profesional para bodas en Madrid y la Sierra. Magia de cerca elegante en cóctel y banquete (450€–650€) sin agencias. Consulta tu fecha.',
         images: [{ url: '/images/boda-magia-madrid.webp', width: 1200, height: 630 }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Mago para Bodas en Madrid: Cero Clichés, Asombro en el Cóctel',
-        description: '¿Fotos eternas? Tus invitados no mirarán el reloj. Magia de cerca elegante a 20 cm que rompe el hielo y une a todos en tu boda en Madrid. Mira los vídeos.',
+        title: 'Mago para Bodas en Madrid | Magia de Cerca en Cóctel · Ángel Ruiz',
+        description: 'Magia de cerca elegante para el cóctel y banquete de tu boda en Madrid. Trato directo sin agencias.',
         images: ['/images/boda-magia-madrid.webp'],
     },
 };
@@ -553,18 +554,29 @@ export default function BodasDetailPage() {
                                 </p>
                             </div>
 
+                            {/* Fincas y Zonas de Bodas en Madrid */}
+                            <div className="space-y-6">
+                                <h3 className="text-2xl md:text-3xl font-[Cinzel] text-white">Fincas y Espacios para Bodas en Madrid y la Sierra</h3>
+                                <p className="text-slate-300 font-light text-base leading-relaxed text-justify">
+                                    Cada finca y hotel tiene su propio ritmo y acústica. Por eso trabajo habitualmente coordinado con wedding planners, maîtres y responsables de finca en <strong className="text-white font-normal">Madrid capital</strong> (palacetes y hoteles del centro, Salamanca y El Pardo), el <strong className="text-white font-normal">noroeste de Madrid</strong> (<Link href="/mago-torrelodones" className="text-[#d4a853] hover:underline">Torrelodones</Link>, <Link href="/mago-las-rozas" className="text-[#d4a853] hover:underline">Las Rozas</Link>, <Link href="/mago-pozuelo" className="text-[#d4a853] hover:underline">Pozuelo</Link>, <Link href="/mago-majadahonda" className="text-[#d4a853] hover:underline">Majadahonda</Link>, <Link href="/mago-boadilla" className="text-[#d4a853] hover:underline">Boadilla</Link>) y las fincas de la <Link href="/mago-sierra-madrid" className="text-[#d4a853] hover:underline">Sierra de Madrid</Link> (<Link href="/mago-el-escorial" className="text-[#d4a853] hover:underline">El Escorial</Link>, <Link href="/mago-galapagar" className="text-[#d4a853] hover:underline">Galapagar</Link>, Guadarrama).
+                                </p>
+                                <p className="text-slate-300 font-light text-base leading-relaxed text-justify">
+                                    Al ser <Link href="/mago-close-up-madrid" className="text-[#d4a853] hover:underline">magia de cerca itinerante</Link>, no necesito escenario ni megafonía que compita con la música del cóctel: me acerco a cada corrillo mientras disfrutáis de la sesión de fotos, y si contratáis cobertura completa, continúo mesa por mesa durante el banquete culminando con un efecto exclusivo para los novios.
+                                </p>
+                            </div>
+
                             {/* Por Qué Elegir a Ángel Ruiz */}
                             <div className="space-y-8">
                                 <h3 className="text-2xl md:text-3xl font-[Cinzel] text-white">¿Por Qué Elegir a Ángel Ruiz como Mago para Tu Boda en Madrid?</h3>
                                 <div className="bg-[#111111]/80 rounded-[2rem] p-10 border border-white/5">
                                     <ul className="space-y-4">
                                         {[
-                                            'Más de 10 años especializado en bodas en Madrid y Sierra',
-                                            '+60 reseñas de 5 estrellas en Google',
+                                            'Más de 12 años especializado en bodas en Madrid y Sierra',
+                                            '+60 reseñas de 5 estrellas verificadas en Google',
                                             'Formado en la Escuela de Dani DaOrtiz (cartomagia de autor)',
-                                            'Coordinación directa con wedding planners y fincas',
-                                            'Magia elegante, familiar y no invasiva',
-                                            'Seguro de responsabilidad civil y facturación profesional'
+                                            'Coordinación directa con wedding planners, catering y fincas',
+                                            'Magia elegante, participativa y adaptada a todas las edades',
+                                            'Seguro de responsabilidad civil y facturación oficial sin agencias'
                                         ].map((item, idx) => (
                                             <li key={idx} className="flex items-start gap-3">
                                                 <span className="text-[#d4a853] mt-1">✦</span>
@@ -574,27 +586,21 @@ export default function BodasDetailPage() {
                                     </ul>
                                 </div>
                                 <div className="flex flex-wrap gap-4">
-                                    <a href="/blog/mago-para-bodas-madrid-faq" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
-                                        Preguntas frecuentes sobre magos para bodas →
-                                    </a>
-                                    <a href="/blog/ideas-originales-entretenimiento-bodas-madrid" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
-                                        Ideas de entretenimiento para bodas →
-                                    </a>
-                                    <a href="/blog/como-sorprender-invitados-boda-coctel" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
-                                        Cómo sorprender en el cóctel nupcial →
-                                    </a>
-                                    <a href="/blog/magia-banquete-sobremesa-boda-madrid" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
-                                        Magia en banquete y sobremesa →
-                                    </a>
-                                    <a href="/blog/magia-bodas-sierra-madrid-fincas-coctel" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
-                                        Bodas en fincas de la Sierra →
-                                    </a>
-                                    <a href="/blog/mago-para-bodas-otono-invierno-madrid" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
-                                        Bodas en otoño e invierno →
-                                    </a>
-                                    <a href="/valoraciones" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
+                                    <Link href="/contratar-mago-madrid" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-medium gap-2">
+                                        Tarifas y contratación directa →
+                                    </Link>
+                                    <Link href="/mago-sierra-madrid" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
+                                        Mago para bodas en la Sierra de Madrid →
+                                    </Link>
+                                    <Link href="/blog/cuanto-cuesta-mago-boda-madrid" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
+                                        ¿Cuánto cuesta un mago para bodas? →
+                                    </Link>
+                                    <Link href="/blog/timing-animacion-boda-madrid-coctel-banquete" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
+                                        Cómo encajar la magia en el timing →
+                                    </Link>
+                                    <Link href="/valoraciones" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
                                         Ver todas las valoraciones →
-                                    </a>
+                                    </Link>
                                 </div>
                             </div>
                         </div>

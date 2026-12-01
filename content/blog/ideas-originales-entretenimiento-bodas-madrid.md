@@ -103,8 +103,8 @@ También puedes visitar mi sección de [Magia para Bodas](/particulares/bodas) y
 
 Si te ha parecido interesante, quizás te interese seguir leyendo estos artículos relacionados:
 
-- [Mago para Bodas en Madrid [2026]: Magia y Entretenimiento Inolvidable](/blog/mago-bodas-madrid-entretenimiento)
-- [Mago para Bodas en Madrid: La Guía Definitiva para una Celebración Mágica (2026)](/blog/mago-para-bodas-madrid-faq)
+- [Mago para Bodas en Madrid [2026]: Magia y Entretenimiento Inolvidable](/particulares/bodas)
+- [Mago para Bodas en Madrid: La Guía Definitiva para una Celebración Mágica (2026)](/particulares/bodas)
 - [¿Cuánto Cuesta un Mago para Bodas en Madrid? [Precios 2026]](/blog/cuanto-cuesta-mago-boda-madrid)
 - [Mejores Fincas para Bodas en Madrid donde Sorprender con un Espectáculo (2026)](/blog/mejores-fincas-bodas-madrid-magia)
 

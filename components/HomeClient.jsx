@@ -86,13 +86,15 @@ const HeroClient = ({ onOpenVideo, onOpenContact }) => {
             <div className="px-4 sm:px-8 md:px-12 lg:px-16 xl:px-20 relative z-10 w-full max-w-7xl mx-auto">
                 <div className="max-w-2xl lg:max-w-xl xl:max-w-2xl flex flex-col items-start text-left">
                     {/* Semantic H1 for SEO + Instant LCP Paint */}
-                    <h1 className="font-biro text-5xl sm:text-7xl md:text-8xl xl:text-9xl font-normal mb-2 sm:mb-3 drop-shadow-[0_4px_24px_rgba(0,0,0,0.8)] leading-[1] tracking-tight flex flex-col items-start select-none">
-                        <span className="text-[#d4a853] block">Ángel</span>
-                        <span className="text-white block">Ruiz</span>
+                    <h1 className="flex flex-col items-start mb-3 sm:mb-4 select-none">
+                        <span className="font-biro text-5xl sm:text-7xl md:text-8xl xl:text-9xl font-normal mb-2 sm:mb-3 drop-shadow-[0_4px_24px_rgba(0,0,0,0.8)] leading-[1] tracking-tight flex flex-col items-start">
+                            <span className="text-[#d4a853] block">Ángel</span>
+                            <span className="text-white block">Ruiz</span>
+                        </span>
+                        <span className="text-xs sm:text-sm md:text-base font-normal tracking-[0.2em] uppercase text-amber-300/90 font-sans">
+                            Mago en Madrid · Magia de cerca para Bodas y Empresas
+                        </span>
                     </h1>
-                    <p className="text-xs sm:text-sm md:text-base font-normal tracking-[0.2em] uppercase text-amber-300/90 mb-3 sm:mb-4 font-sans">
-                        Mago en Madrid · Magia de cerca y Cóctel
-                    </p>
                     
                     {/* Propuesta de valor limpia y editorial */}
                     <p className="text-slate-300/90 text-xs sm:text-base md:text-lg leading-relaxed max-w-lg mb-3 sm:mb-4 font-light drop-shadow">

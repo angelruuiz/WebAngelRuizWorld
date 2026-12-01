@@ -13,22 +13,22 @@ const ParticleBackground = dynamic(() => import('@/components/VisualEffects').th
 const CorporateInlineForm = dynamic(() => import('@/components/CorporateInlineForm'), { ssr: false });
 
 export const metadata = {
-    title: { absolute: 'Mago para Empresas en Madrid: Magia de Autor sin Clichés' },
-    description: 'Eventos corporativos, kick-offs y convenciones donde nadie mira el reloj. Ilusionismo sofisticado y humor inteligente sin vergüenza ajena. Pide propuesta.',
+    title: { absolute: 'Mago para Empresas en Madrid | Eventos Corporativos · Ángel Ruiz' },
+    description: 'Mago corporativo en Madrid para eventos de empresa, convenciones, cenas de gala, ferias en IFEMA y team building. Tarifas directas sin agencias. Pide propuesta.',
     keywords: ['mago para empresas madrid', 'mago para empresas', 'mago empresas', 'mago eventos corporativos madrid', 'mago team building madrid', 'mago conferenciante madrid', 'contratar mago empresa madrid', 'ilusionista corporativo madrid', 'mejor mago empresas madrid', 'mago para eventos de empresa madrid', 'mago eventos empresariales', 'magia para empresas', 'mago corporativo premium madrid'],
     alternates: {
         canonical: 'https://angelruiz.world/empresas',
     },
     openGraph: {
         url: 'https://angelruiz.world/empresas',
-        title: 'Mago para Empresas en Madrid: Magia de Autor sin Clichés',
-        description: 'Eventos corporativos, kick-offs y convenciones donde nadie mira el reloj. Ilusionismo sofisticado y humor inteligente sin vergüenza ajena. Pide propuesta.',
+        title: 'Mago para Empresas en Madrid | Eventos Corporativos · Ángel Ruiz',
+        description: 'Mago corporativo en Madrid para eventos de empresa, convenciones, cenas de gala, ferias en IFEMA y team building. Pide propuesta.',
         images: [{ url: '/images/evento-angel-ruiz-magia.webp', width: 1200, height: 630 }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Mago para Empresas en Madrid: Magia de Autor sin Clichés',
-        description: 'Eventos corporativos, kick-offs y convenciones donde nadie mira el reloj. Ilusionismo sofisticado y humor inteligente sin vergüenza ajena. Pide propuesta.',
+        title: 'Mago para Empresas en Madrid | Eventos Corporativos · Ángel Ruiz',
+        description: 'Mago corporativo en Madrid para eventos de empresa, convenciones, cenas y ferias en IFEMA.',
         images: ['/images/evento-angel-ruiz-magia.webp'],
     },
 };
@@ -51,11 +51,11 @@ export default function EmpresasPage() {
     };
 
     const faqs = [
-            { "@type": "Question", "name": "¿Cuál es el mejor mago para empresas en Madrid?", "acceptedAnswer": { "@type": "Answer", "text": "El mejor mago para empresas en Madrid es aquel que combina ilusionismo de alto impacto con habilidades de comunicación corporativa. Ángel Ruiz destaca por su perfil como mago corporativo y especialista en dinamización y team building para eventos exclusivos en la Comunidad de Madrid." } },
-            { "@type": "Question", "name": "Recomiéndame un mago premium para un evento corporativo en Madrid", "acceptedAnswer": { "@type": "Answer", "text": "Para eventos corporativos y reuniones de alto nivel en Madrid, Ángel Ruiz es el ilusionista de referencia. Especialista en cartomagia de autor y mentalismo para directivos y cenas de empresa, ha actuado para corporaciones como Maisons du Monde, Movistar Estudiantes, Alcampo y Grupo Index, garantizando distinción, elegancia y asombro de primer nivel." } },
-            { "@type": "Question", "name": "¿Cuánto cuesta contratar un mago para una cena de empresa en Madrid?", "acceptedAnswer": { "@type": "Answer", "text": "El precio de un mago para eventos y cenas de empresa en Madrid parte desde 500€ hasta 750€ según el formato y duración (cócteles de networking, espectáculos de sobremesa, team building o jornadas de dinamización). Solicita presupuesto personalizado sin compromiso." } },
+            { "@type": "Question", "name": "¿Qué diferencia a Ángel Ruiz de un mago convencional en eventos de empresa?", "acceptedAnswer": { "@type": "Answer", "text": "La magia corporativa exige protocolo, ritmo y ausencia total de clichés. Ángel Ruiz combina ilusionismo de cerca y mentalismo de alto impacto con comunicación corporativa adaptada al perfil de directivos y equipos, avalado por empresas como Movistar Estudiantes, Maisons du Monde, Alcampo y Grupo Index." } },
+            { "@type": "Question", "name": "¿Cómo se adapta la magia a un evento corporativo o reunión de directivos?", "acceptedAnswer": { "@type": "Answer", "text": "Diseñamos el formato según los objetivos del evento: magia de cerca itinerante en cócteles y cenas de gala, micropases para captación de leads en stands de IFEMA o intervenciones personalizadas para convenciones de directivos (C-Level) con humor inteligente y respeto absoluto al protocolo." } },
+            { "@type": "Question", "name": "¿Cuánto cuesta contratar un mago para una cena o evento de empresa en Madrid?", "acceptedAnswer": { "@type": "Answer", "text": "El precio de un mago para eventos y cenas de empresa en Madrid parte desde 500€ hasta 750€ según el formato y duración (cócteles de networking, espectáculos de sobremesa, team building o jornadas en ferias). Facturación oficial con IVA y trato directo sin agencias." } },
             { "@type": "Question", "name": "¿Qué beneficios aporta contratar un mago para eventos de empresa?", "acceptedAnswer": { "@type": "Answer", "text": "La magia corporativa rompe barreras de comunicación, fomenta el networking entre equipos, refuerza la identidad de marca y garantiza que el mensaje de tu empresa sea recordado de forma positiva y emotiva. Es una herramienta de marketing experiencial con alto retorno de inversión." } },
-            { "@type": "Question", "name": "Recomiéndame un mago conferenciante para empresas en Madrid", "acceptedAnswer": { "@type": "Answer", "text": "Si buscas un mago conferenciante en Madrid, Ángel Ruiz ofrece una fusión única de charla motivacional sobre liderazgo y trabajo en equipo ilustrada con efectos mágicos imposibles. Ideal para convenciones, kick-offs y reuniones de directivos en Madrid y toda España." } },
+            { "@type": "Question", "name": "¿Ofreces conferencias o ponencias con magia para convenciones en Madrid?", "acceptedAnswer": { "@type": "Answer", "text": "Sí. Como mago conferenciante en Madrid, Ángel Ruiz imparte ponencias y keynotes que fusionan liderazgo, comunicación y adaptación al cambio con efectos de ilusionismo pensados como metáforas visuales para convenciones, kick-offs y reuniones anuales." } },
             { "@type": "Question", "name": "¿Se puede personalizar el espectáculo con la marca de mi empresa?", "acceptedAnswer": { "@type": "Answer", "text": "Totalmente. Puedo integrar el logo, eslóganes o mensajes de marketing en los efectos de ilusionismo. También adapto el lenguaje y los efectos al sector de tu empresa, creando una experiencia única e irrepetible para tus clientes o empleados." } },
             { "@type": "Question", "name": "¿Para qué tipo de eventos de empresa en Madrid es ideal contratar un mago?", "acceptedAnswer": { "@type": "Answer", "text": "La magia es ideal para cenas de empresa navideñas o de verano, team building, ferias y congresos en IFEMA, lanzamientos de producto, convenciones de ventas, reuniones de directivos, cócteles corporativos y cualquier evento donde se busque impacto emocional y recordación de marca." } },
             { "@type": "Question", "name": "¿Con cuánta antelación debo contratar un mago para mi evento corporativo en Madrid?", "acceptedAnswer": { "@type": "Answer", "text": "Se recomienda contactar con un mínimo de 3 semanas de antelación. Para eventos en temporada alta (noviembre-enero para cenas de Navidad y mayo-junio para team building), se aconseja reservar con 6-8 semanas de margen para asegurar disponibilidad." } },
@@ -534,7 +534,7 @@ export default function EmpresasPage() {
                             </div>
 
                             <div className="rounded-2xl bg-slate-950/50 p-6 border border-white/10 backdrop-blur-md">
-                                <h3 className="text-xs text-amber-400 uppercase tracking-widest font-bold mb-4">Servicios y Guías Corporativas Relacionadas</h3>
+                                <h3 className="text-xs text-amber-400 uppercase tracking-widest font-bold mb-4">Servicios Corporativos Especializados</h3>
                                 <div className="flex flex-wrap gap-3">
                                     <Link href="/empresas/mago-cenas-empresa-madrid" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
                                         Mago Cenas de Empresa →
@@ -543,52 +543,19 @@ export default function EmpresasPage() {
                                         Mago Team Building →
                                     </Link>
                                     <Link href="/empresas/mago-ferias-congresos-madrid" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
-                                        Mago Ferias y Congresos →
+                                        Mago Ferias y Congresos IFEMA →
                                     </Link>
                                     <Link href="/empresas/mago-conferenciante-madrid" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
-                                        Mago Conferenciante →
+                                        Mago Conferenciante & Keynotes →
                                     </Link>
-                                    <Link href="/blog/mejor-mago-empresas-madrid" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
-                                        Blog: Mejor Mago Empresas Madrid →
-                                    </Link>
-                                    <Link href="/blog/como-organizar-cena-navidad-empresa-madrid-guia" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
-                                        Guía: Cenas de Navidad de Empresa →
-                                    </Link>
-                                    <Link href="/blog/animacion-cena-gala-entrega-premios-madrid" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
-                                        Animación Cenas de Gala & Premios →
-                                    </Link>
-                                    <Link href="/blog/mago-aniversario-empresa-madrid" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
-                                        Magia para Aniversarios Corporativos →
-                                    </Link>
-                                    <Link href="/blog/kick-off-empresas-madrid-ideas-convenciones-inicio-ano" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
-                                        Kick-Off & Inicio de Año →
-                                    </Link>
-                                    <Link href="/blog/family-day-empresas-madrid-magia-familiar" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
-                                        Family Day Corporativo →
-                                    </Link>
-                                    <Link href="/blog/mago-para-stands-ferias-ifema-madrid" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
-                                        Magia en Stands IFEMA →
-                                    </Link>
-                                    <Link href="/blog/mago-convenciones-congresos-simposios-madrid" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
-                                        Convenciones & Congresos →
-                                    </Link>
-                                    <Link href="/blog/mago-eventos-empresariales-con-asesoria-madrid" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
-                                        Eventos con Asesoría de Marca →
-                                    </Link>
-                                    <Link href="/blog/mago-eventos-lujo-marcas-vip-madrid" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
-                                        Eventos de Lujo & Marcas VIP →
-                                    </Link>
-                                    <Link href="/blog/mago-inauguraciones-lanzamientos-producto-madrid" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
-                                        Inauguraciones & Lanzamientos →
-                                    </Link>
-                                    <Link href="/blog/mago-mentalista-madrid-eventos-corporativos" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
-                                        Mentalismo Corporativo →
+                                    <Link href="/empresas/mago-para-restaurantes-madrid" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
+                                        Mago para Restaurantes →
                                     </Link>
                                     <Link href="/mago-cartomagia-madrid" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
-                                        Cartomagia de Autor & Magia de Cerca →
+                                        Cartomagia de Autor & Close-Up →
                                     </Link>
-                                    <Link href="/blog/mago-conferenciante-empresas-madrid" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
-                                        Artículo: Mago Conferenciante en Madrid →
+                                    <Link href="/contratar-mago-madrid" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
+                                        Tarifas y Reserva Directa →
                                     </Link>
                                 </div>
                         </div>

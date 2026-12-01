@@ -3,6 +3,10 @@ import './cv-seo.css'
 
 export const metadata: Metadata = {
   title: { absolute: "David contra Goliat: Mi experimento SEO | FCT DAM — Ángel Ruiz" },
+  robots: {
+    index: false,
+    follow: false,
+  },
   description:
     "Caso de estudio real de SEO técnico y WPO: cómo un estudiante de DAM + ASIR posicionó su web en el competitivo sector de eventos en Madrid sin presupuesto de publicidad.",
   keywords: [

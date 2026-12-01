@@ -132,10 +132,10 @@ Después de cientos de fiestas infantiles, estos son los detalles que marcan la 
 
 Si estás organizando una celebración familiar, estos artículos te interesan:
 
-- [Mago para Comuniones en Madrid: Guía Completa](/blog/mago-comuniones-madrid-guia)
+- [Mago para Comuniones en Madrid: Guía Completa](/particulares/comuniones)
 - [¿Cuánto Cuesta Contratar un [Mago en Madrid](/mago-madrid)? Precios Reales](/blog/cuanto-cuesta-mago-madrid-precios)
-- [Guía Definitiva para Contratar un Mago en Madrid (2026)](/blog/guia-contratar-mago-madrid-2026)
-- [Mago para Despedidas de Soltera en Madrid](/blog/mago-despedidas-soltera-madrid)
+- [Guía Definitiva para Contratar un Mago en Madrid (2026)](/contratar-mago-madrid)
+- [Mago para Despedidas de Soltera en Madrid](/particulares/despedidas-soltera-madrid)
 
 
 ¿Quieres sorprender a tus invitados con una experiencia única de magia y mentalismo? [Pide presupuesto directo sin compromiso](/contratar-mago-madrid) o contacta por WhatsApp para resolver tus dudas al instante.

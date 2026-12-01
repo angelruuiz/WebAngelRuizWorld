@@ -101,11 +101,11 @@ export default function MagoComunionesPage() {
                         <FadeIn className="flex-1 space-y-8" y={40}>
                             <div className="inline-block px-4 py-2 rounded-full border border-[#d4a853]/30 bg-[#d4a853]/5">
                                 <span className="text-[#d4a853] text-xs font-semibold tracking-widest uppercase">
-                                    Primera Comunión
+                                    Primera Comunión · El Día de su Vida
                                 </span>
                             </div>
-                            <h1 className="text-5xl md:text-6xl font-[Cinzel] text-white font-bold leading-[1.1] tracking-tight">
-                                El Día de su <br/><span className="text-[#d4a853] italic font-light">Vida</span>
+                            <h1 className="text-4xl md:text-6xl font-[Cinzel] text-white font-bold leading-[1.1] tracking-tight">
+                                Mago para Comuniones <br/><span className="text-[#d4a853] italic font-light">en Madrid</span>
                             </h1>
                             <p className="text-lg text-slate-300 leading-relaxed font-light">
                                 La Primera Comunión es un hito irrepetible. Convierte su celebración en un evento memorable donde el homenajeado sea el auténtico protagonista y ayudante estrella de la magia. Asegúrate de brindarles un día inolvidable.

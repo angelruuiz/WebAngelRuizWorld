@@ -77,7 +77,7 @@ Un presupuesto de 100€ suele esconder a aficionados sin experiencia que pueden
 > **Presupuestos para eventos destacados:** Si necesitas una estimación exacta de tarifas para la reunión anual de tu departamento o para tu gran día, consulta los formatos y tarifas de [mago para cenas de empresa](/empresas/mago-cenas-empresa-madrid) y [magia para bodas en Madrid](/particulares/bodas).
 
 
-* **Consejos y errores comunes:** Antes de tomar una decisión definitiva, lee nuestra [guía para contratar ilusionista en Madrid sin errores](/blog/guia-contratar-ilusionista-madrid-consejos-errores).
+* **Consejos y errores comunes:** Antes de tomar una decisión definitiva, lee nuestra [guía para contratar ilusionista en Madrid sin errores](/contratar-mago-madrid).
 
 
 * **Tiempos y duración:** Conoce cómo influye la duración en las tarifas leyendo [cuánto dura un show de magia en un evento](/blog/cuanto-dura-show-magia-evento-timing-madrid).

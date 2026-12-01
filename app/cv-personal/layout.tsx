@@ -3,6 +3,10 @@ import "./cv-personal.css";
 
 export const metadata: Metadata = {
   title: { absolute: "Ángel Ruiz García — CV Interactivo | Web, IA & Magia" },
+  robots: {
+    index: false,
+    follow: false,
+  },
   description:
     "Portfolio interactivo y CV personal de Ángel Ruiz García. Desarrollador Web, Administrador de Sistemas (ASIR + DAM) y Cartomago Profesional.",
   keywords: [

@@ -125,7 +125,7 @@ Sí, se emite factura oficial con IVA desglosado para deducción fiscal en la co
 ### Recursos Relacionados para tu Evento de Empresa en Madrid
 
 * [7 Ideas Originales de Animación para Cenas de Empresa en Madrid](/blog/cenas-empresa-originales-madrid-ideas-magia)
-* [Espectáculo y Animación para Cenas de Navidad de Empresa en Madrid](/blog/espectaculo-animacion-cenas-navidad-empresas-madrid)
+* [Espectáculo y Animación para Cenas de Navidad de Empresa en Madrid](/empresas/mago-cenas-empresa-madrid)
 * [Cuánto Cuesta un Mago para Cena de Empresa en Madrid: Presupuestos](/blog/presupuesto-mago-cena-de-empresa-madrid-cuanto-cuesta)
 * [Servicio Oficial de Mago para Cenas de Empresa en Madrid](/empresas/mago-cenas-empresa-madrid)
 

@@ -290,13 +290,13 @@ export default function LocationPageTemplate({ location, allLocations }) {
                                     Cómo coordinar fotos de novios, cóctel y banquete para evitar vacíos y mantener la energía.
                                 </p>
                             </Link>
-                            <Link href="/blog/restaurantes-para-cenas-de-empresa-madrid-con-espectaculo" className="p-4 rounded-xl bg-white/[0.04] border border-white/5 hover:border-amber-400/40 hover:bg-white/[0.07] transition-all group">
+                            <Link href="/empresas/mago-cenas-empresa-madrid" className="p-4 rounded-xl bg-white/[0.04] border border-white/5 hover:border-amber-400/40 hover:bg-white/[0.07] transition-all group">
                                 <span className="text-base mb-2 block">🏢</span>
                                 <h3 className="text-sm font-bold text-white group-hover:text-amber-300 transition-colors mb-1.5 leading-snug">
-                                    Restaurantes en Madrid con Espectáculo de Magia
+                                    Mago para Cenas de Empresa y Eventos en Madrid
                                 </h3>
                                 <p className="text-[11px] text-slate-400 leading-relaxed">
-                                    Espacios privados recomendados y cómo integrar magia de sobremesa corporativa.
+                                    Cócteles corporativos, magia mesa a mesa y espectáculo de sobremesa sin agencias.
                                 </p>
                             </Link>
                             <Link href="/contratar-mago-madrid" className="p-4 rounded-xl bg-white/[0.04] border border-white/5 hover:border-amber-400/40 hover:bg-white/[0.07] transition-all group">

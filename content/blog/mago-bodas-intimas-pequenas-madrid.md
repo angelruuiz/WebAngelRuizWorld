@@ -50,7 +50,7 @@ La **[magia de cerca (*close-up*) para bodas en Madrid](/particulares/bodas)** e
 En la Comunidad de Madrid existen ubicaciones con encanto singular donde este formato brilla con luz propia:
 
 * **Palacetes y Hoteles Boutique:** Espacios en el centro de Madrid, Chamberí, Salamanca o El Viso con salones privados para alta gastronomía.
-* **Fincas Boutique y Casas de Campo:** Espacios selectos en Torrelodones, Boadilla del Monte, Pozuelo de Alarcón o San Lorenzo de El Escorial. Descubre más en [mejores fincas para bodas en Madrid](/blog/mejores-fincas-bodas-madrid-magia) y [bodas en fincas de la Sierra de Madrid](/blog/mago-para-bodas-en-fincas-sierra-de-madrid).
+* **Fincas Boutique y Casas de Campo:** Espacios selectos en Torrelodones, Boadilla del Monte, Pozuelo de Alarcón o San Lorenzo de El Escorial. Descubre más en [mejores fincas para bodas en Madrid](/blog/mejores-fincas-bodas-madrid-magia) y [bodas en fincas de la Sierra de Madrid](/mago-sierra-madrid).
 * **Restaurantes con Estrella Michelin o Reservados con Terraza:** Donde el maridaje culinario se enriquece con pequeñas cápsulas de magia entre plato y plato o durante los cócteles de autor.
 
 ---
@@ -94,4 +94,4 @@ Debido al cuidado artesanal y la exclusividad que requiere cada actuación, el n
 **[Solicita disponibilidad y presupuesto para tu boda íntima (desde 450€)](/contratar-mago-madrid)** y asegura una experiencia que tus invitados agradecerán toda la vida.
 
 
-* **Fincas en la naturaleza:** Si celebras tu boda íntima en un entorno serrano, conoce más sobre [magia en bodas de la Sierra de Madrid](/blog/magia-bodas-sierra-madrid-fincas-coctel).
+* **Fincas en la naturaleza:** Si celebras tu boda íntima en un entorno serrano, conoce más sobre [magia en bodas de la Sierra de Madrid](/mago-sierra-madrid).

@@ -74,8 +74,8 @@ El **precio de un mago para bodas en Madrid** es una de las partidas más rentab
 
 ### 🔮 Sigue leyendo sobre bodas
 
-- [Mago para Bodas en Madrid [2026]: Magia y Entretenimiento Inolvidable](/blog/mago-bodas-madrid-entretenimiento)
-- [Mago para Bodas en Madrid: La Guía Definitiva para una Celebración Mágica (2026)](/blog/mago-para-bodas-madrid-faq)
+- [Mago para Bodas en Madrid [2026]: Magia y Entretenimiento Inolvidable](/particulares/bodas)
+- [Mago para Bodas en Madrid: La Guía Definitiva para una Celebración Mágica (2026)](/particulares/bodas)
 - [Mejores Fincas para Bodas en Madrid donde Sorprender con un Espectáculo (2026)](/blog/mejores-fincas-bodas-madrid-magia)
 - [10 Ideas originales para entretener a tus invitados en la boda (Madrid 2026)](/blog/ideas-originales-entretenimiento-bodas-madrid)
 

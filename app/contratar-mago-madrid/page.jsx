@@ -13,8 +13,8 @@ const ParticleBackground = dynamic(() => import('@/components/VisualEffects').th
 const BioCarousel = dynamic(() => import('@/components/BioCarousel'), { ssr: false });
 
 export const metadata = {
-    title: { absolute: 'Contratar Mago en Madrid: Trato Directo (Sin Agencias 2026)' },
-    description: '¿Buscas magia de cerca de alto impacto para tu boda o evento en Madrid? Trato directo de autor, sin comisiones de agencias ni sorpresas. Consulta tu fecha.',
+    title: { absolute: 'Contratar Mago en Madrid | Precios 2026 y Reserva Directa · Ángel Ruiz' },
+    description: 'Contrata un mago profesional en Madrid sin agencias: particulares desde 300€, bodas 450€–650€ y empresas 500€–750€. Presupuesto cerrado en menos de 1 hora.',
     keywords: ['contratar mago madrid', 'contratar mago madrid precio', 'precio mago madrid', 'cuanto cuesta un mago en madrid', 'mago profesional madrid', 'ilusionista madrid precios', 'mago para eventos madrid', 'mago para fiestas privadas madrid'],
     alternates: {
         canonical: 'https://angelruiz.world/contratar-mago-madrid',
@@ -651,26 +651,26 @@ export default function ContratarMagoMadridPage() {
                             <p className="text-slate-400 text-sm">Resuelve dudas sobre formatos, timing y reserva para tu fecha en Madrid.</p>
                         </div>
                         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">
-                            <a href="/blog/espectaculo-animacion-cenas-navidad-empresas-madrid" className="p-5 rounded-2xl bg-zinc-950/60 border border-white/10 hover:border-amber-400/50 transition-colors block">
+                            <Link href="/empresas/mago-cenas-empresa-madrid" className="p-5 rounded-2xl bg-zinc-950/60 border border-white/10 hover:border-amber-400/50 transition-colors block">
                                 <span className="text-amber-400 text-[10px] font-mono uppercase tracking-wider block mb-1">Cenas Empresa</span>
-                                <strong className="text-white text-sm block mb-1">Animación para Cenas de Navidad</strong>
-                                <span className="text-slate-400 text-xs">Comparativa de espectáculos y timing →</span>
-                            </a>
-                            <a href="/blog/magia-restaurante-cumpleanos-adultos-madrid" className="p-5 rounded-2xl bg-zinc-950/60 border border-white/10 hover:border-amber-400/50 transition-colors block">
+                                <strong className="text-white text-sm block mb-1">Cenas de Empresa y Navidad</strong>
+                                <span className="text-slate-400 text-xs">Close-up en cóctel, mesas y sobremesa →</span>
+                            </Link>
+                            <Link href="/particulares/fiestas-cumpleanos-madrid" className="p-5 rounded-2xl bg-zinc-950/60 border border-white/10 hover:border-amber-400/50 transition-colors block">
                                 <span className="text-amber-400 text-[10px] font-mono uppercase tracking-wider block mb-1">Particulares</span>
-                                <strong className="text-white text-sm block mb-1">Cumpleaños en Restaurantes</strong>
-                                <span className="text-slate-400 text-xs">Magia de cerca en mesa y reservados →</span>
-                            </a>
-                            <a href="/blog/mago-bodas-2027-madrid-reserva-fechas" className="p-5 rounded-2xl bg-zinc-950/60 border border-white/10 hover:border-amber-400/50 transition-colors block">
-                                <span className="text-amber-400 text-[10px] font-mono uppercase tracking-wider block mb-1">Bodas 2027</span>
-                                <strong className="text-white text-sm block mb-1">Reserva Anticipada de Bodas</strong>
-                                <span className="text-slate-400 text-xs">Fechas clave y tarifas congeladas →</span>
-                            </a>
-                            <a href="/blog/cenas-empresa-pequenas-madrid-animacion-magia" className="p-5 rounded-2xl bg-zinc-950/60 border border-white/10 hover:border-amber-400/50 transition-colors block">
-                                <span className="text-amber-400 text-[10px] font-mono uppercase tracking-wider block mb-1">Equipos 10-30 pax</span>
-                                <strong className="text-white text-sm block mb-1">Cenas de Empresa Pequeñas</strong>
-                                <span className="text-slate-400 text-xs">Formato íntimo para departamentos →</span>
-                            </a>
+                                <strong className="text-white text-sm block mb-1">Cumpleaños de Adultos</strong>
+                                <span className="text-slate-400 text-xs">Magia en restaurantes y a domicilio →</span>
+                            </Link>
+                            <Link href="/particulares/bodas" className="p-5 rounded-2xl bg-zinc-950/60 border border-white/10 hover:border-amber-400/50 transition-colors block">
+                                <span className="text-amber-400 text-[10px] font-mono uppercase tracking-wider block mb-1">Bodas 2026–2027</span>
+                                <strong className="text-white text-sm block mb-1">Magia para Bodas en Madrid</strong>
+                                <span className="text-slate-400 text-xs">Cóctel, banquete y fincas de élite →</span>
+                            </Link>
+                            <Link href="/empresas" className="p-5 rounded-2xl bg-zinc-950/60 border border-white/10 hover:border-amber-400/50 transition-colors block">
+                                <span className="text-amber-400 text-[10px] font-mono uppercase tracking-wider block mb-1">Corporativo B2B</span>
+                                <strong className="text-white text-sm block mb-1">Eventos para Empresas</strong>
+                                <span className="text-slate-400 text-xs">IFEMA, team building y convenciones →</span>
+                            </Link>
                         </div>
                     </section>
 

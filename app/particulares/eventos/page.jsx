@@ -9,20 +9,20 @@ const MagicCursor = dynamic(() => import('@/components/VisualEffects').then(mod 
 const ParticleBackground = dynamic(() => import('@/components/VisualEffects').then(mod => mod.ParticleBackground), { ssr: false });
 
 export const metadata = {
-    title: { absolute: 'Mago para Eventos en Madrid: Fiestas que se Vuelven Virales' },
+    title: { absolute: 'Mago para Eventos Privados y Fiestas en Madrid | Ángel Ruiz' },
     description: 'Cumpleaños de adultos, aniversarios y fiestas privadas donde el asombro ocurre en las manos de tus invitados. Magia de cerca de autor. Pide presupuesto.',
     keywords: ['mago para eventos madrid', 'mago eventos madrid', 'magia en eventos', 'mago fiestas privadas madrid', 'contratar mago eventos madrid', 'ilusionista eventos madrid', 'animacion eventos privados madrid'],
     alternates: {
         canonical: 'https://angelruiz.world/particulares/eventos',
     },
     openGraph: {
-        title: 'Mago para Eventos en Madrid | Celebraciones Privadas y Fiestas · Ángel Ruiz',
+        title: 'Mago para Eventos Privados y Fiestas en Madrid | Ángel Ruiz',
         description: 'Contrata un mago profesional para eventos privados en Madrid. Magia de cerca y animación de alto impacto. ¡Pide tu fecha!',
         images: [{ url: '/images/foto-bio.webp' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Mago para Eventos en Madrid | Celebraciones Privadas y Fiestas · Ángel Ruiz',
+        title: 'Mago para Eventos Privados y Fiestas en Madrid | Ángel Ruiz',
         description: 'Lleva el asombro y la diversión a tu evento privado en Madrid con Ángel Ruiz.',
         images: [{ url: '/images/foto-bio.webp' }],
     },
@@ -59,8 +59,7 @@ export default function EventosDetailPage() {
         "@type": "BreadcrumbList",
         "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://angelruiz.world" },
-            { "@type": "ListItem", "position": 2, "name": "Particulares", "item": "https://angelruiz.world/particulares/bodas" },
-            { "@type": "ListItem", "position": 3, "name": "Eventos", "item": "https://angelruiz.world/particulares/eventos" }
+            { "@type": "ListItem", "position": 2, "name": "Mago para Eventos en Madrid", "item": "https://angelruiz.world/particulares/eventos" }
         ]
     };
 
@@ -113,7 +112,7 @@ export default function EventosDetailPage() {
                                 Celebraciones Únicas
                             </p>
                             <h1 className="text-4xl md:text-5xl font-[Cinzel] text-white mb-4 border-b border-amber-500/50 pb-2 font-bold leading-tight uppercase">
-                                Mago para Eventos
+                                Mago para Eventos en Madrid
                             </h1>
 
                             <div className="space-y-6 text-white text-sm md:text-base leading-relaxed text-justify opacity-90">

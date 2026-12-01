@@ -138,9 +138,9 @@ Un fabricante de componentes industriales contrató magia para su stand durante 
 Si estás organizando un evento de empresa, estos artículos te interesan:
 
 - [Magia y Tecnología para Eventos de Empresa en España y Madrid](/blog/magia-tecnologia-eventos-empresa-espana)
-- [Mago para Eventos de Empresa en Madrid: Guía Corporativa 2026](/blog/mago-eventos-empresa-madrid-guia)
-- [¿Cuál es el Mejor Mago para Empresas en Madrid? Claves para Elegir](/blog/mejor-mago-empresas-madrid)
-- [Mago para Fiestas de Navidad y Cenas de Empresa en Madrid](/blog/mago-fiestas-navidad-cenas-madrid)
+- [Mago para Eventos de Empresa en Madrid: Guía Corporativa 2026](/empresas)
+- [¿Cuál es el Mejor Mago para Empresas en Madrid? Claves para Elegir](/empresas)
+- [Mago para Fiestas de Navidad y Cenas de Empresa en Madrid](/empresas/mago-cenas-empresa-madrid)
 - [Team Building en Madrid: Actividades para Empresas](/blog/team-building-madrid-actividades-empresas)
 
 

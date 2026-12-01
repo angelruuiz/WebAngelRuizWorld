@@ -86,8 +86,8 @@ Si estás planificando tu presencia en IFEMA u otros centros de convenciones de 
 ### 💼 Artículos relacionados sobre eventos B2B
 
 - [Magia y Tecnología para Eventos de Empresa en España y Madrid](/blog/magia-tecnologia-eventos-empresa-espana)
-- [Mago para Eventos de Empresa en Madrid: Guía Corporativa 2026](/blog/mago-eventos-empresa-madrid-guia)
-- [¿Cuál es el Mejor Mago para Empresas en Madrid?](/blog/mejor-mago-empresas-madrid)
+- [Mago para Eventos de Empresa en Madrid: Guía Corporativa 2026](/empresas)
+- [¿Cuál es el Mejor Mago para Empresas en Madrid?](/empresas)
 - [Team Building en Madrid: La Magia como Herramienta Corporativa](/blog/team-building-madrid-actividades-empresas)
 - [Página Oficial: Mago para Ferias y Congresos en Madrid](/empresas/mago-ferias-congresos-madrid)
 

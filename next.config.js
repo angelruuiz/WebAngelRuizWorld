@@ -75,13 +75,128 @@ const nextConfig = {
             },
             {
                 source: '/blog/magia-corporativa-madrid',
-                destination: '/blog/mago-eventos-empresa-madrid-guia',
+                destination: '/empresas',
+                permanent: true,
+            },
+            // Consolidación de canibalización: redirigir posts duplicados a las landings comerciales principales
+            {
+                source: '/blog/mago-conferenciante-empresas-madrid',
+                destination: '/empresas/mago-conferenciante-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/mago-restaurantes-madrid',
+                destination: '/empresas/mago-para-restaurantes-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/clases-de-magia-madrid-particulares-empresas',
+                destination: '/clases',
+                permanent: true,
+            },
+            {
+                source: '/blog/mago-despedidas-soltera-madrid',
+                destination: '/particulares/despedidas-soltera-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/mago-bodas-madrid-entretenimiento',
+                destination: '/particulares/bodas',
+                permanent: true,
+            },
+            {
+                source: '/blog/mago-para-bodas-madrid-faq',
+                destination: '/particulares/bodas',
+                permanent: true,
+            },
+            {
+                source: '/blog/mago-para-bodas-en-fincas-sierra-de-madrid',
+                destination: '/mago-sierra-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/magia-bodas-sierra-madrid-fincas-coctel',
+                destination: '/mago-sierra-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/mago-casas-rurales-fincas-sierra-madrid-escapadas',
+                destination: '/mago-sierra-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/mago-fiestas-fincas-chalets-sierra-madrid',
+                destination: '/mago-sierra-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/mago-eventos-empresa-madrid-guia',
+                destination: '/empresas',
+                permanent: true,
+            },
+            {
+                source: '/blog/mejor-mago-empresas-madrid',
+                destination: '/empresas',
+                permanent: true,
+            },
+            {
+                source: '/blog/mago-fiestas-navidad-cenas-madrid',
+                destination: '/empresas/mago-cenas-empresa-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/espectaculo-animacion-cenas-navidad-empresas-madrid',
+                destination: '/empresas/mago-cenas-empresa-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/cenas-empresa-pequenas-madrid-animacion-magia',
+                destination: '/empresas/mago-cenas-empresa-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/restaurantes-para-cenas-de-empresa-madrid-con-espectaculo',
+                destination: '/empresas/mago-cenas-empresa-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/guia-contratar-mago-madrid-2026',
+                destination: '/contratar-mago-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/guia-contratar-ilusionista-madrid-consejos-errores',
+                destination: '/contratar-mago-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/animacion-comuniones-madrid-2027-guia-precios',
+                destination: '/particulares/comuniones',
+                permanent: true,
+            },
+            {
+                source: '/blog/mago-comuniones-madrid-guia',
+                destination: '/particulares/comuniones',
+                permanent: true,
+            },
+            {
+                source: '/blog/magia-de-cerca-madrid-eventos-bodas',
+                destination: '/mago-close-up-madrid',
                 permanent: true,
             },
         ];
     },
     async headers() {
         return [
+            {
+                source: '/(llms.txt|llms-full.txt|ai.txt)',
+                headers: [
+                    {
+                        key: 'X-Robots-Tag',
+                        value: 'noindex, nofollow',
+                    },
+                ],
+            },
             {
                 source: '/(.*)',
                 headers: [

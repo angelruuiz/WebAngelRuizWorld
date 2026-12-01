@@ -50,7 +50,7 @@ El error más habitual en la capital es posponer las decisiones a finales de nov
 Dependiendo del tamaño de tu empresa y del ambiente deseado, los formatos más exitosos son:
 
 ### A. Salón Privado en Restaurantes Emblemáticos
-Zonas como Salamanca, Chamberí, Chamartín o el centro financiero de Azca ofrecen reservados de alta gastronomía. Conoce las opciones más recomendadas en nuestra guía sobre [restaurantes para cenas de empresa en Madrid con espectáculo](/blog/restaurantes-para-cenas-de-empresa-madrid-con-espectaculo) y [cenas de empresa pequeñas con magia](/blog/cenas-empresa-pequenas-madrid-animacion-magia).
+Zonas como Salamanca, Chamberí, Chamartín o el centro financiero de Azca ofrecen reservados de alta gastronomía. Conoce las opciones más recomendadas en nuestra guía sobre [restaurantes para cenas de empresa en Madrid con espectáculo](/empresas/mago-cenas-empresa-madrid) y [cenas de empresa pequeñas con magia](/empresas/mago-cenas-empresa-madrid).
 
 ### B. Copa de Navidad en las Propias Oficinas
 Una tendencia en alza para evitar desplazamientos masivos: transformar las instalaciones de la compañía con un cóctel gourmet y magia itinerante de pie. Consulta todos los detalles en [dinamización de cóctel y copa de Navidad en oficinas de Madrid](/blog/dinamizacion-coctel-copa-navidad-oficina-madrid).
@@ -89,7 +89,7 @@ El mayor desafío de una cena de empresa es lograr que personas que no se tratan
 - [ ] Fecha aprobada por el comité de dirección (jueves o viernes de diciembre recomendados).
 - [ ] Restaurante, finca o espacio propio reservado con menús acordados.
 - [ ] Formulario interno de confirmación con registro de alergias e intolerancias.
-- [ ] Entretenimiento asegurado: [espectáculo y animación para cenas de Navidad de empresa](/blog/espectaculo-animacion-cenas-navidad-empresas-madrid).
+- [ ] Entretenimiento asegurado: [espectáculo y animación para cenas de Navidad de empresa](/empresas/mago-cenas-empresa-madrid).
 - [ ] Breve discurso de agradecimiento del CEO o directores (máximo 5-7 minutos).
 - [ ] Indicaciones claras de transporte, parking o metro facilitadas al equipo.
 
@@ -98,8 +98,8 @@ El mayor desafío de una cena de empresa es lograr que personas que no se tratan
 ## Artículos Relacionados para Planificar tu Evento de Empresa
 
 * [Ideas Originales para Cenas de Empresa en Madrid: Claves de Éxito](/blog/ideas-cenas-empresa-madrid-originales)
-* [¿Cuál es el Mejor Mago para Empresas en Madrid? Criterios para Elegir](/blog/mejor-mago-empresas-madrid)
-* [Guía Completa: Mago para Eventos de Empresa en Madrid 2026-2027](/blog/mago-eventos-empresa-madrid-guia)
+* [¿Cuál es el Mejor Mago para Empresas en Madrid? Criterios para Elegir](/empresas)
+* [Guía Completa: Mago para Eventos de Empresa en Madrid 2026-2027](/empresas)
 * [Cuánto Cuesta un [Mago en Madrid](/mago-madrid): Tabla General de Precios](/blog/cuanto-cuesta-mago-madrid-precios)
 * [Servicio Oficial de Ángel Ruiz para Empresas](/empresas)
 

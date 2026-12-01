@@ -13,22 +13,22 @@ const ParticleBackground = dynamic(() => import('@/components/VisualEffects').th
 const CorporateInlineForm = dynamic(() => import('@/components/CorporateInlineForm'), { ssr: false });
 
 export const metadata = {
-  title: { absolute: 'Mago para Cenas de Empresa en Madrid: Menos Silencios, Más Risas' },
-  description: 'Despídete de la cena de empresa sosa donde todos miran el móvil. Magia de cerca inteligente y humor fino que conecta a todo el equipo. Fechas Navidad 2026.',
+  title: { absolute: 'Mago para Cenas de Empresa en Madrid | Navidad y Eventos · Ángel Ruiz' },
+  description: 'Mago profesional para cenas de empresa y Navidad en Madrid. Magia de cerca en cóctel, mesa a mesa o show de sobremesa (500€–750€) sin agencias. Pide presupuesto.',
   keywords: ['mago para cenas de empresa', 'mago para cenas de empresa en madrid', 'mago cenas empresa madrid', 'mago para cena empresa madrid', 'mago cena navidad empresa madrid', 'contratar mago cena empresa', 'entretenimiento cenas empresa madrid', 'mago corporativo madrid', 'animacion cenas empresa madrid', 'mago para eventos de empresa madrid', 'cenas de empresa originales madrid', 'cena de navidad empresa madrid', 'cenas de empresa divertidas madrid'],
   alternates: {
     canonical: 'https://angelruiz.world/empresas/mago-cenas-empresa-madrid',
   },
   openGraph: {
     url: 'https://angelruiz.world/empresas/mago-cenas-empresa-madrid',
-    title: 'Mago para Cenas de Empresa en Madrid: Menos Silencios, Más Risas',
-    description: 'Despídete de la cena de empresa sosa donde todos miran el móvil. Magia de cerca inteligente y humor fino que conecta a todo el equipo. Fechas Navidad 2026.',
+    title: 'Mago para Cenas de Empresa en Madrid | Navidad y Eventos · Ángel Ruiz',
+    description: 'Mago profesional para cenas de empresa y Navidad en Madrid. Magia de cerca en cóctel, mesa a mesa o show de sobremesa sin agencias.',
     images: [{ url: '/images/evento-angel-ruiz-magia.webp', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Mago para Cenas de Empresa en Madrid: Menos Silencios, Más Risas',
-    description: 'Despídete de la cena de empresa sosa donde todos miran el móvil. Magia de cerca inteligente y humor fino que conecta a todo el equipo. Fechas Navidad 2026.',
+    title: 'Mago para Cenas de Empresa en Madrid | Navidad y Eventos · Ángel Ruiz',
+    description: 'Magia de cerca en cóctel, mesa a mesa o show de sobremesa para cenas de empresa en Madrid.',
     images: ['/images/evento-angel-ruiz-magia.webp'],
   },
 };
@@ -326,6 +326,28 @@ export default function Page() {
 
             <p>
               La ciudad de Madrid alberga algunos de los eventos, ferias (como IFEMA) y convenciones más importantes de Europa. Destacar en este entorno requiere más que una cena convencional. Convertimos tu <em>cena de empresa</em> en el momento más esperado y comentado del año.
+            </p>
+
+            <h3 className="text-2xl font-[Cinzel] font-bold text-white mt-10 mb-4 border-l-4 border-amber-500 pl-4">
+              3 Formatos Adaptados al Ritmo de Tu Cena Corporativa
+            </h3>
+            <div className="space-y-4">
+              <div className="p-5 rounded-2xl bg-slate-950/60 border border-white/10">
+                <h4 className="text-amber-400 font-bold text-sm uppercase tracking-wider mb-1">1. Magia de Cerca en el Cóctel de Bienvenida (45–60 min)</h4>
+                <p className="text-xs md:text-sm text-slate-300 font-light">Mientras los equipos van llegando y toman la primera copa, me desplazo por los corrillos rompiendo el hielo entre departamentos que no suelen coincidir y generando risas desde el primer minuto.</p>
+              </div>
+              <div className="p-5 rounded-2xl bg-slate-950/60 border border-white/10">
+                <h4 className="text-amber-400 font-bold text-sm uppercase tracking-wider mb-1">2. Magia Mesa a Mesa Entre Plato y Plato (60–90 min)</h4>
+                <p className="text-xs md:text-sm text-slate-300 font-light">Actuaciones privadas de 6 a 8 minutos en cada mesa coordinadas con el maître del restaurante o hotel para no interferir nunca con el servicio de cocina ni cortar las conversaciones.</p>
+              </div>
+              <div className="p-5 rounded-2xl bg-slate-950/60 border border-white/10">
+                <h4 className="text-amber-400 font-bold text-sm uppercase tracking-wider mb-1">3. Espectáculo Central de Sobremesa (25–35 min)</h4>
+                <p className="text-xs md:text-sm text-slate-300 font-light">Un cierre conjunto de mentalismo, humor inteligente y cartomagia proyectada o participativa antes del brindis, la entrega de premios o las copas, con posibilidad de integrar el logotipo o mensaje de la compañía.</p>
+              </div>
+            </div>
+
+            <p className="text-xs md:text-sm text-slate-400 pt-2">
+              Actuamos en restaurantes, hoteles y fincas de toda la Comunidad de Madrid: Castellana, Salamanca, Chamartín, Alcobendas, Las Rozas, Pozuelo e IFEMA. Tarifa cerrada directa de artista entre <strong className="text-amber-400">500 € y 750 €</strong>. <Link href="/empresas" className="text-amber-400 hover:underline">Ver todos los servicios para empresas →</Link>
             </p>
           </div>
         </div>

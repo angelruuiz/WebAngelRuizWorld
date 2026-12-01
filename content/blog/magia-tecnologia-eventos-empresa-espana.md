@@ -85,8 +85,8 @@ Integrar magia y tecnología no es solo contratar entretenimiento; es invertir e
 
 Si te ha parecido interesante, quizás te interese seguir leyendo estos artículos relacionados:
 
-- [Mago para Eventos de Empresa en Madrid: Guía Corporativa 2026](/blog/mago-eventos-empresa-madrid-guia)
-- [¿Cuál es el Mejor Mago para Empresas en Madrid? Claves para Elegir](/blog/mejor-mago-empresas-madrid)
+- [Mago para Eventos de Empresa en Madrid: Guía Corporativa 2026](/empresas)
+- [¿Cuál es el Mejor Mago para Empresas en Madrid? Claves para Elegir](/empresas)
 - [Team Building en Madrid: Por qué la Magia es la Actividad Perfecta (2026)](/blog/team-building-madrid-actividades-empresas)
 - [Actividades de Team Building en Madrid: La Magia como Herramienta](/blog/team-building-madrid-actividades-empresas)
 - [Ideas Originales para [Cenas de Empresa en Madrid](/empresas/mago-cenas-empresa-madrid): Rompe con la Rutina (2026)](/blog/ideas-cenas-empresa-madrid-originales)

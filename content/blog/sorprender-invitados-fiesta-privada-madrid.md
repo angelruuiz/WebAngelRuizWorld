@@ -178,11 +178,11 @@ Después de más de 10 años actuando en fiestas privadas en Madrid, puedo afirm
 Si estás organizando una celebración, estos artículos te ayudarán:
 
 - [¿Cuánto Cuesta Contratar un [Mago en Madrid](/mago-madrid)? Precios Reales](/blog/cuanto-cuesta-mago-madrid-precios)
-- [Guía Definitiva para Contratar un Mago en Madrid (2026)](/blog/guia-contratar-mago-madrid-2026)
-- [Mago para Despedidas de Soltera en Madrid](/blog/mago-despedidas-soltera-madrid)
+- [Guía Definitiva para Contratar un Mago en Madrid (2026)](/contratar-mago-madrid)
+- [Mago para Despedidas de Soltera en Madrid](/particulares/despedidas-soltera-madrid)
 - [Mago para Fiestas Infantiles y Cumpleaños de Niños en Madrid](/blog/mago-fiestas-infantiles-cumpleanos-ninos-madrid)
-- [Magia de Cerca en Madrid para Eventos y Bodas Inolvidables](/blog/magia-de-cerca-madrid-eventos-bodas)
-- [Mago para Comuniones en Madrid: Guía Completa](/blog/mago-comuniones-madrid-guia)
+- [Magia de Cerca en Madrid para Eventos y Bodas Inolvidables](/mago-close-up-madrid)
+- [Mago para Comuniones en Madrid: Guía Completa](/particulares/comuniones)
 
 
 ¿Quieres sorprender a tus invitados con una experiencia única de magia y mentalismo? [Pide presupuesto directo sin compromiso](/contratar-mago-madrid) o contacta por WhatsApp para resolver tus dudas al instante.

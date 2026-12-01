@@ -13,9 +13,9 @@ const FadeIn = ({ children, className = "" }) => (
 );
 
 export const metadata = {
-    title: { absolute: 'Mago para Cumpleaños de Adultos en Madrid · Ángel Ruiz' },
-    description: 'Magia de cerca y mentalismo para cumpleaños de adultos en Madrid (40, 50 y 60 años). En restaurantes o a domicilio. Presupuesto en menos de 1h.',
-    keywords: ['cumpleaños originales madrid', 'mago para cumpleaños madrid', 'magia cumpleaños adultos madrid', 'magia en restaurante madrid cumpleaños adultos', 'mago fiestas privadas madrid', 'cumpleaños 40 años madrid', 'cumpleaños 50 años madrid', 'animacion cumpleaños adultos'],
+    title: { absolute: 'Mago para Cumpleaños en Madrid | Adultos y Fiestas · Ángel Ruiz' },
+    description: 'Mago para cumpleaños de adultos y fiestas privadas en Madrid (30, 40, 50 y 60 años). Magia de cerca en restaurantes o a domicilio desde 300€. ¡Pide fecha!',
+    keywords: ['mago para cumpleaños madrid', 'mago cumpleaños adultos madrid', 'cumpleaños originales madrid', 'magia en restaurante madrid cumpleaños adultos', 'mago fiestas privadas madrid', 'cumpleaños 40 años madrid', 'cumpleaños 50 años madrid', 'animacion cumpleaños adultos'],
     alternates: {
         canonical: 'https://angelruiz.world/particulares/fiestas-cumpleanos-madrid',
     },
@@ -66,8 +66,7 @@ export default function CumpleanosAdultosPage() {
         "@type": "BreadcrumbList",
         "itemListElement": [
             { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://angelruiz.world" },
-            { "@type": "ListItem", "position": 2, "name": "Particulares", "item": "https://angelruiz.world/particulares/bodas" },
-            { "@type": "ListItem", "position": 3, "name": "Cumpleaños de Adultos y Fiestas", "item": "https://angelruiz.world/particulares/fiestas-cumpleanos-madrid" }
+            { "@type": "ListItem", "position": 2, "name": "Cumpleaños en Madrid", "item": "https://angelruiz.world/particulares/fiestas-cumpleanos-madrid" }
         ]
     };
 

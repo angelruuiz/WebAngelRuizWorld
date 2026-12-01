@@ -12,15 +12,15 @@ const ParticleBackground = dynamic(() => import('@/components/VisualEffects').th
 const CorporateInlineForm = dynamic(() => import('@/components/CorporateInlineForm'), { ssr: false });
 
 export const metadata = {
-  title: { absolute: 'Mago para Restaurantes en Madrid: Dinamiza Cenas y Mesas' },
-  description: 'Magia de cerca discreta entre plato y plato. Convierte una cena normal en una experiencia inolvidable que los comensales comparten en redes. Pide demo local.',
+  title: { absolute: 'Mago para Restaurantes en Madrid | Table Hopping · Ángel Ruiz' },
+  description: 'Mago profesional para restaurantes en Madrid: magia de cerca mesa a mesa (table hopping) para cenas de grupo, cumpleaños y noches temáticas. Solicita demo.',
   keywords: ['mago para restaurantes madrid', 'mago para restaurantes', 'magia en restaurantes madrid', 'magia en mesas', 'table hopping madrid', 'animacion restaurantes madrid', 'ilusionista restaurantes', 'mago eventos hosteleria'],
   alternates: {
     canonical: 'https://angelruiz.world/empresas/mago-para-restaurantes-madrid',
   },
   openGraph: {
-    title: 'Mago para Restaurantes en Madrid: Dinamiza Cenas y Mesas',
-    description: 'Magia de cerca discreta entre plato y plato. Convierte una cena normal en una experiencia inolvidable que los comensales comparten en redes. Pide demo local.',
+    title: 'Mago para Restaurantes en Madrid | Table Hopping · Ángel Ruiz',
+    description: 'Mago profesional para restaurantes en Madrid: magia de cerca mesa a mesa para cenas de grupo, cumpleaños y fidelización de clientes.',
     url: 'https://angelruiz.world/empresas/mago-para-restaurantes-madrid',
     siteName: 'Ángel Ruiz | Mago e Ilusionista',
     images: [
@@ -36,8 +36,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Mago para Restaurantes en Madrid: Dinamiza Cenas y Mesas',
-    description: 'Magia de cerca discreta entre plato y plato. Convierte una cena normal en una experiencia inolvidable que los comensales comparten en redes.',
+    title: 'Mago para Restaurantes en Madrid | Table Hopping · Ángel Ruiz',
+    description: 'Magia de cerca mesa a mesa para restaurantes y reservados en Madrid. Solicita una demo en tu local.',
     images: ['https://angelruiz.world/images/evento-angel-ruiz-magia.webp'],
   },
 };
@@ -308,6 +308,21 @@ export default function Page() {
                 <p className="text-xs text-slate-400">Posiciona tu local en la memoria como un espacio donde ocurren cosas extraordinarias.</p>
               </div>
             </div>
+
+            <h3 className="text-2xl font-[Cinzel] font-bold text-white mt-10 mb-4 border-l-4 border-amber-500 pl-4">
+              Modalidades de Colaboración en Hostelería (Madrid y Sierra)
+            </h3>
+            <p>
+              Adaptamos el servicio tanto a <strong>restaurantes que buscan programación recurrente</strong> (viernes, sábados o noches temáticas para diferenciar el turno de cenas) como a <strong>grupos y clientes particulares que reservan un salón privado</strong> para celebrar un <Link href="/particulares/fiestas-cumpleanos-madrid" className="text-amber-400 hover:underline">cumpleaños de adultos</Link> o una <Link href="/empresas/mago-cenas-empresa-madrid" className="text-amber-400 hover:underline">cena de empresa en restaurante</Link>.
+            </p>
+            <ul className="space-y-3 text-slate-300 list-disc pl-5">
+              <li><strong className="text-white font-medium">Residencias de Table Hopping (Noches de Jueves a Sábado):</strong> Pases de 2 a 3 horas cubriendo todas las mesas del comedor o terraza con tarifa especial para hostelería recurrente.</li>
+              <li><strong className="text-white font-medium">Reservados y Cenas Privadas en Restaurantes:</strong> Espectáculo íntimo de sobremesa o magia de cerca exclusiva para grupos de 10 a 60 comensales en restaurantes de Madrid Centro, Salamanca, Chamberí, Pozuelo o Torrelodones.</li>
+              <li><strong className="text-white font-medium">Fechas Señaladas (San Valentín, Navidad, Nochevieja y Eventos VIP):</strong> Activaciones puntuales para llenar turnos de menor rotación o elevar el ticket medio de menús cerrados.</li>
+            </ul>
+            <p>
+              Cada intervención respeta el protocolo del local: vestimenta acorde a la etiqueta del restaurante, volumen controlado sin invadir mesas vecinas y coordinación constante con el jefe de sala para no retrasar nunca un plato caliente.
+            </p>
           </div>
         </div>
       </section>

@@ -180,10 +180,35 @@ export default function MagoMadridPage() {
                                 <p className="text-slate-300 text-sm leading-relaxed">El mejor <strong className="font-bold">mago para bodas en Madrid</strong>. Magia de cóctel y magia de salón para el día más importante en fincas exclusivas.</p>
                                 <span className="text-amber-500 text-xs font-bold uppercase tracking-widest mt-4 block">Ver bodas →</span>
                             </Link>
-                            <Link href="/particulares/eventos" className="bg-slate-900/40 p-6 rounded-xl border border-white/5 hover:border-amber-500/30 transition-all group">
-                                <h3 className="text-amber-400 font-bold text-lg font-[Cinzel] mb-3 group-hover:text-white transition-colors">Eventos Privados</h3>
-                                <p className="text-slate-300 text-sm leading-relaxed">Cumpleaños, comuniones, aniversarios y fiestas privadas en toda la Comunidad.</p>
-                                <span className="text-amber-500 text-xs font-bold uppercase tracking-widest mt-4 block">Ver eventos →</span>
+                            <Link href="/particulares/fiestas-cumpleanos-madrid" className="bg-slate-900/40 p-6 rounded-xl border border-white/5 hover:border-amber-500/30 transition-all group">
+                                <h3 className="text-amber-400 font-bold text-lg font-[Cinzel] mb-3 group-hover:text-white transition-colors">Cumpleaños y Eventos</h3>
+                                <p className="text-slate-300 text-sm leading-relaxed">Cumpleaños de adultos, comuniones, aniversarios y fiestas privadas a domicilio o en restaurante.</p>
+                                <span className="text-amber-500 text-xs font-bold uppercase tracking-widest mt-4 block">Ver cumpleaños →</span>
+                            </Link>
+                        </div>
+                    </div>
+
+                    {/* Formatos y Tarifas en Madrid */}
+                    <div className="max-w-4xl mx-auto py-12 border-t border-white/5">
+                        <h2 className="text-2xl md:text-3xl font-[Cinzel] text-white uppercase tracking-widest text-center mb-8">
+                            ¿Qué Formato Encaja en Tu Evento en Madrid?
+                        </h2>
+                        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm text-slate-300 leading-relaxed font-light">
+                            <div className="p-6 rounded-2xl bg-slate-900/40 border border-white/10">
+                                <h3 className="text-amber-400 font-[Cinzel] font-bold text-base uppercase mb-2">Magia de Cerca (Cóctel y Mesas)</h3>
+                                <p>Ideal para recepciones de bodas, afterworks y cenas de empresa. Sin tarimas ni micrófonos: recorro los grupos realizando <Link href="/mago-close-up-madrid" className="text-amber-400 hover:underline">ilusionismo close-up</Link> y <Link href="/mago-cartomagia-madrid" className="text-amber-400 hover:underline">cartomagia</Link> directamente en manos de los invitados.</p>
+                            </div>
+                            <div className="p-6 rounded-2xl bg-slate-900/40 border border-white/10">
+                                <h3 className="text-amber-400 font-[Cinzel] font-bold text-base uppercase mb-2">Show Participativo de Salón</h3>
+                                <p>Pensado para cumpleaños de adultos, comuniones o cierres de cena donde todos los asistentes disfrutan a la vez de un espectáculo de 35 a 60 minutos con humor inteligente y mentalismo.</p>
+                            </div>
+                        </div>
+                        <div className="mt-6 p-5 rounded-2xl bg-amber-500/5 border border-amber-500/20 flex flex-col sm:flex-row items-center justify-between gap-4">
+                            <p className="text-xs sm:text-sm text-slate-300">
+                                <strong className="text-amber-400">Tarifas transparentes sin agencias:</strong> Particulares desde 300 € · Bodas 450 €–650 € · Empresas 500 €–750 €.
+                            </p>
+                            <Link href="/contratar-mago-madrid" className="text-xs font-bold uppercase tracking-wider text-amber-400 hover:underline whitespace-nowrap">
+                                Ver guía de contratación →
                             </Link>
                         </div>
                     </div>

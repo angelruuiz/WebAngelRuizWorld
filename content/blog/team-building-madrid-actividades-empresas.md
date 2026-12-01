@@ -74,8 +74,8 @@ Transforma el estrés de la oficina en energía colaborativa. Lo imposible es so
 
 Si te ha parecido interesante, quizás te interese seguir leyendo estos artículos relacionados:
 
-- [Mago para Eventos de Empresa en Madrid: Guía Corporativa 2026](/blog/mago-eventos-empresa-madrid-guia)
-- [¿Cuál es el Mejor Mago para Empresas en Madrid? Claves para Elegir](/blog/mejor-mago-empresas-madrid)
+- [Mago para Eventos de Empresa en Madrid: Guía Corporativa 2026](/empresas)
+- [¿Cuál es el Mejor Mago para Empresas en Madrid? Claves para Elegir](/empresas)
 - [Magia y Tecnología para Eventos de Empresa en España y Madrid](/blog/magia-tecnologia-eventos-empresa-espana)
 - [Ideas Originales para Cenas de Empresa en Madrid: Rompe con la Rutina (2026)](/blog/ideas-cenas-empresa-madrid-originales)
 - [Mago para Team Building en Madrid (Página Oficial)](/empresas/mago-team-building-madrid)

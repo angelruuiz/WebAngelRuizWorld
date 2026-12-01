@@ -119,7 +119,7 @@ Si quieres garantizar al 100% que tu fiesta sea de la que todos los invitados ha
 
 Si estás planeando organizar más eventos en el futuro o si simplemente quieres explorar otras ideas originales y divertidas para tus celebraciones, te invito a echar un vistazo a estos interesantes artículos de mi blog:
 
-- [Mago para Fiestas de Navidad y Cenas de Empresa en Madrid](/blog/mago-fiestas-navidad-cenas-madrid)
+- [Mago para Fiestas de Navidad y Cenas de Empresa en Madrid](/empresas/mago-cenas-empresa-madrid)
 - [Cómo Sorprender a los Invitados en una Fiesta Privada en Madrid](/blog/sorprender-invitados-fiesta-privada-madrid)
 - [¿Cuánto Cuesta un [Mago en Madrid](/mago-madrid)? Guía de Precios](/blog/cuanto-cuesta-mago-madrid-precios)
 

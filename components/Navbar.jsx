@@ -59,6 +59,7 @@ const Navbar = ({ onOpenContact, isLight = false }) => {
             href: '#',
             children: [
                 { name: 'Bodas', href: '/particulares/bodas' },
+                { name: 'Cumpleaños de Adultos', href: '/particulares/fiestas-cumpleanos-madrid' },
                 { name: 'Comuniones', href: '/particulares/comuniones' },
                 { name: 'Fiestas y Eventos', href: '/particulares/eventos' },
                 { name: 'Despedidas de Soltera', href: '/particulares/despedidas-soltera-madrid' }
@@ -129,7 +130,7 @@ const Navbar = ({ onOpenContact, isLight = false }) => {
                                                 <Link 
                                                     key={child.name} 
                                                     href={child.href}
-                                                    onClick={(e) => handleMagicTransition(e, child.href)}
+                                                    onClick={(e) => handleLinkClick(e, child.href)}
                                                     className="px-5 py-2.5 text-slate-300 hover:text-[#d4a853] hover:bg-white/5 transition-colors whitespace-nowrap flex items-center gap-2 text-xs"
                                                 >
                                                     <span className="w-1 h-1 bg-amber-500 rounded-full opacity-50"></span>
@@ -293,8 +294,9 @@ const Navbar = ({ onOpenContact, isLight = false }) => {
                         </summary>
                         <div className="flex flex-col gap-4 pb-4 pl-4 border-l border-white/10 ml-2 mt-2">
                             <Link href="/particulares/bodas" onClick={() => setIsMoreMenuOpen(false)} className="text-sm text-slate-300 hover:text-white">Bodas</Link>
+                            <Link href="/particulares/fiestas-cumpleanos-madrid" onClick={() => setIsMoreMenuOpen(false)} className="text-sm text-slate-300 hover:text-white">Cumpleaños de Adultos</Link>
                             <Link href="/particulares/comuniones" onClick={() => setIsMoreMenuOpen(false)} className="text-sm text-slate-300 hover:text-white">Comuniones</Link>
-                            <Link href="/particulares/eventos" onClick={() => setIsMoreMenuOpen(false)} className="text-sm text-slate-300 hover:text-white">Cumpleaños y Fiestas</Link>
+                            <Link href="/particulares/eventos" onClick={() => setIsMoreMenuOpen(false)} className="text-sm text-slate-300 hover:text-white">Fiestas y Eventos</Link>
                             <Link href="/particulares/despedidas-soltera-madrid" onClick={() => setIsMoreMenuOpen(false)} className="text-sm text-slate-300 hover:text-white">Despedidas de Soltera</Link>
                         </div>
                     </details>
@@ -305,6 +307,7 @@ const Navbar = ({ onOpenContact, isLight = false }) => {
                             <span className="text-sm opacity-50 group-open:rotate-180 transition-transform">▼</span>
                         </summary>
                         <div className="flex flex-col gap-4 pb-4 pl-4 border-l border-white/10 ml-2 mt-2">
+                            <Link href="/empresas" onClick={() => setIsMoreMenuOpen(false)} className="text-sm text-amber-400 font-semibold hover:text-white">Eventos Corporativos</Link>
                             <Link href="/empresas/mago-ferias-congresos-madrid" onClick={() => setIsMoreMenuOpen(false)} className="text-sm text-slate-300 hover:text-white">Ferias y Congresos</Link>
                             <Link href="/empresas/mago-cenas-empresa-madrid" onClick={() => setIsMoreMenuOpen(false)} className="text-sm text-slate-300 hover:text-white">Cenas de Empresa y Navidad</Link>
                             <Link href="/empresas/mago-team-building-madrid" onClick={() => setIsMoreMenuOpen(false)} className="text-sm text-slate-300 hover:text-white">Team Building</Link>

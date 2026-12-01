@@ -160,8 +160,8 @@ Si te casas próximamente en Madrid o en los alrededores y quieres asegurarte de
 
 ## 🔮 Sigue leyendo
 
-- [Mago para Bodas en Madrid: Magia y Entretenimiento Inolvidable](/blog/mago-bodas-madrid-entretenimiento)
-- [Mago para Bodas en Madrid: La Guía Definitiva FAQ](/blog/mago-para-bodas-madrid-faq)
+- [Mago para Bodas en Madrid: Magia y Entretenimiento Inolvidable](/particulares/bodas)
+- [Mago para Bodas en Madrid: La Guía Definitiva FAQ](/particulares/bodas)
 - [¿Cuánto Cuesta un Mago para una Boda en Madrid?](/blog/cuanto-cuesta-mago-boda-madrid)
 - [Mejores Fincas para Bodas en Madrid donde Sorprender con Magia](/blog/mejores-fincas-bodas-madrid-magia)
 

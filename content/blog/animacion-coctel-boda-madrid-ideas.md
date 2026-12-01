@@ -129,6 +129,6 @@ Si estás organizando tu boda, estos artículos te ayudarán:
 - [Mago para Bodas en Madrid: Servicios y Tarifas](/particulares/bodas)
 - [Ideas Originales de Entretenimiento para Bodas en Madrid](/blog/ideas-originales-entretenimiento-bodas-madrid)
 - [¿Cuánto Cuesta un Mago para una Boda en Madrid?](/blog/cuanto-cuesta-mago-boda-madrid)
-- [Mago para Bodas en Madrid: FAQ Completa](/blog/mago-para-bodas-madrid-faq)
+- [Mago para Bodas en Madrid: FAQ Completa](/particulares/bodas)
 - [Mejores Fincas de Bodas en Madrid con Magia](/blog/mejores-fincas-bodas-madrid-magia)
-- [Magia de Cerca en Madrid para Eventos y Bodas](/blog/magia-de-cerca-madrid-eventos-bodas)
+- [Magia de Cerca en Madrid para Eventos y Bodas](/mago-close-up-madrid)

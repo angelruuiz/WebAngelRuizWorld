@@ -51,7 +51,7 @@ A lo largo de mi trayectoria, he actuado en las fincas más representativas de l
 Espacios como palacetes señoriales o fincas arboladas de techos altos. La magia aporta un matiz de misterio clásico y sofisticación, integrándose con total naturalidad entre cócteles de autor y música acústica.
 
 ### B. Fincas en la Sierra de Guadarrama y el Valle del Lozoya
-Espacios campestres rodeados de naturaleza en El Escorial, Guadarrama, Collado Mediano o Rascafría. Aquí el ambiente es desenfadado y acogedor; la magia itinerante sobre el césped o bajo carpas calefactadas en otoño e invierno crea una atmósfera festiva irrepetible. Puedes consultar más detalles en [mago para bodas en fincas de la Sierra de Madrid](/blog/mago-para-bodas-en-fincas-sierra-de-madrid).
+Espacios campestres rodeados de naturaleza en El Escorial, Guadarrama, Collado Mediano o Rascafría. Aquí el ambiente es desenfadado y acogedor; la magia itinerante sobre el césped o bajo carpas calefactadas en otoño e invierno crea una atmósfera festiva irrepetible. Puedes consultar más detalles en [mago para bodas en fincas de la Sierra de Madrid](/mago-sierra-madrid).
 
 ### C. Fincas Vanguardistas y Espacios Acristalados (Zona Norte y Corredor del Henares)
 Fincas modernas con grandes estructuras de cristal y líneas contemporáneas (Torrelodones, Algete, San Sebastián de los Reyes). El ilusionismo tecnológico y el mentalismo psicológico encajan a la perfección con este público cosmopolita.
@@ -96,4 +96,4 @@ Las fincas de Madrid concentran sus bodas en los sábados de primavera, verano y
 **[Solicita presupuesto express para tu boda en finca (desde 450€)](/contratar-mago-madrid)** y comprueba si tu fecha aún está disponible en nuestro calendario.
 
 
-* **Fincas privadas en la Sierra:** Descubre las ventajas de organizar eventos con [magia en fincas y chalets de la Sierra de Madrid](/blog/mago-fiestas-fincas-chalets-sierra-madrid).
+* **Fincas privadas en la Sierra:** Descubre las ventajas de organizar eventos con [magia en fincas y chalets de la Sierra de Madrid](/mago-sierra-madrid).
