@@ -129,10 +129,12 @@ const HeroClient = ({ onOpenVideo, onOpenContact }) => {
                         <button
                             type="button"
                             onClick={onOpenVideo}
-                            className="inline-flex items-center justify-center gap-2 px-5 py-3 sm:py-3.5 rounded-xl bg-slate-950/70 hover:bg-white/10 border border-white/15 hover:border-amber-400/50 text-slate-200 hover:text-white transition-all text-xs sm:text-sm font-semibold tracking-wider uppercase backdrop-blur-md shadow-[0_4px_15px_rgba(0,0,0,0.5)] active:scale-95 cursor-pointer"
+                            className="animate-video-nudge inline-flex items-center justify-center gap-2.5 px-5 py-3 sm:py-3.5 rounded-xl bg-slate-950/75 hover:bg-amber-500/15 border border-amber-400/45 hover:border-amber-400 text-slate-100 hover:text-white transition-all text-xs sm:text-sm font-semibold tracking-wider uppercase backdrop-blur-md active:scale-95 cursor-pointer"
                         >
-                            <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse" />
-                            <span>Ver Show en Directo <span className="text-amber-200/80 text-xs font-normal normal-case">(1 min)</span></span>
+                            <svg className="w-3.5 h-3.5 text-amber-400 fill-amber-400 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M8 5v14l11-7z" />
+                            </svg>
+                            <span>Ver Show en Directo <span className="text-amber-300/90 text-xs font-normal normal-case">(1 min)</span></span>
                         </button>
                     </div>
 
@@ -177,7 +179,6 @@ const HeroClient = ({ onOpenVideo, onOpenContact }) => {
 export default function HomeClient({ children }) {
     const [isContactOpen, setIsContactOpen] = useState(false);
     const [isVideoOpen, setIsVideoOpen] = useState(false);
-    const [isInlineVideoPlaying, setIsInlineVideoPlaying] = useState(false);
 
     return (
         <div className="bg-[var(--surface-0)] min-h-screen text-slate-200">
@@ -191,78 +192,6 @@ export default function HomeClient({ children }) {
                     onOpenVideo={() => setIsVideoOpen(true)} 
                     onOpenContact={() => setIsContactOpen(true)}
                 />
-
-                {/* Sección destacada de Vídeo en Directo (reproducción bajo demanda) */}
-                <section aria-labelledby="video-showcase-titulo" className="py-12 sm:py-16 px-4 sm:px-8 max-w-5xl mx-auto">
-                    <div className="rounded-3xl bg-white/[0.03] border border-white/10 p-6 sm:p-8 lg:p-10 grid grid-cols-1 md:grid-cols-12 gap-8 items-center shadow-2xl">
-                        <div className="md:col-span-7 space-y-4">
-                            <p className="text-xs uppercase tracking-[0.2em] text-amber-400 font-bold">
-                                Vídeo en directo · 1 minuto
-                            </p>
-                            <h2 id="video-showcase-titulo" className="text-2xl sm:text-3xl font-[Cinzel] font-bold text-white leading-tight">
-                                Mira cómo reacciona el público a centímetros
-                            </h2>
-                            <p className="text-sm sm:text-base text-slate-300 leading-relaxed font-light">
-                                Sin cortes ni efectos de cámara: un minuto real en sala para que veas el ritmo, el humor y la cercanía con los espectadores antes de decidirte.
-                            </p>
-                            <div className="flex flex-wrap items-center gap-3 pt-2">
-                                <button
-                                    type="button"
-                                    onClick={() => setIsInlineVideoPlaying(true)}
-                                    className="inline-flex items-center gap-2.5 px-5 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs sm:text-sm uppercase tracking-wider transition-all cursor-pointer shadow-lg shadow-amber-500/20"
-                                >
-                                    <span>▶</span>
-                                    <span>{isInlineVideoPlaying ? 'Reproduciendo...' : 'Reproducir vídeo'}</span>
-                                </button>
-                                <button
-                                    type="button"
-                                    onClick={() => setIsContactOpen(true)}
-                                    className="inline-flex items-center gap-2 px-4 py-3 rounded-xl border border-white/15 hover:border-amber-400/50 text-slate-200 hover:text-white text-xs sm:text-sm font-semibold transition-colors cursor-pointer"
-                                >
-                                    Consultar disponibilidad
-                                </button>
-                            </div>
-                        </div>
-
-                        <div className="md:col-span-5">
-                            <div className="relative aspect-[9/14] max-h-[420px] mx-auto rounded-2xl overflow-hidden border border-[#d4a853]/30 bg-black shadow-2xl">
-                                {isInlineVideoPlaying ? (
-                                    <video
-                                        src="/videos/show-badulaque.mp4"
-                                        poster="/videos/show-badulaque-poster.webp"
-                                        controls
-                                        autoPlay
-                                        playsInline
-                                        className="w-full h-full object-cover"
-                                    />
-                                ) : (
-                                    <button
-                                        type="button"
-                                        onClick={() => setIsInlineVideoPlaying(true)}
-                                        aria-label="Reproducir vídeo del show en directo de Ángel Ruiz"
-                                        className="group relative w-full h-full block cursor-pointer text-left"
-                                    >
-                                        <img
-                                            src="/videos/show-badulaque-poster.webp"
-                                            alt="Miniatura del show de magia en directo de Ángel Ruiz"
-                                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                                        />
-                                        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
-                                        <div className="absolute inset-0 flex items-center justify-center">
-                                            <span className="w-16 h-16 rounded-full bg-[#d4a853] text-slate-950 flex items-center justify-center shadow-[0_0_30px_rgba(212,168,83,0.6)] group-hover:scale-110 transition-transform text-xl pl-1 font-bold">
-                                                ▶
-                                            </span>
-                                        </div>
-                                        <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs text-white font-medium bg-black/60 backdrop-blur-md px-3 py-2 rounded-xl border border-white/10">
-                                            <span>Show en directo</span>
-                                            <span className="text-amber-300 font-semibold">01:04</span>
-                                        </div>
-                                    </button>
-                                )}
-                            </div>
-                        </div>
-                    </div>
-                </section>
                 
                 {/* Contenido Server-Rendered directo */}
                 <div className="w-full">

@@ -190,6 +190,41 @@ select:focus-visible,
     top: 1rem;
 }
 
+/* Subtle periodic attention nudge for Hero video CTA */
+@keyframes video-nudge {
+    0%, 76%, 100% {
+        transform: translate3d(0, 0, 0) rotate(0deg);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5), 0 0 0 0 rgba(212, 168, 83, 0);
+    }
+    80% {
+        transform: translate3d(-2px, 0, 0) rotate(-1deg);
+        box-shadow: 0 4px 20px rgba(212, 168, 83, 0.35), 0 0 0 4px rgba(212, 168, 83, 0.18);
+    }
+    84% {
+        transform: translate3d(2px, 0, 0) rotate(1deg);
+    }
+    88% {
+        transform: translate3d(-2px, 0, 0) rotate(-0.8deg);
+    }
+    92% {
+        transform: translate3d(2px, 0, 0) rotate(0.8deg);
+    }
+    96% {
+        transform: translate3d(0, 0, 0) rotate(0deg);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5), 0 0 0 8px rgba(212, 168, 83, 0);
+    }
+}
+
+.animate-video-nudge {
+    animation: video-nudge 4.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .animate-video-nudge {
+        animation: none;
+    }
+}
+
 /* Deferred Styles - Unified in single CSS bundle */
 @import './deferred.css';
 
