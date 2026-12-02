@@ -31,7 +31,7 @@ export const metadata = {
 };
 
 const images = [
-    // Bodas (4)
+    // Bodas (6)
     {
         src: "/images/mago-bodas-cocktail-exterior-madrid.webp",
         alt: "Ángel Ruiz compartiendo risas y asombro con invitadas durante un cóctel de boda en exteriores",
@@ -60,7 +60,21 @@ const images = [
         categoryLabel: "Bodas",
         caption: "Momentos íntimos pensados para que los novios y sus invitados compartan un recuerdo único."
     },
-    // Empresas (4)
+    {
+        src: "/images/mago-coctel-eventos-privados-madrid-angel-ruiz.webp",
+        alt: "Ángel Ruiz dinamizando un cóctel con magia de cerca para invitados en Madrid",
+        category: "bodas",
+        categoryLabel: "Bodas",
+        caption: "Magia itinerante durante el cóctel de bienvenida para unir a familiares y amigos."
+    },
+    {
+        src: "/images/magia-al-aire-libre-eventos-madrid.webp",
+        alt: "Espectáculo de magia en vivo al aire libre para invitados en una finca de Madrid",
+        category: "bodas",
+        categoryLabel: "Bodas",
+        caption: "Celebraciones al aire libre en fincas de Madrid con ritmo ágil y participativo."
+    },
+    // Empresas (6)
     {
         src: "/images/evento-angel-ruiz-magia.webp",
         alt: "El ilusionista Ángel Ruiz realizando un espectáculo de magia corporativa para empresas en Madrid",
@@ -90,7 +104,21 @@ const images = [
         position: "object-[center_25%]",
         caption: "Intervenciones adaptadas a lanzamientos de marca, galas y encuentros directivos."
     },
-    // Magia de cerca (4)
+    {
+        src: "/images/magia-cocktail-empresa-madrid.webp",
+        alt: "Ángel Ruiz realizando magia de cóctel entre los invitados de una empresa en Madrid",
+        category: "empresas",
+        categoryLabel: "Empresas",
+        caption: "Rompiendo el hielo entre departamentos y clientes durante el cóctel corporativo."
+    },
+    {
+        src: "/images/mago-eventos-corporativos-risas-madrid.webp",
+        alt: "Complicidad y carcajadas de un asistente ante un juego de cartas en un evento de empresa",
+        category: "empresas",
+        categoryLabel: "Empresas",
+        caption: "Humor cercano e interacción directa que convierte una cena de empresa en un recuerdo compartido."
+    },
+    // Magia de cerca (6)
     {
         src: "/images/cartomagia-close-up-reina-corazones-angel-ruiz.webp",
         alt: "Primer plano de cartomagia con la Reina de Corazones por Ángel Ruiz en Madrid",
@@ -118,6 +146,20 @@ const images = [
         category: "closeup",
         categoryLabel: "Magia de cerca",
         caption: "Sesión de magia de cerca en sala, con el público rodeando el tapete a escasos centímetros."
+    },
+    {
+        src: "/images/cartomagia-angel-ruiz.webp",
+        alt: "Espectadora firmando una carta durante una experiencia de cartomagia de cerca",
+        category: "closeup",
+        categoryLabel: "Magia de cerca",
+        caption: "Tu propia carta firmada como protagonista de un efecto imposible."
+    },
+    {
+        src: "/images/mago-cartomagia-interactiva-publico-madrid.webp",
+        alt: "Ángel Ruiz extendiendo la baraja de cartas a los asistentes en una sesión de magia de cerca",
+        category: "closeup",
+        categoryLabel: "Magia de cerca",
+        caption: "El público elige, mezcla y sostiene las cartas en todo momento."
     }
 ];
 
@@ -155,7 +197,7 @@ export default function GaleriaPage() {
                     <div className="w-24 h-1 bg-gradient-to-r from-transparent via-[#d4a853] to-transparent mx-auto rounded-full mb-8"></div>
                     <p className="text-slate-300 max-w-2xl mx-auto text-sm md:text-base leading-relaxed font-accent">
                         Una selección de momentos capturados en mis últimos eventos. 
-                        Una selección de 12 momentos reales en bodas, eventos de empresa y sesiones de magia de cerca.
+                        Una selección de 18 momentos reales en bodas, eventos de empresa y sesiones de magia de cerca.
                     </p>
                 </div>
 

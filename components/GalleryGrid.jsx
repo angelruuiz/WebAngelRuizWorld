@@ -3,15 +3,15 @@
 import { useState } from 'react';
 import Image from 'next/image';
 
-const CATEGORIES = [
-    { id: 'all', label: 'Todas (12)' },
-    { id: 'bodas', label: 'Bodas' },
-    { id: 'empresas', label: 'Empresas' },
-    { id: 'closeup', label: 'Magia de cerca' },
-];
-
 export default function GalleryGrid({ images }) {
     const [activeCategory, setActiveCategory] = useState('all');
+
+    const categories = [
+        { id: 'all', label: `Todas (${images.length})` },
+        { id: 'bodas', label: `Bodas (${images.filter((i) => i.category === 'bodas').length})` },
+        { id: 'empresas', label: `Empresas (${images.filter((i) => i.category === 'empresas').length})` },
+        { id: 'closeup', label: `Magia de cerca (${images.filter((i) => i.category === 'closeup').length})` },
+    ];
 
     const filteredImages =
         activeCategory === 'all'
@@ -26,7 +26,7 @@ export default function GalleryGrid({ images }) {
                 aria-label="Filtrar fotografías por tipo de evento"
                 className="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3"
             >
-                {CATEGORIES.map((cat) => {
+                {categories.map((cat) => {
                     const isActive = activeCategory === cat.id;
                     return (
                         <button

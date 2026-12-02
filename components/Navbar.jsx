@@ -57,20 +57,18 @@ const Navbar = ({ onOpenContact, isLight = false }) => {
     const navLinks = [
         { name: 'Inicio', href: '/' },
         { 
-            name: 'Espectáculos', 
+            name: 'Particulares', 
             href: '#',
             children: [
-                { name: 'Magia de Cerca (Close-Up)', href: '/mago-close-up-madrid' },
-                { name: 'Cartomagia de Autor', href: '/mago-cartomagia-madrid' },
                 { name: 'Cumpleaños y Fiestas', href: '/particulares/fiestas-cumpleanos-madrid' },
                 { name: 'Comuniones', href: '/particulares/comuniones' },
                 { name: 'Restaurantes', href: '/empresas/mago-para-restaurantes-madrid' },
-                { name: 'Galería de Eventos', href: '/galeria' },
-                { name: 'Clases de Magia', href: '/clases' },
             ]
         },
         { name: 'Bodas', href: '/particulares/bodas' },
         { name: 'Empresas', href: '/empresas' },
+        { name: 'Clases', href: '/clases' },
+        { name: 'Galería', href: '/galeria' },
         { name: 'Sobre mí', href: '/sobre-mi' },
     ];
 
@@ -93,8 +91,8 @@ const Navbar = ({ onOpenContact, isLight = false }) => {
                         />
                     </Link>
                     
-                    {/* Desktop Menu - Clean 5 links + Contacto button, keyboard accessible */}
-                    <div className="hidden md:flex items-center justify-center gap-5 lg:gap-7 xl:gap-9 text-xs font-semibold uppercase tracking-[0.14em]">
+                    {/* Desktop Menu - Clean links + Contacto button, keyboard accessible */}
+                    <div className="hidden md:flex items-center justify-center gap-3.5 lg:gap-5 xl:gap-7 text-xs font-semibold uppercase tracking-[0.12em]">
                         {navLinks.map((link) => {
                             const isDropdownOpen = openDropdown === link.name;
                             return (
