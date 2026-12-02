@@ -25,7 +25,7 @@ const Footer = ({ onOpenContact, isLight = false }) => {
     return (
         <>
         <div className="divider-animated"></div>
-        <footer className={`mt-0 bg-gradient-to-b from-[#030712] via-[#070b14] to-[#030712] text-slate-200 backdrop-blur-sm text-left relative z-10 font-[Inter]`}>
+        <footer className={`mt-0 bg-gradient-to-b from-[#0a0806] via-[#120e0a] to-[#0a0806] text-slate-200 backdrop-blur-sm text-left relative z-10 font-[Inter]`}>
             <div className="w-full px-6 py-16 max-w-7xl mx-auto">
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 items-start">
                     
@@ -51,7 +51,7 @@ const Footer = ({ onOpenContact, isLight = false }) => {
                     {/* Column 2: Servicios & Eventos */}
                     <nav aria-label="Servicios & Eventos" className="space-y-6">
                         <p className="text-lg font-[Cinzel] font-bold text-white tracking-wider">Servicios & Eventos</p>
-                        <div className="flex flex-col gap-3 text-sm text-slate-400">
+                        <div className="flex flex-col gap-3 text-sm text-slate-300">
                             <Link href="/mago-madrid" className="hover:text-[#d4a853] transition-colors w-fit">Mago en Madrid</Link>
                             <Link href="/particulares/bodas" className="hover:text-[#d4a853] transition-colors w-fit">Mago para Bodas</Link>
                             <Link href="/empresas" className="hover:text-[#d4a853] transition-colors w-fit">Mago para Empresas</Link>
@@ -60,7 +60,11 @@ const Footer = ({ onOpenContact, isLight = false }) => {
                             <Link href="/mago-close-up-madrid" className="hover:text-[#d4a853] transition-colors w-fit">Magia de Cerca Close-Up</Link>
                             <Link href="/particulares/fiestas-cumpleanos-madrid" className="hover:text-[#d4a853] transition-colors w-fit">Fiestas y Cumpleaños</Link>
                             <Link href="/particulares/comuniones" className="hover:text-[#d4a853] transition-colors w-fit">Comuniones</Link>
-                            <Link href="/particulares/despedidas-soltera-madrid" className="hover:text-[#d4a853] transition-colors w-fit">Despedidas de Soltera</Link>
+                            <Link href="/clases" className="hover:text-[#d4a853] transition-colors w-fit">Clases de Magia</Link>
+                            <Link href="/galeria" className="hover:text-[#d4a853] transition-colors w-fit">Galería de Eventos</Link>
+                            <Link href="/valoraciones" className="hover:text-[#d4a853] transition-colors w-fit">Valoraciones Reales</Link>
+                            <Link href="/sobre-mi" className="hover:text-[#d4a853] transition-colors w-fit">Sobre Mí</Link>
+                            <Link href="/blog" className="hover:text-[#d4a853] transition-colors w-fit">Blog</Link>
                             <Link href="/contratar-mago-madrid" className="hover:text-[#d4a853] transition-colors w-fit">Tarifas y Dossier</Link>
                         </div>
                     </nav>

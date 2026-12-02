@@ -97,8 +97,8 @@ const HeroClient = ({ onOpenVideo, onOpenContact }) => {
                     </h1>
                     
                     {/* Propuesta de valor limpia y editorial */}
-                    <p className="text-slate-300/90 text-xs sm:text-base md:text-lg leading-relaxed max-w-lg mb-3 sm:mb-4 font-light drop-shadow">
-                        Magia de cerca, cara a cara y con ese punto pícaro que rompe el hielo al instante. Llevo <strong className="text-amber-300 font-semibold">+12 años haciendo magia</strong> participativa que sucede directamente en las manos de tus invitados, con risas y complicidad total.
+                    <p className="text-slate-200 text-sm sm:text-base md:text-lg leading-relaxed max-w-lg mb-4 font-light drop-shadow">
+                        Magia de cerca, cara a cara y con ese punto pícaro que rompe el hielo al instante. <strong className="text-amber-300 font-semibold">+12 años</strong> creando momentos imposibles directamente en las manos de tus invitados.
                     </p>
 
                     {/* Prueba social verificada con Google Reviews */}
@@ -177,6 +177,7 @@ const HeroClient = ({ onOpenVideo, onOpenContact }) => {
 export default function HomeClient({ children }) {
     const [isContactOpen, setIsContactOpen] = useState(false);
     const [isVideoOpen, setIsVideoOpen] = useState(false);
+    const [isInlineVideoPlaying, setIsInlineVideoPlaying] = useState(false);
 
     return (
         <div className="bg-[var(--surface-0)] min-h-screen text-slate-200">
@@ -185,26 +186,134 @@ export default function HomeClient({ children }) {
             
             <Navbar onOpenContact={() => setIsContactOpen(true)} />
 
-            <main>
+            <main id="main-content">
                 <HeroClient 
                     onOpenVideo={() => setIsVideoOpen(true)} 
                     onOpenContact={() => setIsContactOpen(true)}
                 />
+
+                {/* Sección destacada de Vídeo en Directo (reproducción bajo demanda) */}
+                <section aria-labelledby="video-showcase-titulo" className="py-12 sm:py-16 px-4 sm:px-8 max-w-5xl mx-auto">
+                    <div className="rounded-3xl bg-white/[0.03] border border-white/10 p-6 sm:p-8 lg:p-10 grid grid-cols-1 md:grid-cols-12 gap-8 items-center shadow-2xl">
+                        <div className="md:col-span-7 space-y-4">
+                            <p className="text-xs uppercase tracking-[0.2em] text-amber-400 font-bold">
+                                Vídeo en directo · 1 minuto
+                            </p>
+                            <h2 id="video-showcase-titulo" className="text-2xl sm:text-3xl font-[Cinzel] font-bold text-white leading-tight">
+                                Mira cómo reacciona el público a centímetros
+                            </h2>
+                            <p className="text-sm sm:text-base text-slate-300 leading-relaxed font-light">
+                                Sin cortes ni efectos de cámara: un minuto real en sala para que veas el ritmo, el humor y la cercanía con los espectadores antes de decidirte.
+                            </p>
+                            <div className="flex flex-wrap items-center gap-3 pt-2">
+                                <button
+                                    type="button"
+                                    onClick={() => setIsInlineVideoPlaying(true)}
+                                    className="inline-flex items-center gap-2.5 px-5 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs sm:text-sm uppercase tracking-wider transition-all cursor-pointer shadow-lg shadow-amber-500/20"
+                                >
+                                    <span>▶</span>
+                                    <span>{isInlineVideoPlaying ? 'Reproduciendo...' : 'Reproducir vídeo'}</span>
+                                </button>
+                                <button
+                                    type="button"
+                                    onClick={() => setIsContactOpen(true)}
+                                    className="inline-flex items-center gap-2 px-4 py-3 rounded-xl border border-white/15 hover:border-amber-400/50 text-slate-200 hover:text-white text-xs sm:text-sm font-semibold transition-colors cursor-pointer"
+                                >
+                                    Consultar disponibilidad
+                                </button>
+                            </div>
+                        </div>
+
+                        <div className="md:col-span-5">
+                            <div className="relative aspect-[9/14] max-h-[420px] mx-auto rounded-2xl overflow-hidden border border-[#d4a853]/30 bg-black shadow-2xl">
+                                {isInlineVideoPlaying ? (
+                                    <video
+                                        src="/videos/show-badulaque.mp4"
+                                        poster="/videos/show-badulaque-poster.webp"
+                                        controls
+                                        autoPlay
+                                        playsInline
+                                        className="w-full h-full object-cover"
+                                    />
+                                ) : (
+                                    <button
+                                        type="button"
+                                        onClick={() => setIsInlineVideoPlaying(true)}
+                                        aria-label="Reproducir vídeo del show en directo de Ángel Ruiz"
+                                        className="group relative w-full h-full block cursor-pointer text-left"
+                                    >
+                                        <img
+                                            src="/videos/show-badulaque-poster.webp"
+                                            alt="Miniatura del show de magia en directo de Ángel Ruiz"
+                                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                        />
+                                        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+                                        <div className="absolute inset-0 flex items-center justify-center">
+                                            <span className="w-16 h-16 rounded-full bg-[#d4a853] text-slate-950 flex items-center justify-center shadow-[0_0_30px_rgba(212,168,83,0.6)] group-hover:scale-110 transition-transform text-xl pl-1 font-bold">
+                                                ▶
+                                            </span>
+                                        </div>
+                                        <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs text-white font-medium bg-black/60 backdrop-blur-md px-3 py-2 rounded-xl border border-white/10">
+                                            <span>Show en directo</span>
+                                            <span className="text-amber-300 font-semibold">01:04</span>
+                                        </div>
+                                    </button>
+                                )}
+                            </div>
+                        </div>
+                    </div>
+                </section>
                 
                 {/* Contenido Server-Rendered directo */}
                 <div className="w-full">
                     {children}
                 </div>
 
+                {/* Pruebas de confianza antes del formulario completo */}
+                <section aria-labelledby="confianza-previa-form" className="py-10 px-4 sm:px-8 max-w-5xl mx-auto">
+                    <div className="rounded-3xl bg-white/[0.02] border border-white/10 p-6 sm:p-8">
+                        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 pb-4 border-b border-white/10">
+                            <div>
+                                <p className="text-xs uppercase tracking-[0.2em] text-amber-400 font-bold mb-1">Opiniones verificadas</p>
+                                <h2 id="confianza-previa-form" className="font-[Cinzel] text-xl sm:text-2xl text-white font-bold">
+                                    Lo que dicen quienes ya han vivido la magia
+                                </h2>
+                            </div>
+                            <a
+                                href="https://www.google.com/search?q=%C3%81ngel+Ruiz+Mago+e+Ilusionista&si=AE1YtOpq69kQPYJq7TIn_jext5SiMwQcb6Hqfr7QepP6tJJpjxxm8uN8Zj8gXbRThCA0dqOTKKnoP1rdWc4GqyqO2bKbWfqsHXjGeyQRTmrHnWHBn9wKhEzJxiJeiVnIQ6f7Qe-aM4TANzD10CaC73LbtE26xVuKIQ%3D%3D"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-500/10 border border-amber-400/30 text-amber-300 text-xs font-semibold hover:bg-amber-500/20 transition-colors w-fit"
+                            >
+                                <span>★★★★★ 5.0 · +60 reseñas en Google ↗</span>
+                            </a>
+                        </div>
+                        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm text-slate-200">
+                            <blockquote className="p-4 rounded-2xl bg-black/30 border border-white/[0.07]">
+                                <p className="font-light leading-relaxed mb-3">“Rompió el hielo en el cóctel de nuestra boda desde el minuto uno. Todos los invitados nos preguntaron por él.”</p>
+                                <footer className="text-xs text-amber-300 font-semibold">Boda en Madrid · Reseña Google</footer>
+                            </blockquote>
+                            <blockquote className="p-4 rounded-2xl bg-black/30 border border-white/[0.07]">
+                                <p className="font-light leading-relaxed mb-3">“Cercano, elegante y con un humor genial. Hizo que la cena de empresa pasara de correcta a inolvidable.”</p>
+                                <footer className="text-xs text-amber-300 font-semibold">Evento Corporativo · Reseña Google</footer>
+                            </blockquote>
+                            <blockquote className="p-4 rounded-2xl bg-black/30 border border-white/[0.07]">
+                                <p className="font-light leading-relaxed mb-3">“Magia increíble a dos palmos de la cara. Trato directo, puntual y facilísimo de organizar.”</p>
+                                <footer className="text-xs text-amber-300 font-semibold">Celebración Privada · Reseña Google</footer>
+                            </blockquote>
+                        </div>
+                    </div>
+                </section>
+
                 {/* Sección de Formulario dedicada en página (accesible también vía scroll) */}
                 <section id="presupuesto-form" className="py-16 sm:py-24 px-4 sm:px-8 bg-surface-0 relative border-t border-white/5">
                     <div className="max-w-2xl mx-auto">
                         <div className="text-center mb-8">
-                            <p className="text-[11px] uppercase tracking-[0.25em] text-amber-400 font-bold mb-2">Presupuesto en menos de 1h</p>
+                            <p className="text-xs uppercase tracking-[0.25em] text-amber-400 font-bold mb-2">Presupuesto en menos de 1h</p>
                             <h2 className="font-[Cinzel] text-2xl sm:text-3xl md:text-4xl text-white font-bold mb-3">
                                 Pide Presupuesto Sin Compromiso
                             </h2>
-                            <p className="text-sm text-slate-400 max-w-md mx-auto">
+                            <p className="text-sm sm:text-base text-slate-300 max-w-md mx-auto">
                                 Cuéntame los detalles de tu evento y te enviaré una propuesta adaptada con disponibilidad y tarifas en menos de una hora.
                             </p>
                         </div>

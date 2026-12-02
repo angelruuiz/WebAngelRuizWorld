@@ -182,23 +182,23 @@ export default function Page() {
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="p-8 rounded-3xl bg-slate-950/60 border border-white/10 backdrop-blur-xl hover:border-amber-400/50 transition-all duration-300">
-              <div className="text-amber-400 text-xs uppercase tracking-widest font-semibold mb-3">Métrica 01</div>
-              <div className="text-4xl md:text-5xl font-[Cinzel] font-bold text-white mb-2">+340%</div>
-              <div className="text-amber-400/90 text-sm font-medium">Retención del Mensaje</div>
-              <p className="mt-3 text-xs text-slate-400 leading-relaxed font-light">Los mensajes clave integrados en ilusiones se graban en la memoria a largo plazo de los asistentes.</p>
+            <div className="p-8 rounded-3xl bg-white/[0.03] border border-white/10 backdrop-blur-xl hover:border-amber-400/50 transition-all duration-300">
+              <div className="text-amber-400 text-xs uppercase tracking-widest font-semibold mb-3">Clave 01</div>
+              <div className="text-3xl md:text-4xl font-[Cinzel] font-bold text-white mb-2">Sin Escenario</div>
+              <div className="text-amber-300 text-sm font-medium">Magia entre Mesas</div>
+              <p className="mt-3 text-xs sm:text-sm text-slate-300 leading-relaxed font-light">La magia ocurre en las manos de los comensales durante el cóctel o entre platos, sin cortar el ritmo de la cena.</p>
             </div>
-            <div className="p-8 rounded-3xl bg-slate-950/60 border border-white/10 backdrop-blur-xl hover:border-amber-400/50 transition-all duration-300">
-              <div className="text-amber-400 text-xs uppercase tracking-widest font-semibold mb-3">Métrica 02</div>
-              <div className="text-4xl md:text-5xl font-[Cinzel] font-bold text-white mb-2">x3</div>
-              <div className="text-amber-400/90 text-sm font-medium">Conexión y Networking</div>
-              <p className="mt-3 text-xs text-slate-400 leading-relaxed font-light">Interacción fluida que elimina barreras jerárquicas y conecta a directivos y empleados con humor inteligente.</p>
+            <div className="p-8 rounded-3xl bg-white/[0.03] border border-white/10 backdrop-blur-xl hover:border-amber-400/50 transition-all duration-300">
+              <div className="text-amber-400 text-xs uppercase tracking-widest font-semibold mb-3">Clave 02</div>
+              <div className="text-3xl md:text-4xl font-[Cinzel] font-bold text-white mb-2">5.0 ★</div>
+              <div className="text-amber-300 text-sm font-medium">+60 Reseñas en Google</div>
+              <p className="mt-3 text-xs sm:text-sm text-slate-300 leading-relaxed font-light">Interacción fluida que rompe el hielo y conecta a equipos y directivos con humor inteligente y cercanía.</p>
             </div>
-            <div className="p-8 rounded-3xl bg-slate-950/60 border border-white/10 backdrop-blur-xl hover:border-amber-400/50 transition-all duration-300">
-              <div className="text-amber-400 text-xs uppercase tracking-widest font-semibold mb-3">Métrica 03</div>
-              <div className="text-4xl md:text-5xl font-[Cinzel] font-bold text-white mb-2">100%</div>
-              <div className="text-amber-400/90 text-sm font-medium">Personalización de Marca</div>
-              <p className="mt-3 text-xs text-slate-400 leading-relaxed font-light">El show se adapta 100% a los valores, eslóganes y momentos clave de la celebración de tu empresa.</p>
+            <div className="p-8 rounded-3xl bg-white/[0.03] border border-white/10 backdrop-blur-xl hover:border-amber-400/50 transition-all duration-300">
+              <div className="text-amber-400 text-xs uppercase tracking-widest font-semibold mb-3">Clave 03</div>
+              <div className="text-3xl md:text-4xl font-[Cinzel] font-bold text-white mb-2">A Medida</div>
+              <div className="text-amber-300 text-sm font-medium">Personalización de Marca</div>
+              <p className="mt-3 text-xs sm:text-sm text-slate-300 leading-relaxed font-light">Posibilidad de integrar los valores, mensajes o producto de tu empresa dentro de los efectos finales.</p>
             </div>
           </div>
         </div>

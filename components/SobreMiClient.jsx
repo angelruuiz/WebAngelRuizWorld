@@ -75,12 +75,12 @@ export default function SobreMiClient({ children }) {
     const [isContactOpen, setIsContactOpen] = useState(false);
     
     return (
-        <div className="bg-slate-950 min-h-screen text-slate-200">
+        <div className="bg-[var(--surface-0)] min-h-screen text-slate-200">
             <MagicCursor />
             <ParticleBackground />
             <Navbar onOpenContact={() => setIsContactOpen(true)} />
 
-            <main className="relative z-10 pt-32 pb-24 px-6 max-w-7xl mx-auto">
+            <main id="main-content" className="relative z-10 pt-32 pb-24 px-6 max-w-7xl mx-auto">
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-24 items-start font-bold">
                     <motion.div 
                         initial={{ opacity: 0, x: -50 }} 

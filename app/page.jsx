@@ -60,15 +60,15 @@ const SEOContent = () => {
                     <section aria-labelledby="seccion-ilusionismo-autor" className="mb-20 sm:mb-28">
                         <div className="relative rounded-3xl p-6 sm:p-10 lg:p-12 bg-gradient-to-b from-white/[0.03] via-white/[0.015] to-transparent border border-white/[0.08] backdrop-blur-sm">
                             <div className="max-w-3xl mb-8 sm:mb-10">
-                                <p className="text-[11px] sm:text-xs uppercase tracking-[0.25em] font-bold text-amber-400 mb-3 flex items-center gap-2">
+                                <p className="text-xs uppercase tracking-[0.25em] font-bold text-amber-400 mb-3 flex items-center gap-2">
                                     <span className="w-1.5 h-1.5 rounded-full bg-amber-400" />
                                     <span>Ilusionismo de Autor · Escuela Dani DaOrtiz</span>
                                 </p>
                                 <h2 id="seccion-ilusionismo-autor" className="text-2xl sm:text-3xl md:text-4xl font-[Cinzel] font-bold text-white tracking-wide leading-tight mb-4">
-                                    Asombro Inteligente para Celebraciones de Élite en Madrid
+                                    Asombro Cercano para Celebraciones en Madrid
                                 </h2>
-                                <p className="text-sm sm:text-base md:text-lg text-slate-300/90 leading-relaxed font-light">
-                                    Especialista en magia de cerca (<em className="text-amber-300 not-italic font-normal">close-up</em>) y <Link href="/mago-cartomagia-madrid" className="text-amber-400 hover:underline">cartomagia de autor</Link>. Una experiencia de alta sofisticación diseñada para ocurrir a escasos centímetros de tus invitados, sin escenarios ni artificios.
+                                <p className="text-sm sm:text-base md:text-lg text-slate-200 leading-relaxed font-light">
+                                    Especialista en magia de cerca (<em className="text-amber-300 not-italic font-normal">close-up</em>) y <Link href="/mago-cartomagia-madrid" className="text-amber-400 hover:underline">cartomagia de autor</Link>. Una experiencia diseñada para ocurrir a escasos centímetros de tus invitados, sin escenarios ni artificios.
                                 </p>
                             </div>
 
@@ -99,15 +99,15 @@ const SEOContent = () => {
                                 <div className="lg:col-span-5 grid grid-cols-3 gap-3 p-4 sm:p-5 rounded-2xl bg-black/40 border border-white/[0.06] text-center">
                                     <div className="space-y-1">
                                         <p className="text-xl sm:text-2xl font-[Cinzel] font-bold text-amber-400">+12</p>
-                                        <p className="text-[11px] text-slate-400 uppercase tracking-wider">Años de Magia</p>
+                                        <p className="text-xs text-slate-300 uppercase tracking-wider">Años de Magia</p>
                                     </div>
                                     <div className="space-y-1 border-x border-white/[0.08]">
                                         <p className="text-xl sm:text-2xl font-[Cinzel] font-bold text-amber-400">5.0 ★</p>
-                                        <p className="text-[11px] text-slate-400 uppercase tracking-wider">+60 Reseñas Google</p>
+                                        <p className="text-xs text-slate-300 uppercase tracking-wider">+60 Reseñas Google</p>
                                     </div>
                                     <div className="space-y-1">
                                         <p className="text-xl sm:text-2xl font-[Cinzel] font-bold text-amber-400">100%</p>
-                                        <p className="text-[11px] text-slate-400 uppercase tracking-wider">Sin Escenario</p>
+                                        <p className="text-xs text-slate-300 uppercase tracking-wider">Sin Escenario</p>
                                     </div>
                                 </div>
                             </div>

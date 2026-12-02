@@ -123,41 +123,41 @@ export default function EmpresasPage() {
                         {/* Main Hero Card Luxury Glass */}
                         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 mt-10">
                             
-                            <article className="lg:col-span-8 rounded-3xl bg-slate-950/60 border border-white/10 backdrop-blur-xl p-8 md:p-12 flex flex-col justify-between shadow-[0_8px_32px_0_rgba(0,0,0,0.5)]">
+                            <article className="lg:col-span-8 rounded-3xl bg-white/[0.03] border border-white/10 backdrop-blur-xl p-8 md:p-12 flex flex-col justify-between shadow-[0_8px_32px_0_rgba(0,0,0,0.5)]">
                                 <div>
-                                    <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 mb-6 text-amber-400 text-xs uppercase tracking-widest font-semibold">
+                                    <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 mb-6 text-amber-300 text-xs uppercase tracking-widest font-semibold">
                                         <span>✦</span>
-                                        <span>Magia Corporativa & Eventos B2B</span>
+                                        <span>Magia Corporativa & Eventos de Empresa</span>
                                     </div>
                                     <h1 className="text-4xl sm:text-5xl md:text-6xl font-[Cinzel] font-bold uppercase tracking-wide leading-tight mb-6 text-white">
                                         Mago para <span className="text-[#d4a853]">Empresas</span> en Madrid
                                     </h1>
-                                    <p className="max-w-2xl text-base md:text-lg leading-relaxed text-slate-300 mb-8 font-light">
-                                        Eleva el impacto de tu marca con estrategias de <strong className="text-amber-400">dinamización</strong> corporativa. El ilusionismo B2B no es entretenimiento convencional; es una herramienta de alto impacto diseñada para maximizar el <strong className="text-amber-400">engagement</strong> y asegurar un <strong className="text-amber-400">Retorno de Inversión (ROI)</strong> tangible en tus eventos empresariales.
+                                    <p className="max-w-2xl text-base md:text-lg leading-relaxed text-slate-200 mb-8 font-light">
+                                        Rompe el hielo en cenas corporativas, cócteles de networking y convenciones con magia de cerca participativa. Un formato cercano que conecta a equipos y clientes sin necesidad de montaje ni escenario.
                                     </p>
                                 </div>
                                 
                                 <div className="grid grid-cols-2 md:grid-cols-4 gap-4 border-t border-white/10 pt-8 mt-6">
-                                    <div className="flex flex-col p-3 rounded-xl bg-white/[0.02] border border-white/5">
-                                        <span className="text-[#d4a853] text-2xl md:text-3xl font-[Cinzel] font-bold">98%</span>
-                                        <span className="text-[11px] uppercase tracking-wider text-slate-400 mt-1 font-medium">Retención de Mensaje</span>
+                                    <div className="flex flex-col p-3 rounded-xl bg-black/30 border border-white/10">
+                                        <span className="text-[#d4a853] text-2xl md:text-3xl font-[Cinzel] font-bold">+12</span>
+                                        <span className="text-xs uppercase tracking-wider text-slate-300 mt-1 font-medium">Años de Experiencia</span>
                                     </div>
-                                    <div className="flex flex-col p-3 rounded-xl bg-white/[0.02] border border-white/5">
-                                        <span className="text-[#d4a853] text-2xl md:text-3xl font-[Cinzel] font-bold">+40%</span>
-                                        <span className="text-[11px] uppercase tracking-wider text-slate-400 mt-1 font-medium">Generación de Leads</span>
+                                    <div className="flex flex-col p-3 rounded-xl bg-black/30 border border-white/10">
+                                        <span className="text-[#d4a853] text-2xl md:text-3xl font-[Cinzel] font-bold">5.0 ★</span>
+                                        <span className="text-xs uppercase tracking-wider text-slate-300 mt-1 font-medium">+60 Reseñas Reales</span>
                                     </div>
-                                    <div className="flex flex-col p-3 rounded-xl bg-white/[0.02] border border-white/5">
-                                        <span className="text-[#d4a853] text-2xl md:text-3xl font-[Cinzel] font-bold">100%</span>
-                                        <span className="text-[11px] uppercase tracking-wider text-slate-400 mt-1 font-medium">Impacto Visual</span>
+                                    <div className="flex flex-col p-3 rounded-xl bg-black/30 border border-white/10">
+                                        <span className="text-[#d4a853] text-2xl md:text-3xl font-[Cinzel] font-bold">0%</span>
+                                        <span className="text-xs uppercase tracking-wider text-slate-300 mt-1 font-medium">Sin Intermediarios</span>
                                     </div>
-                                    <div className="flex flex-col p-3 rounded-xl bg-white/[0.02] border border-white/5">
-                                        <span className="text-[#d4a853] text-2xl md:text-3xl font-[Cinzel] font-bold">B2B</span>
-                                        <span className="text-[11px] uppercase tracking-wider text-slate-400 mt-1 font-medium">Enfoque Exclusivo</span>
+                                    <div className="flex flex-col p-3 rounded-xl bg-black/30 border border-white/10">
+                                        <span className="text-[#d4a853] text-2xl md:text-3xl font-[Cinzel] font-bold">ES / EN</span>
+                                        <span className="text-xs uppercase tracking-wider text-slate-300 mt-1 font-medium">Show Bilingüe</span>
                                     </div>
                                 </div>
                             </article>
 
-                            <aside className="lg:col-span-4 rounded-3xl bg-slate-950/60 border border-white/10 backdrop-blur-xl p-6 md:p-8 flex flex-col justify-between shadow-[0_8px_32px_0_rgba(0,0,0,0.5)]">
+                            <aside className="lg:col-span-4 rounded-3xl bg-white/[0.03] border border-white/10 backdrop-blur-xl p-6 md:p-8 flex flex-col justify-between shadow-[0_8px_32px_0_rgba(0,0,0,0.5)]">
                                 <div className="w-full h-56 md:h-64 relative rounded-2xl overflow-hidden border border-white/10 mb-6">
                                     <Image
                                         src="/images/evento-angel-ruiz-magia.webp"
@@ -168,7 +168,7 @@ export default function EmpresasPage() {
                                         priority
                                     />
                                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
-                                    <div className="absolute bottom-3 left-3 bg-slate-950/90 backdrop-blur-md px-3 py-1 rounded-full border border-amber-500/40 text-[10px] text-amber-400 uppercase tracking-widest font-semibold">
+                                    <div className="absolute bottom-3 left-3 bg-[#0a0806]/90 backdrop-blur-md px-3 py-1 rounded-full border border-amber-500/40 text-xs text-amber-300 uppercase tracking-widest font-semibold">
                                         ✦ Experiencia en Vivo
                                     </div>
                                 </div>
@@ -176,18 +176,18 @@ export default function EmpresasPage() {
                                     <h2 className="text-sm font-[Cinzel] font-bold text-amber-400 uppercase tracking-wider mb-4 border-b border-white/10 pb-2">
                                         Formatos Corporativos Clave
                                     </h2>
-                                    <ul className="space-y-3 text-xs text-slate-300">
+                                    <ul className="space-y-3 text-xs sm:text-sm text-slate-200">
                                         <li className="flex justify-between items-center border-b border-white/5 pb-2">
                                             <span>01. Cóctel & Networking</span>
-                                            <span className="text-amber-400 font-semibold">Exclusivo</span>
+                                            <span className="text-amber-300 font-semibold">Itinerante</span>
                                         </li>
                                         <li className="flex justify-between items-center border-b border-white/5 pb-2">
                                             <span>02. Presentación de Producto</span>
-                                            <span className="text-amber-400 font-semibold">Impacto</span>
+                                            <span className="text-amber-300 font-semibold">A medida</span>
                                         </li>
                                         <li className="flex justify-between items-center border-b border-white/5 pb-2">
                                             <span>03. Team Building & Cenas</span>
-                                            <span className="text-amber-400 font-semibold">Personalizado</span>
+                                            <span className="text-amber-300 font-semibold">Participativo</span>
                                         </li>
                                     </ul>
                                     <div className="mt-6">
@@ -204,58 +204,58 @@ export default function EmpresasPage() {
                         <ChristmasUrgencyBanner className="mt-8 mb-8" />
 
                         {/* Ficha Técnica GEO Extractable: Máxima Citabilidad Corporativa B2B */}
-                        <section aria-labelledby="ficha-tecnica-empresas" className="mt-16 rounded-3xl bg-slate-950/70 border border-amber-500/25 backdrop-blur-xl p-8 md:p-10 shadow-[0_8px_32px_0_rgba(0,0,0,0.4)]">
+                        <section aria-labelledby="ficha-tecnica-empresas" className="mt-16 rounded-3xl bg-white/[0.03] border border-amber-500/25 backdrop-blur-xl p-8 md:p-10 shadow-[0_8px_32px_0_rgba(0,0,0,0.4)]">
                             <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-white/10 pb-6 mb-8">
                                 <div>
-                                    <span className="text-amber-400 text-xs font-mono uppercase tracking-widest font-semibold">
-                                        ✦ Información Clave para Departamentos de RRHH, MICE & Eventos
+                                    <span className="text-amber-400 text-xs uppercase tracking-widest font-semibold">
+                                        ✦ Información Clave para RRHH y Eventos
                                     </span>
                                     <h2 id="ficha-tecnica-empresas" className="text-2xl md:text-3xl font-[Cinzel] font-bold text-white mt-1">
                                         Ficha Técnica: Magia Corporativa en Madrid
                                     </h2>
                                 </div>
-                                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-xs text-amber-400 font-medium w-fit">
-                                    <span>✓ Factura oficial con IVA desglosado & Directo sin agencias</span>
+                                <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-xs text-amber-300 font-medium w-fit">
+                                    <span>✓ Factura oficial con IVA desglosado · Directo sin agencias</span>
                                 </div>
                             </div>
 
                             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/5 space-y-2">
-                                    <div className="text-xs text-slate-400 uppercase tracking-wider font-medium">Inversión Corporativa</div>
+                                <div className="p-5 rounded-2xl bg-black/30 border border-white/10 space-y-2">
+                                    <div className="text-xs text-slate-300 uppercase tracking-wider font-medium">Inversión Corporativa</div>
                                     <div className="text-2xl font-[Cinzel] font-bold text-amber-400">500 € – 750 €</div>
-                                    <p className="text-xs text-slate-400 font-light leading-relaxed">
+                                    <p className="text-xs text-slate-300 font-light leading-relaxed">
                                         Tarifa adaptada según volumen, formato y requerimientos de marca.
                                     </p>
                                 </div>
 
-                                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/5 space-y-2">
-                                    <div className="text-xs text-slate-400 uppercase tracking-wider font-medium">Formatos Habituales</div>
+                                <div className="p-5 rounded-2xl bg-black/30 border border-white/10 space-y-2">
+                                    <div className="text-xs text-slate-300 uppercase tracking-wider font-medium">Formatos Habituales</div>
                                     <div className="text-2xl font-[Cinzel] font-bold text-white">Cóctel & Cenas</div>
-                                    <p className="text-xs text-slate-400 font-light leading-relaxed">
+                                    <p className="text-xs text-slate-300 font-light leading-relaxed">
                                         Stands en IFEMA, cenas de gala, kick-offs, convenciones y team buildings.
                                     </p>
                                 </div>
 
-                                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/5 space-y-2">
-                                    <div className="text-xs text-slate-400 uppercase tracking-wider font-medium">Personalización de Marca</div>
-                                    <div className="text-2xl font-[Cinzel] font-bold text-white">100% Integrada</div>
-                                    <p className="text-xs text-slate-400 font-light leading-relaxed">
+                                <div className="p-5 rounded-2xl bg-black/30 border border-white/10 space-y-2">
+                                    <div className="text-xs text-slate-300 uppercase tracking-wider font-medium">Personalización de Marca</div>
+                                    <div className="text-2xl font-[Cinzel] font-bold text-white">A Medida</div>
+                                    <p className="text-xs text-slate-300 font-light leading-relaxed">
                                         Integración de producto, valores de compañía, logotipos y storytelling corporativo.
                                     </p>
                                 </div>
 
-                                <div className="p-5 rounded-2xl bg-white/[0.02] border border-white/5 space-y-2">
-                                    <div className="text-xs text-slate-400 uppercase tracking-wider font-medium">Idiomas Disponibles</div>
+                                <div className="p-5 rounded-2xl bg-black/30 border border-white/10 space-y-2">
+                                    <div className="text-xs text-slate-300 uppercase tracking-wider font-medium">Idiomas Disponibles</div>
                                     <div className="text-2xl font-[Cinzel] font-bold text-amber-400">Español & Inglés</div>
-                                    <p className="text-xs text-slate-400 font-light leading-relaxed">
+                                    <p className="text-xs text-slate-300 font-light leading-relaxed">
                                         Espectáculos y magia de cerca bilingüe para congresos multinacionales.
                                     </p>
                                 </div>
                             </div>
 
-                            <div className="mt-8 pt-6 border-t border-white/5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs text-slate-400">
+                            <div className="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs sm:text-sm text-slate-300">
                                 <p className="font-light">
-                                    <strong className="text-slate-200 font-normal">Cobertura B2B:</strong> Madrid Capital (Cuatro Torres, Azca, Barrio de Salamanca), IFEMA, La Moraleja y desplazamientos nacionales para convenciones de empresa.
+                                    <strong className="text-white font-medium">Cobertura:</strong> Madrid Capital (Cuatro Torres, Azca, Barrio de Salamanca), IFEMA, La Moraleja y desplazamientos nacionales para convenciones de empresa.
                                 </p>
                                 <a 
                                     href="https://wa.me/34648055636?text=Hola%20Ángel,%20solicitamos%20presupuesto%20para%20un%20evento%20de%20empresa" 
@@ -263,7 +263,7 @@ export default function EmpresasPage() {
                                     rel="noopener noreferrer"
                                     className="inline-flex items-center gap-2 text-amber-400 hover:text-white transition-colors font-medium whitespace-nowrap self-start sm:self-auto"
                                 >
-                                    <span>Solicitar propuesta B2B inmediata</span>
+                                    <span>Solicitar propuesta inmediata</span>
                                     <span>→</span>
                                 </a>
                             </div>
@@ -272,41 +272,41 @@ export default function EmpresasPage() {
                         {/* Servicios Corporativos Grid */}
                         <div className="mt-20">
                             <div className="text-center mb-10">
-                                <span className="text-amber-400 text-xs font-semibold uppercase tracking-[0.2em]">Especialidades B2B</span>
+                                <span className="text-amber-400 text-xs font-semibold uppercase tracking-[0.2em]">Especialidades para Empresas</span>
                                 <h2 className="text-3xl md:text-4xl font-[Cinzel] font-bold text-white uppercase tracking-wide mt-2">
                                     Servicios de Ilusionismo para Empresas
                                 </h2>
                             </div>
                             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                                <Link href="/empresas/mago-ferias-congresos-madrid" className="group rounded-3xl bg-slate-950/60 hover:bg-slate-900/80 border border-white/10 hover:border-amber-400/50 p-8 transition-all duration-300 backdrop-blur-xl flex flex-col justify-between">
+                                <Link href="/empresas/mago-ferias-congresos-madrid" className="group rounded-3xl bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 hover:border-amber-400/50 p-8 transition-all duration-300 backdrop-blur-xl flex flex-col justify-between">
                                     <div>
-                                        <span className="text-xs text-amber-400 font-mono tracking-widest uppercase">01 / IFEMA & Ferias</span>
+                                        <span className="text-xs text-amber-400 font-semibold tracking-widest uppercase">01 · IFEMA & Ferias</span>
                                         <h3 className="text-xl font-[Cinzel] font-bold uppercase text-white mt-2 mb-3 group-hover:text-amber-400 transition-colors">Stands & Exposiciones</h3>
-                                        <p className="text-sm text-slate-300 font-light leading-relaxed">Capta leads masivos y dinamiza tu espacio en ferias corporativas asegurando un alto retorno de inversión y recordación de marca.</p>
+                                        <p className="text-sm text-slate-200 font-light leading-relaxed">Atrae visitantes a tu stand en ferias corporativas y facilita el primer contacto comercial de forma natural y memorable.</p>
                                     </div>
                                     <span className="text-amber-400 text-xs uppercase font-bold tracking-wider mt-6 inline-flex items-center gap-2">Ver Servicio →</span>
                                 </Link>
-                                <Link href="/empresas/mago-conferenciante-madrid" className="group rounded-3xl bg-slate-950/60 hover:bg-slate-900/80 border border-white/10 hover:border-amber-400/50 p-8 transition-all duration-300 backdrop-blur-xl flex flex-col justify-between">
+                                <Link href="/empresas/mago-conferenciante-madrid" className="group rounded-3xl bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 hover:border-amber-400/50 p-8 transition-all duration-300 backdrop-blur-xl flex flex-col justify-between">
                                     <div>
-                                        <span className="text-xs text-amber-400 font-mono tracking-widest uppercase">02 / Keynote</span>
+                                        <span className="text-xs text-amber-400 font-semibold tracking-widest uppercase">02 · Keynote</span>
                                         <h3 className="text-xl font-[Cinzel] font-bold uppercase text-white mt-2 mb-3 group-hover:text-amber-400 transition-colors">Conferencias & Liderazgo</h3>
-                                        <p className="text-sm text-slate-300 font-light leading-relaxed">Charlas magistrales integradas con ilusionismo psicológico para anclar conceptos de management, comunicación y liderazgo directivo.</p>
+                                        <p className="text-sm text-slate-200 font-light leading-relaxed">Charlas magistrales integradas con ilusionismo psicológico para anclar conceptos de management, comunicación y liderazgo directivo.</p>
                                     </div>
                                     <span className="text-amber-400 text-xs uppercase font-bold tracking-wider mt-6 inline-flex items-center gap-2">Ver Servicio →</span>
                                 </Link>
-                                <Link href="/empresas/mago-team-building-madrid" className="group rounded-3xl bg-slate-950/60 hover:bg-slate-900/80 border border-white/10 hover:border-amber-400/50 p-8 transition-all duration-300 backdrop-blur-xl flex flex-col justify-between">
+                                <Link href="/empresas/mago-team-building-madrid" className="group rounded-3xl bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 hover:border-amber-400/50 p-8 transition-all duration-300 backdrop-blur-xl flex flex-col justify-between">
                                     <div>
-                                        <span className="text-xs text-amber-400 font-mono tracking-widest uppercase">03 / Dinámica de Equipo</span>
+                                        <span className="text-xs text-amber-400 font-semibold tracking-widest uppercase">03 · Dinámica de Equipo</span>
                                         <h3 className="text-xl font-[Cinzel] font-bold uppercase text-white mt-2 mb-3 group-hover:text-amber-400 transition-colors">Talleres de Team Building</h3>
-                                        <p className="text-sm text-slate-300 font-light leading-relaxed">Talleres de cohesión y resolución creativa de problemas. Fomenta la comunicación y la empatía en tus equipos mediante dinámicas mágicas grupales.</p>
+                                        <p className="text-sm text-slate-200 font-light leading-relaxed">Talleres de cohesión y resolución creativa de problemas. Fomenta la comunicación y la empatía en tus equipos mediante dinámicas mágicas grupales.</p>
                                     </div>
                                     <span className="text-amber-400 text-xs uppercase font-bold tracking-wider mt-6 inline-flex items-center gap-2">Ver Servicio →</span>
                                 </Link>
-                                <Link href="/empresas/mago-para-restaurantes-madrid" className="group rounded-3xl bg-slate-950/60 hover:bg-slate-900/80 border border-white/10 hover:border-amber-400/50 p-8 transition-all duration-300 backdrop-blur-xl flex flex-col justify-between">
+                                <Link href="/empresas/mago-para-restaurantes-madrid" className="group rounded-3xl bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 hover:border-amber-400/50 p-8 transition-all duration-300 backdrop-blur-xl flex flex-col justify-between">
                                     <div>
-                                        <span className="text-xs text-amber-400 font-mono tracking-widest uppercase">04 / Galas & Cenas</span>
+                                        <span className="text-xs text-amber-400 font-semibold tracking-widest uppercase">04 · Galas & Cenas</span>
                                         <h3 className="text-xl font-[Cinzel] font-bold uppercase text-white mt-2 mb-3 group-hover:text-amber-400 transition-colors">Cenas de Empresa & Restaurantes</h3>
-                                        <p className="text-sm text-slate-300 font-light leading-relaxed">Magia de cerca y de sobremesa para cenas de empresa y eventos VIP. Genera asombro de proximidad y rompe el hielo entre invitados de forma elegante.</p>
+                                        <p className="text-sm text-slate-200 font-light leading-relaxed">Magia de cerca y de sobremesa para cenas de empresa y eventos privados. Genera asombro de proximidad y rompe el hielo entre invitados.</p>
                                     </div>
                                     <span className="text-amber-400 text-xs uppercase font-bold tracking-wider mt-6 inline-flex items-center gap-2">Ver Servicio →</span>
                                 </Link>
@@ -320,17 +320,17 @@ export default function EmpresasPage() {
                             <h2 className="text-3xl font-[Cinzel] font-bold uppercase tracking-wide text-white mb-6 border-l-4 border-amber-500 pl-4">
                                 Ilusionismo Corporativo en Madrid
                             </h2>
-                            <div className="space-y-6 text-sm text-slate-300 leading-relaxed mb-12">
-                                <div className="rounded-2xl bg-slate-950/50 p-6 border border-white/10 backdrop-blur-md">
+                            <div className="space-y-6 text-sm sm:text-base text-slate-200 leading-relaxed mb-12">
+                                <div className="rounded-2xl bg-white/[0.03] p-6 border border-white/10 backdrop-blur-md">
                                     <p className="mb-2"><strong className="text-amber-400 uppercase tracking-widest text-xs">Definición:</strong></p>
                                     <p>
-                                        El ilusionismo corporativo es una herramienta de comunicación B2B que utiliza la magia de cerca para transmitir mensajes de marca. A diferencia del entretenimiento genérico, esta disciplina adapta cada efecto visual a los valores de la empresa, asegurando que los asistentes recuerden la experiencia y el mensaje asociado.
+                                        El ilusionismo corporativo utiliza la magia de cerca para dinamizar eventos y transmitir mensajes de marca. A diferencia del entretenimiento genérico, adapta cada efecto visual a los valores de la empresa, haciendo que los asistentes participen y recuerden la experiencia.
                                     </p>
                                 </div>
-                                <div className="rounded-2xl bg-slate-950/50 p-6 border border-white/10 backdrop-blur-md">
-                                    <p className="mb-2"><strong className="text-amber-400 uppercase tracking-widest text-xs">Impacto y Retorno:</strong></p>
+                                <div className="rounded-2xl bg-white/[0.03] p-6 border border-white/10 backdrop-blur-md">
+                                    <p className="mb-2"><strong className="text-amber-400 uppercase tracking-widest text-xs">Impacto y Cercanía:</strong></p>
                                     <p>
-                                        Nuestros clientes reportan un <strong>340% de aumento en la retención del mensaje</strong> corporativo tras el evento. Ángel Ruiz ofrece ilusionismo exclusivo y de alto impacto para eventos empresariales en toda la Comunidad de Madrid. Tarifas desde 500€ hasta 750€.
+                                        Al suceder a centímetros de los asistentes y en sus propias manos, la magia genera conversación espontánea entre equipos, clientes y directivos. Ángel Ruiz ofrece ilusionismo para eventos empresariales en toda la Comunidad de Madrid, con tarifas desde 500€ hasta 750€ y trato directo.
                                     </p>
                                 </div>
                                 <div className="rounded-2xl bg-slate-950/50 p-6 border border-white/10 backdrop-blur-md">

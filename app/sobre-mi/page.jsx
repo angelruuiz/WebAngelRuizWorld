@@ -88,81 +88,85 @@ export default function SobreMiPage() {
         <SobreMiClient>
             <div className="space-y-7 text-slate-200 text-sm sm:text-base leading-relaxed">
                 {/* Manifiesto / Cita personal */}
-                <div className="relative p-5 sm:p-6 rounded-2xl bg-gradient-to-r from-amber-500/10 via-amber-500/5 to-transparent border-l-4 border-amber-400 border border-white/5 shadow-lg backdrop-blur-sm">
+                <div className="relative p-5 sm:p-6 rounded-2xl bg-gradient-to-r from-amber-500/10 via-amber-500/5 to-transparent border-l-4 border-amber-400 border border-white/10 shadow-lg backdrop-blur-sm">
                     <p className="text-base sm:text-lg md:text-xl text-amber-300 font-[Cinzel] font-bold italic leading-snug">
                         "La magia de cerca no va de engañar a nadie: va de mirarnos a los ojos, romper el hielo con picardía y convertir a un grupo de desconocidos en cómplices."
                     </p>
-                    <p className="text-xs uppercase tracking-widest text-slate-400 mt-3 font-medium">
-                        — Ángel Ruiz · Mago e Ilusionista en Madrid
+                    <p className="text-xs uppercase tracking-widest text-slate-300 mt-3 font-medium">
+                        — Ángel Ruiz · Mago en Madrid
                     </p>
                 </div>
 
-                {/* Síntesis biográfica con SEO estratégico */}
-                <div className="space-y-4 text-slate-300 font-light">
-                    <p className="text-base sm:text-lg leading-relaxed text-slate-200">
-                        Llevo <strong className="text-amber-300 font-semibold">+12 años haciendo magia</strong> como <Link href="/mago-madrid" className="text-amber-400 hover:underline font-medium">mago en Madrid</Link>. Mi estilo huye de los clichés de chistera y escenario: mi territorio natural es la <Link href="/mago-close-up-madrid" className="text-amber-400 hover:underline font-medium">magia de cerca (close-up)</Link> y cóctel, donde el asombro sucede a escasos centímetros de tus ojos y directamente en las manos de tus invitados.
+                {/* Historia personal en primera persona */}
+                <div className="space-y-4 text-slate-200 font-light">
+                    <p className="text-base sm:text-lg leading-relaxed">
+                        Empecé en la magia con <strong className="text-amber-300 font-semibold">ocho años</strong>, casi por casualidad, y desde entonces nunca he soltado una baraja. Lo que empezó como curiosidad de niño se convirtió en mi forma favorita de conectar con las personas: ver cómo alguien pasa de la desconfianza a soltar una carcajada o quedarse sin palabras a treinta centímetros de distancia sigue siendo lo que más disfruto de este oficio.
                     </p>
 
                     <p className="leading-relaxed">
-                        Me formé en la <strong>Escuela de Magia de Dani DaOrtiz</strong>, referente mundial indiscutible del ilusionismo con cartas. De esa formación absorbí un estilo directo, psicológico y desenfadado: <Link href="/mago-cartomagia-madrid" className="text-amber-400 hover:underline font-medium">cartomagia de autor</Link> con ritmo ágil, risas y ese toque pícaro que desarma la frialdad en cualquier celebración.
+                        Llevo <strong className="text-amber-300 font-semibold">+12 años</strong> trabajando como <Link href="/mago-madrid" className="text-amber-400 hover:underline font-medium">mago en Madrid</Link>, siempre lejos de la chistera y el escenario distante. Mi terreno es la <Link href="/mago-close-up-madrid" className="text-amber-400 hover:underline font-medium">magia de cerca (close-up)</Link>: en un cóctel, alrededor de una mesa o de pie entre corrillos, donde la magia ocurre literalmente en tus propias manos.
+                    </p>
+
+                    <p className="leading-relaxed">
+                        Me formé en la <strong>Escuela de Magia de Dani DaOrtiz</strong>, referente mundial en <Link href="/mago-cartomagia-madrid" className="text-amber-400 hover:underline font-medium">cartomagia</Link>. De ahí viene mi estilo propio: directo, psicológico, con ritmo ágil y ese toque pícaro y cercano que hace que la gente se relaje, participe y lo pase bien sin sentirse jamás puesta en ridículo.
                     </p>
                 </div>
 
                 {/* 4 Señas de Identidad / Credenciales en Grid */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-                    <div className="p-4 rounded-xl bg-white/[0.03] border border-white/[0.07] hover:border-amber-400/30 transition-colors">
+                    <div className="p-4 rounded-xl bg-white/[0.03] border border-white/10 hover:border-amber-400/30 transition-colors">
                         <span className="text-amber-400 text-xs font-bold uppercase tracking-wider block mb-1">
-                            ✦ Participativo y Pícaro
+                            ✦ Cercano y Participativo
                         </span>
-                        <p className="text-xs text-slate-300/90 leading-relaxed font-light">
-                            Humor fino, complicidad e interacción continua. Rompo el hielo en cualquier cóctel haciendo partícipes a todos los invitados.
+                        <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-light">
+                            Humor natural, complicidad e interacción continua. Rompo el hielo haciendo partícipes a todos los invitados desde el primer minuto.
                         </p>
                     </div>
 
-                    <div className="p-4 rounded-xl bg-white/[0.03] border border-white/[0.07] hover:border-amber-400/30 transition-colors">
+                    <div className="p-4 rounded-xl bg-white/[0.03] border border-white/10 hover:border-amber-400/30 transition-colors">
                         <span className="text-amber-400 text-xs font-bold uppercase tracking-wider block mb-1">
                             ✦ Bodas y Empresas
                         </span>
-                        <p className="text-xs text-slate-300/90 leading-relaxed font-light">
-                            Especializado en <Link href="/particulares/bodas" className="text-amber-400 hover:underline font-normal">magia para bodas</Link> y <Link href="/empresas" className="text-amber-400 hover:underline font-normal">eventos corporativos</Link> exclusivos que buscan una experiencia memorable.
+                        <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-light">
+                            Especializado en <Link href="/particulares/bodas" className="text-amber-400 hover:underline font-normal">magia para bodas</Link> y <Link href="/empresas" className="text-amber-400 hover:underline font-normal">eventos de empresa</Link> donde lo importante es que la gente disfrute y conecte.
                         </p>
                     </div>
 
-                    <div className="p-4 rounded-xl bg-white/[0.03] border border-white/[0.07] hover:border-amber-400/30 transition-colors">
+                    <div className="p-4 rounded-xl bg-white/[0.03] border border-white/10 hover:border-amber-400/30 transition-colors">
                         <span className="text-amber-400 text-xs font-bold uppercase tracking-wider block mb-1">
                             ✦ Escuela DaOrtiz
                         </span>
-                        <p className="text-xs text-slate-300/90 leading-relaxed font-light">
-                            Técnica depurada en cartomagia de autor. Sin grandes aparatos ni humo: solo una baraja, psicología y máxima imposibilidad.
+                        <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-light">
+                            Cartomagia directa y sin artificios: solo una baraja, psicología y atención al detalle para que lo imposible pase en tus manos.
                         </p>
                     </div>
 
-                    <div className="p-4 rounded-xl bg-white/[0.03] border border-white/[0.07] hover:border-amber-400/30 transition-colors">
+                    <div className="p-4 rounded-xl bg-white/[0.03] border border-white/10 hover:border-amber-400/30 transition-colors">
                         <span className="text-amber-400 text-xs font-bold uppercase tracking-wider block mb-1">
                             ✦ Madrid & Sierra Noroeste
                         </span>
-                        <p className="text-xs text-slate-300/90 leading-relaxed font-light">
-                            Con base en <Link href="/mago-torrelodones" className="text-amber-400 hover:underline font-normal">Torrelodones</Link>, me desplazo habitualmente a fincas, hoteles y salones de toda la Comunidad de Madrid.
+                        <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-light">
+                            Con base en <Link href="/mago-torrelodones" className="text-amber-400 hover:underline font-normal">Torrelodones</Link>, me desplazo a fincas, hoteles, restaurantes y oficinas de toda la Comunidad de Madrid.
                         </p>
                     </div>
                 </div>
 
                 {/* Métricas / Social Proof */}
-                <div className="pt-4 border-t border-white/[0.08] flex flex-wrap items-center justify-between gap-4">
-                    <div className="flex items-center gap-6 text-xs text-slate-300">
+                <div className="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+                    <div className="flex flex-wrap items-center gap-6 text-xs text-slate-200">
                         <div>
                             <span className="text-amber-400 font-bold text-lg block font-[Cinzel]">+12 Años</span>
-                            <span className="text-slate-400 text-[11px] uppercase tracking-wider">Haciendo Magia</span>
+                            <span className="text-slate-300 text-xs uppercase tracking-wider">Haciendo Magia</span>
                         </div>
-                        <div className="w-[1px] h-8 bg-white/10" />
+                        <div className="w-[1px] h-8 bg-white/15 hidden sm:block" />
                         <div>
                             <span className="text-amber-400 font-bold text-lg block font-[Cinzel]">5.0 ★★★★★</span>
-                            <span className="text-slate-400 text-[11px] uppercase tracking-wider">+60 Reseñas Google</span>
+                            <span className="text-slate-300 text-xs uppercase tracking-wider">+60 Reseñas Google</span>
                         </div>
-                        <div className="w-[1px] h-8 bg-white/10" />
+                        <div className="w-[1px] h-8 bg-white/15 hidden sm:block" />
                         <div>
                             <span className="text-amber-400 font-bold text-lg block font-[Cinzel]">0% Intermediarios</span>
-                            <span className="text-slate-400 text-[11px] uppercase tracking-wider">Trato Directo</span>
+                            <span className="text-slate-300 text-xs uppercase tracking-wider">Trato Directo</span>
                         </div>
                     </div>
                 </div>

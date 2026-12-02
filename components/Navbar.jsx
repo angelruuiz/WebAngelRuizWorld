@@ -15,6 +15,7 @@ const Navbar = ({ onOpenContact, isLight = false }) => {
     const [isTransitioning, setIsTransitioning] = useState(false);
     const [isMoreMenuOpen, setIsMoreMenuOpen] = useState(false);
     const [isBookingDrawerOpen, setIsBookingDrawerOpen] = useState(false);
+    const [openDropdown, setOpenDropdown] = useState(null);
     const pathname = usePathname();
     const router = useRouter();
 
@@ -50,41 +51,36 @@ const Navbar = ({ onOpenContact, isLight = false }) => {
     useEffect(() => {
         setIsTransitioning(false);
         setIsMoreMenuOpen(false);
+        setOpenDropdown(null);
     }, [pathname]);
 
     const navLinks = [
         { name: 'Inicio', href: '/' },
         { 
-            name: 'Particulares', 
+            name: 'Espectáculos', 
             href: '#',
             children: [
-                { name: 'Bodas', href: '/particulares/bodas' },
-                { name: 'Cumpleaños de Adultos', href: '/particulares/fiestas-cumpleanos-madrid' },
+                { name: 'Magia de Cerca (Close-Up)', href: '/mago-close-up-madrid' },
+                { name: 'Cartomagia de Autor', href: '/mago-cartomagia-madrid' },
+                { name: 'Cumpleaños y Fiestas', href: '/particulares/fiestas-cumpleanos-madrid' },
                 { name: 'Comuniones', href: '/particulares/comuniones' },
-                { name: 'Fiestas y Eventos', href: '/particulares/eventos' },
-                { name: 'Despedidas de Soltera', href: '/particulares/despedidas-soltera-madrid' }
+                { name: 'Restaurantes', href: '/empresas/mago-para-restaurantes-madrid' },
+                { name: 'Galería de Eventos', href: '/galeria' },
+                { name: 'Clases de Magia', href: '/clases' },
             ]
         },
-        { 
-            name: 'Empresas', 
-            href: '/empresas',
-            children: [
-                { name: 'Eventos Corporativos', href: '/empresas' },
-                { name: 'Cenas de Empresa & Navidad', href: '/empresas/mago-cenas-empresa-madrid' },
-                { name: 'Restaurantes', href: '/empresas/mago-para-restaurantes-madrid' }
-            ]
-        },
-        { name: 'Clases', href: '/clases' },
-        { name: 'Sobre Mí', href: '/sobre-mi' },
-        { name: 'Galería', href: '/galeria' },
-        { name: 'Valoraciones', href: '/valoraciones' },
-        { name: 'Blog', href: '/blog' },
+        { name: 'Bodas', href: '/particulares/bodas' },
+        { name: 'Empresas', href: '/empresas' },
+        { name: 'Sobre mí', href: '/sobre-mi' },
     ];
 
     return (
         <>
+            <a href="#main-content" className="skip-link">
+                Saltar al contenido principal
+            </a>
             {isTransitioning && <MagicSpiral isVisible={isTransitioning} />}
-            <nav aria-label="Navegación principal" className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 py-3 lg:py-2.5 px-4 sm:px-6 lg:px-8 ${isScrolled ? 'bg-[rgba(3,7,18,0.85)] backdrop-blur-2xl border-b border-white/[0.06] shadow-[0_4px_30px_rgba(0,0,0,0.5)]' : 'bg-transparent backdrop-blur-none'}`}>
+            <nav aria-label="Navegación principal" className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 py-3 lg:py-2.5 px-4 sm:px-6 lg:px-8 ${isScrolled ? 'bg-[#0a0806]/90 backdrop-blur-2xl border-b border-white/[0.08] shadow-[0_4px_30px_rgba(0,0,0,0.5)]' : 'bg-transparent backdrop-blur-none'}`}>
                 <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
                     {/* Logo */}
                     <Link href="/" scroll={true} onClick={(e) => handleLinkClick(e, '/')} aria-label="Ángel Ruiz - Inicio" className="flex items-center shrink-0 z-50 transition-transform hover:scale-105">
@@ -97,26 +93,37 @@ const Navbar = ({ onOpenContact, isLight = false }) => {
                         />
                     </Link>
                     
-                    {/* Desktop Menu - Responsive Flex without Absolute Overlaps */}
-                    <div className="hidden md:flex items-center justify-center gap-2 lg:gap-4 xl:gap-6 2xl:gap-7 text-[9px] lg:text-[10px] xl:text-[10.5px] font-bold uppercase tracking-[0.08em] lg:tracking-[0.16em] xl:tracking-[0.22em]">
-                        {navLinks.map((link) => (
-                            <div key={link.name} className="relative group py-2">
+                    {/* Desktop Menu - Clean 5 links + Contacto button, keyboard accessible */}
+                    <div className="hidden md:flex items-center justify-center gap-5 lg:gap-7 xl:gap-9 text-xs font-semibold uppercase tracking-[0.14em]">
+                        {navLinks.map((link) => {
+                            const isDropdownOpen = openDropdown === link.name;
+                            return (
+                            <div 
+                                key={link.name} 
+                                className="relative group py-2"
+                                onMouseEnter={() => link.children && setOpenDropdown(link.name)}
+                                onMouseLeave={() => link.children && setOpenDropdown(null)}
+                                onKeyDown={(e) => {
+                                    if (e.key === 'Escape') setOpenDropdown(null);
+                                }}
+                            >
                                 {link.href === '#' || !link.href ? (
                                     <button 
                                         type="button" 
-                                        aria-expanded="false" 
+                                        aria-expanded={isDropdownOpen} 
                                         aria-haspopup="true"
-                                        className={`transition-colors relative inline-block text-slate-300 hover:text-[#d4a853] whitespace-nowrap cursor-pointer uppercase ${pathname === link.href ? 'text-[#d4a853]' : ''}`}
+                                        onClick={() => setOpenDropdown(isDropdownOpen ? null : link.name)}
+                                        className={`transition-colors relative inline-flex items-center gap-1.5 text-slate-200 hover:text-[#d4a853] whitespace-nowrap cursor-pointer uppercase ${isDropdownOpen ? 'text-[#d4a853]' : ''}`}
                                     >
-                                        {link.name}
-                                        <span className={`absolute -bottom-1 left-1/2 -translate-x-1/2 h-[1px] bg-gradient-to-r from-[#d4a853] to-[#c9956b] transition-all duration-300 ${pathname === link.href ? 'w-full' : 'w-0 group-hover:w-full'}`} />
+                                        <span>{link.name}</span>
+                                        <span className={`text-[10px] transition-transform duration-200 ${isDropdownOpen ? 'rotate-180' : ''}`} aria-hidden="true">▾</span>
                                     </button>
                                 ) : (
                                     <Link 
                                         href={link.href}
                                         scroll={true}
                                         onClick={(e) => link.href !== '#' && handleLinkClick(e, link.href)}
-                                        className={`transition-colors relative inline-block text-slate-300 hover:text-[#d4a853] whitespace-nowrap ${pathname === link.href ? 'text-[#d4a853]' : ''}`}
+                                        className={`transition-colors relative inline-block text-slate-200 hover:text-[#d4a853] whitespace-nowrap ${pathname === link.href ? 'text-[#d4a853]' : ''}`}
                                     >
                                         {link.name}
                                         <span className={`absolute -bottom-1 left-1/2 -translate-x-1/2 h-[1px] bg-gradient-to-r from-[#d4a853] to-[#c9956b] transition-all duration-300 ${pathname === link.href ? 'w-full' : 'w-0 group-hover:w-full'}`} />
@@ -124,16 +131,19 @@ const Navbar = ({ onOpenContact, isLight = false }) => {
                                 )}
                                 
                                 {link.children && (
-                                    <div className="absolute top-full left-1/2 -translate-x-1/2 pt-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 pointer-events-none group-hover:pointer-events-auto">
-                                        <div className="flex flex-col bg-[rgba(3,7,18,0.95)] backdrop-blur-xl border border-white/10 rounded-xl shadow-2xl py-2 min-w-[210px]">
+                                    <div className={`absolute top-full left-1/2 -translate-x-1/2 pt-3 transition-all duration-200 ${isDropdownOpen ? 'opacity-100 visible pointer-events-auto' : 'opacity-0 invisible pointer-events-none group-focus-within:opacity-100 group-focus-within:visible group-focus-within:pointer-events-auto'}`}>
+                                        <div className="flex flex-col bg-[#0a0806]/95 backdrop-blur-xl border border-white/15 rounded-xl shadow-2xl py-2 min-w-[230px]">
                                             {link.children.map(child => (
                                                 <Link 
                                                     key={child.name} 
                                                     href={child.href}
-                                                    onClick={(e) => handleLinkClick(e, child.href)}
-                                                    className="px-5 py-2.5 text-slate-300 hover:text-[#d4a853] hover:bg-white/5 transition-colors whitespace-nowrap flex items-center gap-2 text-xs"
+                                                    onClick={(e) => {
+                                                        setOpenDropdown(null);
+                                                        handleLinkClick(e, child.href);
+                                                    }}
+                                                    className="px-5 py-2.5 text-slate-200 hover:text-[#d4a853] hover:bg-white/5 transition-colors whitespace-nowrap flex items-center gap-2 text-xs tracking-normal normal-case font-medium"
                                                 >
-                                                    <span className="w-1 h-1 bg-amber-500 rounded-full opacity-50"></span>
+                                                    <span className="w-1.5 h-1.5 bg-amber-400 rounded-full opacity-60" aria-hidden="true"></span>
                                                     {child.name}
                                                 </Link>
                                             ))}
@@ -141,7 +151,7 @@ const Navbar = ({ onOpenContact, isLight = false }) => {
                                     </div>
                                 )}
                             </div>
-                        ))}
+                        );})}
                     </div>
 
                     {/* Desktop Contact Button & Language Switcher */}
@@ -198,7 +208,7 @@ const Navbar = ({ onOpenContact, isLight = false }) => {
                                     <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
                                 </svg>
                             </div>
-                            <span className="text-[9px] font-semibold tracking-wider uppercase mt-0.5">Explorar</span>
+                            <span className="text-[11px] font-semibold tracking-wider uppercase mt-0.5">Explorar</span>
                         </button>
                     </div>
 
@@ -240,7 +250,7 @@ const Navbar = ({ onOpenContact, isLight = false }) => {
                                     <path d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"/>
                                 </svg>
                             </div>
-                            <span className="text-[9px] font-semibold tracking-wider uppercase mt-0.5 text-emerald-400">WhatsApp</span>
+                            <span className="text-[11px] font-semibold tracking-wider uppercase mt-0.5 text-emerald-400">WhatsApp</span>
                         </a>
                     </div>
                 </nav>
@@ -262,7 +272,7 @@ const Navbar = ({ onOpenContact, isLight = false }) => {
 
             {/* Mobile "Más" Sheet */}
             <div 
-                className={`fixed inset-x-0 bottom-0 z-[110] bg-slate-900/95 backdrop-blur-xl border-t border-white/10 rounded-t-3xl pt-6 pb-safe-bottom max-h-[85vh] overflow-y-auto md:hidden shadow-[0_-10px_40px_rgba(0,0,0,0.5)] transition-transform duration-300 ease-out will-change-transform ${
+                className={`fixed inset-x-0 bottom-0 z-[110] bg-[#0a0806]/95 backdrop-blur-xl border-t border-white/10 rounded-t-3xl pt-6 pb-safe-bottom max-h-[85vh] overflow-y-auto md:hidden shadow-[0_-10px_40px_rgba(0,0,0,0.5)] transition-transform duration-300 ease-out will-change-transform ${
                     isMoreMenuOpen ? 'translate-y-0 opacity-100 pointer-events-auto' : 'translate-y-full opacity-0 pointer-events-none'
                 }`}
             >

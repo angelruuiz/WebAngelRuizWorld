@@ -184,23 +184,23 @@ export default function Page() {
           </div>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="p-8 rounded-3xl bg-slate-950/60 border border-white/10 backdrop-blur-xl hover:border-amber-400/50 transition-all duration-300">
-              <div className="text-amber-400 text-xs uppercase tracking-widest font-semibold mb-3">Métrica 01</div>
-              <div className="text-4xl md:text-5xl font-[Cinzel] font-bold text-white mb-2">+340%</div>
-              <div className="text-amber-400/90 text-sm font-medium">Retención del Mensaje</div>
-              <p className="mt-3 text-xs text-slate-400 leading-relaxed font-light">Los conceptos de gestión y liderazgo anclados con ilusiones visuales se recuerdan con total nitidez.</p>
+            <div className="p-8 rounded-3xl bg-white/[0.03] border border-white/10 backdrop-blur-xl hover:border-amber-400/50 transition-all duration-300">
+              <div className="text-amber-400 text-xs uppercase tracking-widest font-semibold mb-3">Clave 01</div>
+              <div className="text-3xl md:text-4xl font-[Cinzel] font-bold text-white mb-2">Participativo</div>
+              <div className="text-amber-300 text-sm font-medium">Atención y Recuerdo</div>
+              <p className="mt-3 text-xs sm:text-sm text-slate-300 leading-relaxed font-light">Los conceptos de gestión y liderazgo anclados con ilusiones visuales en vivo se recuerdan con claridad.</p>
             </div>
-            <div className="p-8 rounded-3xl bg-slate-950/60 border border-white/10 backdrop-blur-xl hover:border-amber-400/50 transition-all duration-300">
-              <div className="text-amber-400 text-xs uppercase tracking-widest font-semibold mb-3">Métrica 02</div>
-              <div className="text-4xl md:text-5xl font-[Cinzel] font-bold text-white mb-2">100%</div>
-              <div className="text-amber-400/90 text-sm font-medium">Atención de la Audiencia</div>
-              <p className="mt-3 text-xs text-slate-400 leading-relaxed font-light">Cero fatiga cognitiva. Una ponencia dinámica que mantiene a la sala completamente cautivada.</p>
+            <div className="p-8 rounded-3xl bg-white/[0.03] border border-white/10 backdrop-blur-xl hover:border-amber-400/50 transition-all duration-300">
+              <div className="text-amber-400 text-xs uppercase tracking-widest font-semibold mb-3">Clave 02</div>
+              <div className="text-3xl md:text-4xl font-[Cinzel] font-bold text-white mb-2">Dinámico</div>
+              <div className="text-amber-300 text-sm font-medium">Ritmo de Convención</div>
+              <p className="mt-3 text-xs sm:text-sm text-slate-300 leading-relaxed font-light">Una ponencia ágil y visual que mantiene a la sala despierta y conectada de principio a fin.</p>
             </div>
-            <div className="p-8 rounded-3xl bg-slate-950/60 border border-white/10 backdrop-blur-xl hover:border-amber-400/50 transition-all duration-300">
-              <div className="text-amber-400 text-xs uppercase tracking-widest font-semibold mb-3">Métrica 03</div>
-              <div className="text-4xl md:text-5xl font-[Cinzel] font-bold text-white mb-2">B2B</div>
-              <div className="text-amber-400/90 text-sm font-medium">Alineación Estratégica</div>
-              <p className="mt-3 text-xs text-slate-400 leading-relaxed font-light">Contenido adaptado 100% al lema, objetivos comerciales y cultura de tu convención anual.</p>
+            <div className="p-8 rounded-3xl bg-white/[0.03] border border-white/10 backdrop-blur-xl hover:border-amber-400/50 transition-all duration-300">
+              <div className="text-amber-400 text-xs uppercase tracking-widest font-semibold mb-3">Clave 03</div>
+              <div className="text-3xl md:text-4xl font-[Cinzel] font-bold text-white mb-2">A Medida</div>
+              <div className="text-amber-300 text-sm font-medium">Alineado con tu Lema</div>
+              <p className="mt-3 text-xs sm:text-sm text-slate-300 leading-relaxed font-light">Contenido adaptado al lema, objetivos y cultura de tu convención anual.</p>
             </div>
           </div>
         </div>
