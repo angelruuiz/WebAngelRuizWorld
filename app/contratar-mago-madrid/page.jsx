@@ -13,7 +13,7 @@ const ParticleBackground = dynamic(() => import('@/components/VisualEffects').th
 const BioCarousel = dynamic(() => import('@/components/BioCarousel'), { ssr: false });
 
 export const metadata = {
-    title: { absolute: 'Contratar Mago en Madrid | Precios 2026 y Reserva Directa · Ángel Ruiz' },
+    title: { absolute: 'Contratar Mago en Madrid | Precios 2026 y Reserva Directa' },
     description: 'Contrata un mago profesional en Madrid sin agencias: particulares desde 300€, bodas 450€–650€ y empresas 500€–750€. Presupuesto cerrado en menos de 1 hora.',
     keywords: ['contratar mago madrid', 'contratar mago madrid precio', 'precio mago madrid', 'cuanto cuesta un mago en madrid', 'mago profesional madrid', 'ilusionista madrid precios', 'mago para eventos madrid', 'mago para fiestas privadas madrid'],
     alternates: {

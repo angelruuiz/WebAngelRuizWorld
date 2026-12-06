@@ -12,7 +12,7 @@ const ParticleBackground = dynamic(() => import('@/components/VisualEffects').th
 const CorporateInlineForm = dynamic(() => import('@/components/CorporateInlineForm'), { ssr: false });
 
 export const metadata = {
-  title: { absolute: 'Mago para Restaurantes en Madrid | Table Hopping · Ángel Ruiz' },
+  title: { absolute: 'Mago para Restaurantes en Madrid | Table Hopping en Sala' },
   description: 'Mago profesional para restaurantes en Madrid: magia de cerca mesa a mesa (table hopping) para cenas de grupo, cumpleaños y noches temáticas. Solicita demo.',
   keywords: ['mago para restaurantes madrid', 'mago para restaurantes', 'magia en restaurantes madrid', 'magia en mesas', 'table hopping madrid', 'animacion restaurantes madrid', 'ilusionista restaurantes', 'mago eventos hosteleria'],
   alternates: {

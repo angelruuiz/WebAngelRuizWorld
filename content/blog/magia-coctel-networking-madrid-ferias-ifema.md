@@ -2,6 +2,8 @@
 title: >-
   Magia de Cóctel y Networking en Madrid: Cómo Atraer Clientes y Destacar en
   IFEMA
+meta_title: 'Mago para Ferias en IFEMA y Networking en Madrid | Guía'
+meta_description: 'Atrae más visitas y leads a tu stand en IFEMA o evento de networking en Madrid con magia de cerca corporativa. Descubre formatos, tiempos y tarifas.'
 date: '2026-05-29'
 excerpt: >-
   Multiplica la captación de leads en ferias de IFEMA y eventos de networking en

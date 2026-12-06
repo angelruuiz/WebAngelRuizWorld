@@ -126,14 +126,14 @@ export default function EventosDetailPage() {
                                     <div className="flex items-start gap-3">
                                         <div className="text-amber-500 font-bold">01</div>
                                         <div>
-                                            <h4 className="text-white font-[Cinzel] text-xs font-bold uppercase">Cóctel Mágico</h4>
+                                            <p className="text-white font-[Cinzel] text-xs font-bold uppercase">Cóctel Mágico</p>
                                             <p className="text-slate-400 text-[10px] leading-tight mt-1">Dinamización itinerante entre grupos.</p>
                                         </div>
                                     </div>
                                     <div className="flex items-start gap-3">
                                         <div className="text-amber-500 font-bold">02</div>
                                         <div>
-                                            <h4 className="text-white font-[Cinzel] text-xs font-bold uppercase">Show de Salón</h4>
+                                            <p className="text-white font-[Cinzel] text-xs font-bold uppercase">Show de Salón</p>
                                             <p className="text-slate-400 text-[10px] leading-tight mt-1">Espectáculo central muy participativo.</p>
                                         </div>
                                     </div>

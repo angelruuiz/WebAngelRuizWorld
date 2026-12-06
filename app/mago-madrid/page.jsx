@@ -123,14 +123,14 @@ export default function MagoMadridPage() {
                                     <div className="flex items-start gap-3">
                                         <div className="text-amber-500 font-bold">01</div>
                                         <div>
-                                            <h4 className="text-white font-[Cinzel] text-xs font-bold uppercase">Bodas y Cócteles</h4>
+                                            <p className="text-white font-[Cinzel] text-xs font-bold uppercase">Bodas y Cócteles</p>
                                             <p className="text-slate-400 text-[10px] leading-tight mt-1">Magia itinerante que rompe el hielo y une a los invitados.</p>
                                         </div>
                                     </div>
                                     <div className="flex items-start gap-3">
                                         <div className="text-amber-500 font-bold">02</div>
                                         <div>
-                                            <h4 className="text-white font-[Cinzel] text-xs font-bold uppercase">Empresas e IFEMA</h4>
+                                            <p className="text-white font-[Cinzel] text-xs font-bold uppercase">Empresas e IFEMA</p>
                                             <p className="text-slate-400 text-[10px] leading-tight mt-1">Marketing experiencial y captación de leads en stands y congresos.</p>
                                         </div>
                                     </div>

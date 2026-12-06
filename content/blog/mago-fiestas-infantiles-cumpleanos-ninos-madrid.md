@@ -2,6 +2,8 @@
 title: >-
   Mago para Fiestas Infantiles y Cumpleaños de Niños en Madrid: Ideas que
   Funcionan
+meta_title: 'Mago para Cumpleaños Infantiles en Madrid: Guía y Precios'
+meta_description: 'Cómo contratar un mago para fiestas infantiles y cumpleaños de niños en Madrid: edades recomendadas, formatos de show y diferencias frente a animadores.'
 date: '2026-05-15'
 excerpt: >-
   Todo lo que necesitas saber para contratar un mago para fiestas infantiles en

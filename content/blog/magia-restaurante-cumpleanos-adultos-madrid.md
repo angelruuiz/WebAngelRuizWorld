@@ -1,5 +1,7 @@
 ---
 title: 'Magia en Restaurante para Cumpleaños de Adultos en Madrid: La Sorpresa Inolvidable'
+meta_title: 'Mago en Restaurante para Cumpleaños de Adultos en Madrid'
+meta_description: 'Sorprende en un 30, 40 o 50 cumpleaños en restaurante en Madrid con magia mesa a mesa. Timing ideal, coordinación con el local y tarifa desde 300€.'
 date: '2026-09-03'
 excerpt: 'Descubre cómo contratar un mago en un restaurante de Madrid para celebrar un 30, 40 o 50 cumpleaños: timing perfecto, cómo coordinar con el local y tarifa fija de 300€.'
 author: Ángel Ruiz

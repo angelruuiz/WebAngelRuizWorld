@@ -13,8 +13,8 @@ const ParticleBackground = dynamic(() => import('@/components/VisualEffects').th
 const CorporateInlineForm = dynamic(() => import('@/components/CorporateInlineForm'), { ssr: false });
 
 export const metadata = {
-  title: { absolute: 'Mago para Cenas de Empresa en Madrid | Navidad y Eventos · Ángel Ruiz' },
-  description: 'Mago profesional para cenas de empresa y Navidad en Madrid. Magia de cerca en cóctel, mesa a mesa o show de sobremesa (500€–750€) sin agencias. Pide presupuesto.',
+  title: { absolute: 'Mago para Cenas de Empresa en Madrid | Navidad y Sobremesa' },
+  description: 'Mago para cenas de empresa y Navidad en Madrid. Cóctel de bienvenida o show de sobremesa corporativo (500€–750€) sin agencias. Presupuesto en 1 hora.',
   keywords: ['mago para cenas de empresa', 'mago para cenas de empresa en madrid', 'mago cenas empresa madrid', 'mago para cena empresa madrid', 'mago cena navidad empresa madrid', 'contratar mago cena empresa', 'entretenimiento cenas empresa madrid', 'mago corporativo madrid', 'animacion cenas empresa madrid', 'mago para eventos de empresa madrid', 'cenas de empresa originales madrid', 'cena de navidad empresa madrid', 'cenas de empresa divertidas madrid'],
   alternates: {
     canonical: 'https://angelruiz.world/empresas/mago-cenas-empresa-madrid',
