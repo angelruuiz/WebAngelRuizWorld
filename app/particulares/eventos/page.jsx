@@ -1,8 +1,10 @@
 import dynamic from 'next/dynamic';
 import Image from 'next/image';
+import Link from 'next/link';
 import galleryBlurs from '@/public/images/gallery-blurs.json';
 import NavFooterClient from '@/components/NavFooterClient';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import { WhatsApp, Phone } from '@/components/Icons';
 
 const ContactButtonClient = dynamic(() => import('@/components/ContactButtonClient'), { ssr: false });
 const MagicCursor = dynamic(() => import('@/components/VisualEffects').then(mod => mod.MagicCursor), { ssr: false });
@@ -108,21 +110,53 @@ export default function EventosDetailPage() {
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start mb-20 mt-8">
 
                         <div>
-                            <p className="text-amber-500 uppercase tracking-widest text-[10px] font-bold mb-2 drop-shadow-md">
-                                Celebraciones Únicas
+                            <p className="text-amber-400 uppercase tracking-widest text-[11px] font-bold mb-2 drop-shadow-md">
+                                Fiestas Privadas &amp; Cumpleaños de Adultos · Agenda Navidad 2026 &amp; 2027
                             </p>
                             <h1 className="text-4xl md:text-5xl font-[Cinzel] text-white mb-4 border-b border-amber-500/50 pb-2 font-bold leading-tight uppercase">
                                 Mago para Eventos en Madrid
                             </h1>
 
-                            <div className="space-y-6 text-white text-sm md:text-base leading-relaxed text-justify opacity-90">
+                            <div className="space-y-5 text-white text-sm md:text-base leading-relaxed text-justify opacity-90">
                                 <p>
-                                    <span className="text-amber-400 font-bold underline decoration-amber-500/30">Lleva tu celebración al siguiente nivel con un toque de asombro.</span>{' '}
-                                    Ángel Ruiz, ilusionista profesional experto en <strong>eventos Madrid</strong> y <strong className="text-amber-400">magia para fiestas privadas</strong>, se encargará de que tu reunión social sea recordada durante años. El asombro ocurre a escasos centímetros, creando una atmósfera de misterio y diversión inmejorable.
+                                    <span className="text-amber-400 font-bold underline decoration-amber-500/30">No es magia infantil: es asombro real en las manos de tus invitados.</span>{' '}
+                                    Soy Ángel Ruiz, <Link href="/" className="text-amber-400 hover:underline font-medium">mago de cerca en Madrid</Link> especializado en <strong className="text-amber-400">fiestas privadas, cumpleaños de 30, 40 o 50 años, aniversarios y cenas navideñas en casa</strong>. Sin escenario ni artificios: solo humor, cercanía e imposibles a 20 centímetros.
                                 </p>
 
+                                {/* Prueba social + CTAs directos above-the-fold */}
+                                <div className="flex flex-wrap items-center gap-2 text-xs text-slate-300 pt-1">
+                                    <span className="text-amber-400 font-bold">★★★★★ 5.0</span>
+                                    <span className="text-white/30">·</span>
+                                    <span>+60 reseñas reales en Google</span>
+                                    <span className="text-white/30">·</span>
+                                    <span className="text-emerald-400 font-medium">Trato directo · Respuesta &lt;1h</span>
+                                </div>
+
+                                <div className="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 pt-1">
+                                    <ContactButtonClient
+                                        label="Pedir Presupuesto"
+                                        className="px-6 py-3.5 bg-amber-500 text-slate-950 font-bold text-xs sm:text-sm rounded-xl uppercase tracking-wider hover:bg-amber-400 transition-all shadow-lg shadow-amber-500/20 cursor-pointer"
+                                    />
+                                    <a
+                                        href="https://wa.me/34648055636?text=Hola%20Ángel,%20estoy%20organizando%20un%20evento%20privado%20en%20Madrid%20y%20quiero%20consultar%20disponibilidad"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 border border-emerald-400/40 text-emerald-300 font-semibold text-xs sm:text-sm transition-all"
+                                    >
+                                        <WhatsApp className="w-4 h-4" />
+                                        <span>WhatsApp directo</span>
+                                    </a>
+                                    <a
+                                        href="tel:+34648055636"
+                                        className="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-slate-200 hover:text-amber-300 font-semibold text-xs sm:text-sm transition-all"
+                                    >
+                                        <Phone className="w-3.5 h-3.5 text-amber-400" />
+                                        <span>648 055 636</span>
+                                    </a>
+                                </div>
+
                                 {/* Mini Features Grid para cohesión visual */}
-                                <div className="grid grid-cols-2 gap-4 py-6 border-y border-white/5">
+                                <div className="grid grid-cols-2 gap-4 py-5 border-y border-white/5">
                                     <div className="flex items-start gap-3">
                                         <div className="text-amber-500 font-bold">01</div>
                                         <div>
@@ -140,16 +174,12 @@ export default function EventosDetailPage() {
                                 </div>
 
                                 <p>
-                                    Como <strong className="text-amber-400">mago para cumpleaños y aniversarios</strong>, complemento cualquier evento con un entretenimiento que respeta la exclusividad de tu espacio, actuando en domicilios y fincas desde el centro de la capital hasta <strong>El Escorial o Majadahonda</strong>.
+                                    Como <strong className="text-amber-400">mago para cumpleaños y aniversarios</strong>, me adapto tanto a salones privados y áticos en Madrid capital como a celebraciones en jardines, chalets y fincas de toda la comunidad.
                                 </p>
 
                                 <p>
-                                    Al ser <strong>mago para eventos en Torrelodones</strong>, cubro toda la zona noroeste con cercanía y profesionalidad total: <strong>Las Rozas, Pozuelo, Boadilla y Villalba</strong>. Sin complicaciones y con la garantía de un experto local para tu día inolvidable.
+                                    Con base en Torrelodones, cubro sin coste extra de desplazamiento toda la <Link href="/mago-sierra-madrid" className="text-amber-400 hover:underline font-medium">Sierra de Madrid y zona noroeste</Link> (<strong>Las Rozas, Pozuelo, Boadilla, Majadahonda, Villalba y El Escorial</strong>), además de Madrid centro.
                                 </p>
-                            </div>
-
-                            <div className="mt-12 flex justify-start">
-                                <ContactButtonClient label="Solicitar Presupuesto Eventos" />
                             </div>
                         </div>
 
@@ -301,21 +331,45 @@ export default function EventosDetailPage() {
                         </div>
                     </section>
                     
-                    {/* Related Blog Posts Section */}
+                    {/* Related Blog Posts & Internal Links Section */}
                     <section className="border-t border-white/5 pt-16 mt-16 pb-8">
                         <h2 className="text-3xl font-[Cinzel] text-white mb-10 text-center uppercase tracking-widest">Inspiración para tu Fiesta</h2>
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-                            <a href="/blog/ideas-entretenimiento-fiestas-privadas-madrid" className="group bg-slate-900/40 p-8 rounded-xl border border-slate-800 hover:border-amber-500/30 transition-all">
+                            <Link href="/blog/ideas-entretenimiento-fiestas-privadas-madrid" className="group bg-slate-900/40 p-8 rounded-xl border border-slate-800 hover:border-amber-500/30 transition-all">
                                 <p className="text-amber-500 text-[10px] uppercase font-bold tracking-tighter mb-2">Entretenimiento</p>
                                 <h3 className="text-white font-[Cinzel] text-lg group-hover:text-amber-400 transition-colors">Ideas de entretenimiento para fiestas privadas en Madrid</h3>
-                            </a>
-                            <a href="/particulares/despedidas-soltera-madrid" className="group bg-slate-900/40 p-8 rounded-xl border border-slate-800 hover:border-amber-500/30 transition-all">
+                            </Link>
+                            <Link href="/particulares/despedidas-soltera-madrid" className="group bg-slate-900/40 p-8 rounded-xl border border-slate-800 hover:border-amber-500/30 transition-all">
                                 <p className="text-amber-500 text-[10px] uppercase font-bold tracking-tighter mb-2">Despedidas</p>
                                 <h3 className="text-white font-[Cinzel] text-lg group-hover:text-amber-400 transition-colors">Magia para Despedidas de Soltera en Madrid</h3>
-                            </a>
-                            <a href="/blog/mago-para-cumpleanos-adultos-50-anos-madrid" className="group bg-slate-900/40 p-8 rounded-xl border border-slate-800 hover:border-amber-500/30 transition-all">
+                            </Link>
+                            <Link href="/blog/mago-para-cumpleanos-adultos-50-anos-madrid" className="group bg-slate-900/40 p-8 rounded-xl border border-slate-800 hover:border-amber-500/30 transition-all">
                                 <p className="text-amber-500 text-[10px] uppercase font-bold tracking-tighter mb-2">Cumpleaños y Celebraciones</p>
                                 <h3 className="text-white font-[Cinzel] text-lg group-hover:text-amber-400 transition-colors">Mago para cumpleaños de adultos: 40, 50 y 60 años</h3>
+                            </Link>
+                            <Link href="/mago-sierra-madrid" className="group bg-slate-900/40 p-8 rounded-xl border border-slate-800 hover:border-amber-500/30 transition-all">
+                                <p className="text-amber-500 text-[10px] uppercase font-bold tracking-tighter mb-2">Sierra Noroeste · 0€ Desplazamiento</p>
+                                <h3 className="text-white font-[Cinzel] text-lg group-hover:text-amber-400 transition-colors">Mago en la Sierra de Madrid para chalets y fincas</h3>
+                            </Link>
+                        </div>
+                    </section>
+
+                    {/* CTA Final */}
+                    <section className="text-center py-12 mt-8 bg-slate-900/40 rounded-3xl border border-white/10 px-6">
+                        <h2 className="text-2xl sm:text-3xl font-[Cinzel] text-white font-bold mb-3">¿Tienes fecha para tu celebración?</h2>
+                        <p className="text-sm sm:text-base text-slate-300 max-w-xl mx-auto mb-6 font-light">
+                            Cuéntame dónde es la fiesta y cuántos invitados seréis. Te confirmo disponibilidad y precio cerrado en menos de una hora.
+                        </p>
+                        <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+                            <ContactButtonClient label="Solicitar Presupuesto" />
+                            <a
+                                href="https://wa.me/34648055636?text=Hola%20Ángel,%20quiero%20consultar%20disponibilidad%20para%20una%20fiesta%20privada%20en%20Madrid"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-emerald-600/20 hover:bg-emerald-600/30 border border-emerald-400/40 text-emerald-300 font-bold text-sm uppercase tracking-wider transition-all w-full sm:w-auto"
+                            >
+                                <WhatsApp className="w-4 h-4" />
+                                <span>WhatsApp: 648 055 636</span>
                             </a>
                         </div>
                     </section>

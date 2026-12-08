@@ -4,6 +4,7 @@ import galleryBlurs from '@/public/images/gallery-blurs.json';
 import { locations } from '@/lib/locations';
 import NavFooterClient from '@/components/NavFooterClient';
 import Link from 'next/link';
+import { WhatsApp, Phone } from '@/components/Icons';
 
 const ContactButtonClient = dynamic(() => import('@/components/ContactButtonClient'), { ssr: false });
 const MagicCursor = dynamic(() => import('@/components/VisualEffects').then(mod => mod.MagicCursor), { ssr: false });
@@ -120,22 +121,54 @@ export default function MagoSierraMadridHub() {
                     <section className="mb-20">
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
                             <div className="max-w-3xl">
-                                <p className="text-amber-500 uppercase tracking-widest text-[10px] font-bold mb-2 drop-shadow-md">
-                                    Expertos en Asombro Local
+                                <p className="text-amber-400 uppercase tracking-widest text-[11px] font-bold mb-2 drop-shadow-md">
+                                    Residente en Torrelodones · Agenda Navidad 2026 &amp; Bodas 2027
                                 </p>
-                                <h1 className="text-4xl md:text-6xl font-[Cinzel] text-white mb-6 border-b border-amber-500/50 pb-2 font-bold leading-tight">
+                                <h1 className="text-4xl md:text-6xl font-[Cinzel] text-white mb-4 border-b border-amber-500/50 pb-2 font-bold leading-tight">
                                     Mago en la Sierra de Madrid
                                 </h1>
-                                <p className="text-xl text-slate-300 font-medium italic mb-6">
-                                    Ilusionismo exclusivo en el noroeste de Madrid
+                                <p className="text-lg sm:text-xl text-slate-200 font-medium italic mb-5">
+                                    Magia de cerca para bodas, fincas y cenas privadas en la zona noroeste (0€ desplazamiento)
                                 </p>
-                                <div className="space-y-4 text-slate-400 leading-relaxed text-justify">
+                                <div className="space-y-4 text-slate-300 leading-relaxed text-justify">
                                     <p>
-                                        Si buscas un <strong>mago en la sierra de Madrid</strong> o un ilusionista en la zona noroeste que convierta tu celebración en un recuerdo imborrable, has llegado al lugar adecuado. El entorno de la <strong>sierra de Guadarrama</strong> y los municipios del eje de la <strong>zona A-6</strong> exigen un entretenimiento de alta gama que combine elegancia, cercanía y un asombro difícil de olvidar.
+                                        Si buscas un <strong>mago en la sierra de Madrid</strong> que no venga de paso desde el otro extremo de la ciudad, juego en casa. Vivo y trabajo en <strong>Torrelodones</strong>, y cada semana actúo en fincas de la <strong>Sierra de Guadarrama</strong> y chalets del eje <strong>A-6</strong> con magia de cerca real, a un palmo de tus invitados y sin escenario.
                                     </p>
-                                    <div className="bg-amber-500/5 border-l-2 border-amber-500 p-6 rounded-r-xl italic">
-                                        "Aunque mi residencia y estudio principal están en Torrelodones, me desplazo habitualmente para eventos en Galapagar, Collado Villalba, Las Rozas y toda la zona noroeste, garantizando un servicio local y de confianza."
+                                    <div className="bg-amber-500/5 border-l-2 border-amber-500 p-5 rounded-r-xl italic text-slate-200">
+                                        &ldquo;Al estar a 10–20 minutos de Galapagar, Collado Villalba, Las Rozas, El Escorial o Majadahonda, el desplazamiento va incluido y tratas directamente conmigo, sin agencias ni intermediarios.&rdquo;
                                     </div>
+                                </div>
+
+                                {/* Prueba social + CTAs above-the-fold */}
+                                <div className="mt-6 flex flex-wrap items-center gap-2 text-xs text-slate-300">
+                                    <span className="text-amber-400 font-bold">★★★★★ 5.0</span>
+                                    <span className="text-white/30">·</span>
+                                    <span>+60 reseñas reales en Google</span>
+                                    <span className="text-white/30">·</span>
+                                    <span className="text-emerald-400 font-medium">Respuesta en &lt;1h</span>
+                                </div>
+
+                                <div className="mt-5 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3">
+                                    <ContactButtonClient
+                                        label="Consultar Fecha en la Sierra"
+                                        className="px-6 py-3.5 bg-amber-500 text-slate-950 font-bold text-xs sm:text-sm rounded-xl uppercase tracking-wider hover:bg-amber-400 transition-all shadow-lg shadow-amber-500/20 cursor-pointer"
+                                    />
+                                    <a
+                                        href="https://wa.me/34648055636?text=Hola%20Ángel,%20busco%20mago%20en%20la%20Sierra%20de%20Madrid%20y%20quiero%20consultar%20disponibilidad"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-emerald-600/20 hover:bg-emerald-600/30 border border-emerald-400/40 text-emerald-300 font-semibold text-xs sm:text-sm transition-all"
+                                    >
+                                        <WhatsApp className="w-4 h-4" />
+                                        <span>WhatsApp directo</span>
+                                    </a>
+                                    <a
+                                        href="tel:+34648055636"
+                                        className="inline-flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-slate-200 hover:text-amber-300 font-semibold text-xs sm:text-sm transition-all"
+                                    >
+                                        <Phone className="w-3.5 h-3.5 text-amber-400" />
+                                        <span>648 055 636</span>
+                                    </a>
                                 </div>
                             </div>
                             
@@ -251,12 +284,12 @@ export default function MagoSierraMadridHub() {
                             </p>
                         </div>
                         <div className="space-y-6 text-slate-300 text-sm leading-relaxed text-justify">
-                            <h2 className="text-2xl font-[Cinzel] text-white font-bold mb-4">Eventos a Medida en la Sierra</h2>
+                            <h2 className="text-2xl font-[Cinzel] text-white font-bold mb-4">Eventos a Medida en la Sierra (2026–2027)</h2>
                             <p>
-                                Desde una boda íntima bajo los pinos de <strong>El Escorial</strong> hasta un evento corporativo de gran impacto en una Business Park de la zona noroeste, cada actuación es personalizada. Mi magia está diseñada para adaptarse tanto a la tranquilidad de los entornos rurales como al dinamismo de las empresas tecnológicas que pueblan nuestro entorno.
+                                Desde una <Link href="/particulares/bodas" className="text-amber-400 hover:underline">boda en finca bajo los pinos de El Escorial</Link> (agenda 2027 ya abierta) hasta una <Link href="/empresas/mago-cenas-empresa-madrid" className="text-amber-400 hover:underline">cena de empresa o fiesta de Navidad</Link> en los parques empresariales de Las Rozas o Pozuelo. Cada pase se adapta al ritmo real del cóctel o la sobremesa.
                             </p>
                             <p>
-                                No dejes el asombro al azar. Al elegir a un profesional que opera habitualmente en tu misma área geográfica, aseguras una elegancia y un nivel de detalle que solo quien vive y respira la cultura de la sierra de Madrid puede ofrecer.
+                                ¿Organizas un cumpleaños de adultos, aniversario o reunión familiar en tu chalet? Consulta el formato específico de <Link href="/particulares/eventos" className="text-amber-400 hover:underline">magia para eventos y fiestas privadas en Madrid</Link>, o descubre el enfoque completo de <Link href="/" className="text-amber-400 hover:underline">Ángel Ruiz, mago de cerca en Madrid</Link>.
                             </p>
                         </div>
                     </section>
@@ -282,8 +315,17 @@ export default function MagoSierraMadridHub() {
                             <p className="text-base text-slate-300 mb-8 leading-relaxed">
                                 Sorprende a tus invitados con una experiencia única en la sierra. Consulta disponibilidad y presupuesto sin compromiso.
                             </p>
-                            <div className="flex justify-center">
+                            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                                 <ContactButtonClient label="Solicitar Presupuesto" />
+                                <a
+                                    href="https://wa.me/34648055636?text=Hola%20Ángel,%20quiero%20consultar%20disponibilidad%20para%20un%20evento%20en%20la%20Sierra%20de%20Madrid"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-emerald-600/20 hover:bg-emerald-600/30 border border-emerald-400/40 text-emerald-300 font-bold text-sm uppercase tracking-wider transition-all w-full sm:w-auto"
+                                >
+                                    <WhatsApp className="w-4 h-4" />
+                                    <span>WhatsApp: 648 055 636</span>
+                                </a>
                             </div>
                         </div>
                     </section>
