@@ -12,8 +12,8 @@ export default function BioCarousel({
     priority = true
 }) {
     const images = [
-        "/images/foto-bio.webp",
-        "/images/foto-bio-2.webp"
+        { src: "/images/foto-bio.webp", width: 800, height: 1200 },
+        { src: "/images/foto-bio-2.webp", width: 1200, height: 2133 }
     ];
     const [index, setIndex] = useState(0);
     const [isVisible, setIsVisible] = useState(true);
@@ -56,10 +56,11 @@ export default function BioCarousel({
                     className="absolute inset-0 w-full h-full"
                 >
                     <Image
-                        src={images[index]}
+                        src={images[index].src}
                         alt={alt}
-                        fill
-                        className="object-cover object-[center_20%]"
+                        width={images[index].width}
+                        height={images[index].height}
+                        className="absolute inset-0 w-full h-full object-cover object-[center_20%]"
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 600px"
                         priority={priority}
                     />

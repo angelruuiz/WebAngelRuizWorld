@@ -37,8 +37,9 @@ const MagicalCarousel = ({ locationName, locationImages }) => {
                     <Image
                         src={imgSrc}
                         alt={`Ángel Ruiz | Mago e Ilusionista profesional en ${locationName}`}
-                        fill
-                        className="object-cover object-[center_10%] rounded-3xl"
+                        width={imgSrc === "/images/foto-spring-cartas.webp" ? 756 : 800}
+                        height={imgSrc === "/images/foto-spring-cartas.webp" ? 750 : 1200}
+                        className="absolute inset-0 w-full h-full object-cover object-[center_10%] rounded-3xl"
                         sizes="(max-width: 768px) 100vw, 50vw"
                         priority={i === 0}
                     />
