@@ -171,18 +171,24 @@ export default function MagoSierraMadridHub() {
                             {[
                                 {
                                     src: '/images/magia-al-aire-libre-eventos-madrid.webp',
+                                    width: 1400,
+                                    height: 932,
                                     alt: 'Espectáculo de magia al aire libre en finca de la sierra de Madrid',
                                     title: 'Fincas & Exteriores',
                                     caption: 'Cócteles y recepciones bajo los pinos y jardines de la sierra sin necesidad de escenario.'
                                 },
                                 {
                                     src: '/images/ilusionista-cocktail-jardin-madrid.webp',
+                                    width: 1920,
+                                    height: 1278,
                                     alt: 'Magia de cerca en cóctel de boda en la sierra de Madrid',
                                     title: 'Bodas de Ensueño',
                                     caption: 'Intervención dinámica de corrillo en corrillo durante la copa de bienvenida.'
                                 },
                                 {
                                     src: '/images/mago-rooftop-eventos-privados-madrid.webp',
+                                    width: 1600,
+                                    height: 1067,
                                     alt: 'Magia en celebración privada en chalet de la zona noroeste',
                                     title: 'Villas & Aniversarios',
                                     caption: 'Celebraciones familiares y cumpleaños de adultos en chalets privados del noroeste.'
@@ -193,8 +199,9 @@ export default function MagoSierraMadridHub() {
                                         <Image
                                             src={item.src}
                                             alt={item.alt}
-                                            fill
-                                            className="object-cover group-hover:scale-105 transition-transform duration-700"
+                                            width={item.width}
+                                            height={item.height}
+                                            className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                                             sizes="(max-width: 768px) 100vw, 33vw"
                                             placeholder="blur"
                                             blurDataURL={galleryBlurs[item.src]}

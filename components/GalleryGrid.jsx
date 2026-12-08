@@ -58,9 +58,10 @@ export default function GalleryGrid({ images }) {
                             <Image
                                 src={img.src}
                                 alt={img.alt}
-                                fill
+                                width={img.width || 1200}
+                                height={img.height || 900}
                                 quality={80}
-                                className={`object-cover transition-transform duration-700 ease-out group-hover:scale-105 ${img.position || 'object-center'}`}
+                                className={`absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105 ${img.position || 'object-center'}`}
                                 sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
                                 priority={idx < 6}
                                 loading={idx < 6 ? 'eager' : 'lazy'}

@@ -358,24 +358,32 @@ export default function MagoCloseUpMadridPage() {
                             {[
                                 {
                                     src: '/images/cartomagia-de-cerca-angel-ruiz.webp',
+                                    width: 1280,
+                                    height: 1920,
                                     alt: 'Manipulación y control milimétrico de cartas en magia close-up',
                                     title: 'Sleight of Hand',
                                     caption: 'Destreza digital y técnica invisible a escasos centímetros.'
                                 },
                                 {
                                     src: '/images/ilusionista-cocktail-jardin-madrid.webp',
+                                    width: 1920,
+                                    height: 1278,
                                     alt: 'Magia de cerca en cóctel en jardín exterior en Madrid',
                                     title: 'Cóctel & Fincas',
                                     caption: 'Interacción itinerante al aire libre rompiendo el hielo.'
                                 },
                                 {
                                     src: '/images/mago-cartomagia-interactiva-publico-madrid.webp',
+                                    width: 1400,
+                                    height: 1092,
                                     alt: 'Asistentes participando activamente en sesión de magia de cerca',
                                     title: '100% Interactivo',
                                     caption: 'Los espectadores mezclan, tocan y firman los naipes.'
                                 },
                                 {
                                     src: '/images/risas-reacciones-magia-restaurante-madrid.webp',
+                                    width: 1600,
+                                    height: 1465,
                                     alt: 'Reacciones espontáneas de comensales en restaurante de Madrid',
                                     title: 'Reacciones Reales',
                                     caption: 'Risas, asombro y recuerdos que duran toda la vida.'
@@ -386,8 +394,9 @@ export default function MagoCloseUpMadridPage() {
                                         <Image
                                             src={item.src}
                                             alt={item.alt}
-                                            fill
-                                            className="object-cover group-hover:scale-105 transition-transform duration-700"
+                                            width={item.width}
+                                            height={item.height}
+                                            className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                                             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
                                             placeholder="blur"
                                             blurDataURL={galleryBlurs[item.src]}
