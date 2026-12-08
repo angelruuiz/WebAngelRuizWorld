@@ -13,22 +13,22 @@ const ParticleBackground = dynamic(() => import('@/components/VisualEffects').th
 const CorporateInlineForm = dynamic(() => import('@/components/CorporateInlineForm'), { ssr: false });
 
 export const metadata = {
-    title: { absolute: 'Mago para Empresas en Madrid | Eventos Corporativos · Ángel Ruiz' },
-    description: 'Mago corporativo en Madrid para eventos de empresa, convenciones, cenas de gala, ferias en IFEMA y team building. Tarifas directas sin agencias. Pide propuesta.',
+    title: { absolute: 'Mago para Empresas en Madrid | Cenas, IFEMA y Eventos' },
+    description: 'Mago corporativo en Madrid para cenas, ferias en IFEMA y team building. +12 años de experiencia, show ES/EN y tarifa directa (500€–750€). Presupuesto <1h.',
     keywords: ['mago para empresas madrid', 'mago para empresas', 'mago empresas', 'mago eventos corporativos madrid', 'mago team building madrid', 'mago conferenciante madrid', 'contratar mago empresa madrid', 'ilusionista corporativo madrid', 'mejor mago empresas madrid', 'mago para eventos de empresa madrid', 'mago eventos empresariales', 'magia para empresas', 'mago corporativo premium madrid'],
     alternates: {
         canonical: 'https://angelruiz.world/empresas',
     },
     openGraph: {
         url: 'https://angelruiz.world/empresas',
-        title: 'Mago para Empresas en Madrid | Eventos Corporativos · Ángel Ruiz',
-        description: 'Mago corporativo en Madrid para eventos de empresa, convenciones, cenas de gala, ferias en IFEMA y team building. Pide propuesta.',
+        title: 'Mago para Empresas en Madrid | Cenas, IFEMA y Eventos',
+        description: 'Mago corporativo en Madrid para cenas, ferias en IFEMA y team building. +12 años de experiencia, show ES/EN y tarifa directa (500€–750€). Presupuesto <1h.',
         images: [{ url: '/images/evento-angel-ruiz-magia.webp', width: 1200, height: 630 }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Mago para Empresas en Madrid | Eventos Corporativos · Ángel Ruiz',
-        description: 'Mago corporativo en Madrid para eventos de empresa, convenciones, cenas y ferias en IFEMA.',
+        title: 'Mago para Empresas en Madrid | Cenas, IFEMA y Eventos',
+        description: 'Mago corporativo en Madrid para cenas, ferias en IFEMA y team building. Tarifa directa (500€–750€).',
         images: ['/images/evento-angel-ruiz-magia.webp'],
     },
 };
@@ -255,7 +255,7 @@ export default function EmpresasPage() {
 
                             <div className="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-4 text-xs sm:text-sm text-slate-300">
                                 <p className="font-light">
-                                    <strong className="text-white font-medium">Cobertura:</strong> Madrid Capital (Cuatro Torres, Azca, Barrio de Salamanca), IFEMA, La Moraleja y desplazamientos nacionales para convenciones de empresa.
+                                    <strong className="text-white font-medium">Cobertura:</strong> Madrid Capital (Cuatro Torres, Azca, Barrio de Salamanca), IFEMA, La Moraleja y desplazamientos nacionales. También disponible como <Link href="/empresas/mago-para-restaurantes-madrid" className="text-amber-400 hover:underline font-medium">mago para restaurantes en Madrid</Link> y para <Link href="/empresas/mago-cenas-empresa-madrid" className="text-amber-400 hover:underline font-medium">cenas de empresa</Link>.
                                 </p>
                                 <a 
                                     href="https://wa.me/34648055636?text=Hola%20Ángel,%20solicitamos%20presupuesto%20para%20un%20evento%20de%20empresa" 
@@ -304,9 +304,17 @@ export default function EmpresasPage() {
                                 </Link>
                                 <Link href="/empresas/mago-para-restaurantes-madrid" className="group rounded-3xl bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 hover:border-amber-400/50 p-8 transition-all duration-300 backdrop-blur-xl flex flex-col justify-between">
                                     <div>
-                                        <span className="text-xs text-amber-400 font-semibold tracking-widest uppercase">04 · Galas & Cenas</span>
-                                        <h3 className="text-xl font-[Cinzel] font-bold uppercase text-white mt-2 mb-3 group-hover:text-amber-400 transition-colors">Cenas de Empresa & Restaurantes</h3>
-                                        <p className="text-sm text-slate-200 font-light leading-relaxed">Magia de cerca y de sobremesa para cenas de empresa y eventos privados. Genera asombro de proximidad y rompe el hielo entre invitados.</p>
+                                        <span className="text-xs text-amber-400 font-semibold tracking-widest uppercase">04 · Hostelería & Salas</span>
+                                        <h3 className="text-xl font-[Cinzel] font-bold uppercase text-white mt-2 mb-3 group-hover:text-amber-400 transition-colors">Mago para Restaurantes en Madrid</h3>
+                                        <p className="text-sm text-slate-200 font-light leading-relaxed">Table hopping y magia de cerca mesa a mesa para restaurantes, hoteles y locales de hostelería que quieren fidelizar comensales.</p>
+                                    </div>
+                                    <span className="text-amber-400 text-xs uppercase font-bold tracking-wider mt-6 inline-flex items-center gap-2">Ver Servicio →</span>
+                                </Link>
+                                <Link href="/empresas/mago-cenas-empresa-madrid" className="md:col-span-2 group rounded-3xl bg-white/[0.03] hover:bg-white/[0.06] border border-white/10 hover:border-amber-400/50 p-8 transition-all duration-300 backdrop-blur-xl flex flex-col justify-between">
+                                    <div>
+                                        <span className="text-xs text-amber-400 font-semibold tracking-widest uppercase">05 · Cenas Corporativas & Navidad</span>
+                                        <h3 className="text-xl font-[Cinzel] font-bold uppercase text-white mt-2 mb-3 group-hover:text-amber-400 transition-colors">Cenas de Empresa Divertidas y Sobremesa</h3>
+                                        <p className="text-sm text-slate-200 font-light leading-relaxed">Magia de cerca en el cóctel de bienvenida, entre platos o espectáculo central de sobremesa para cenas de Navidad y celebraciones corporativas.</p>
                                     </div>
                                     <span className="text-amber-400 text-xs uppercase font-bold tracking-wider mt-6 inline-flex items-center gap-2">Ver Servicio →</span>
                                 </Link>
@@ -336,7 +344,7 @@ export default function EmpresasPage() {
                                 <div className="rounded-2xl bg-slate-950/50 p-6 border border-white/10 backdrop-blur-md">
                                     <p className="mb-2"><strong className="text-amber-400 uppercase tracking-widest text-xs">Versatilidad:</strong></p>
                                     <p>
-                                        Ideal como <Link href="/empresas/mago-cenas-empresa-madrid" className="text-amber-400 hover:underline">mago para cenas de empresa</Link>, <Link href="/empresas/mago-ferias-congresos-madrid" className="text-amber-400 hover:underline">dinamizador en IFEMA</Link>, <Link href="/empresas/mago-para-restaurantes-madrid" className="text-amber-400 hover:underline">magia en restaurantes</Link> o facilitador de <Link href="/empresas/mago-team-building-madrid" className="text-amber-400 hover:underline">team building</Link>. El ilusionismo profesional garantiza una interacción fluida y networking natural, rompiendo el hielo entre directivos y empleados con impactos visuales inolvidables.
+                                        Ideal como <Link href="/empresas/mago-cenas-empresa-madrid" className="text-amber-400 hover:underline">mago para cenas de empresa</Link>, <Link href="/empresas/mago-ferias-congresos-madrid" className="text-amber-400 hover:underline">dinamizador en IFEMA</Link>, <Link href="/empresas/mago-para-restaurantes-madrid" className="text-amber-400 hover:underline">mago para restaurantes en Madrid</Link> o facilitador de <Link href="/empresas/mago-team-building-madrid" className="text-amber-400 hover:underline">team building</Link>. El ilusionismo profesional garantiza una interacción fluida y networking natural, rompiendo el hielo entre directivos y empleados con impactos visuales inolvidables.
                                     </p>
                                 </div>
                             </div>
