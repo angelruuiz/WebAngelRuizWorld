@@ -8,7 +8,6 @@ import { useRouter } from 'next/navigation';
 import dynamic from 'next/dynamic';
 const MagicSpiral = dynamic(() => import('@/components/Transitions/MagicSpiral'), { ssr: false });
 const MobileBookingDrawer = dynamic(() => import('@/components/MobileBookingDrawer'), { ssr: false });
-import LanguageSwitcher from '@/components/LanguageSwitcher';
 
 const Navbar = ({ onOpenContact, isLight = false }) => {
     const [isScrolled, setIsScrolled] = useState(false);
@@ -38,7 +37,8 @@ const Navbar = ({ onOpenContact, isLight = false }) => {
 
     useEffect(() => {
         const handleScroll = () => setIsScrolled(window.scrollY > 20);
-        window.addEventListener('scroll', handleScroll);
+        handleScroll();
+        window.addEventListener('scroll', handleScroll, { passive: true });
         return () => window.removeEventListener('scroll', handleScroll);
     }, []);
 
@@ -78,7 +78,7 @@ const Navbar = ({ onOpenContact, isLight = false }) => {
                 Saltar al contenido principal
             </a>
             {isTransitioning && <MagicSpiral isVisible={isTransitioning} />}
-            <nav aria-label="Navegación principal" className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 py-3 lg:py-2.5 px-4 sm:px-6 lg:px-8 ${isScrolled ? 'bg-[#0a0806]/90 backdrop-blur-2xl border-b border-white/[0.08] shadow-[0_4px_30px_rgba(0,0,0,0.5)]' : 'bg-transparent backdrop-blur-none'}`}>
+            <nav aria-label="Navegación principal" className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 py-3 lg:py-2.5 px-4 sm:px-6 lg:px-8 ${isScrolled ? 'bg-[#050507]/95 backdrop-blur-2xl border-b border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.75)]' : 'bg-gradient-to-b from-[#050507]/80 to-transparent backdrop-blur-none'}`}>
                 <div className="max-w-7xl mx-auto flex items-center justify-between gap-4">
                     {/* Logo */}
                     <Link href="/" scroll={true} onClick={(e) => handleLinkClick(e, '/')} aria-label="Ángel Ruiz - Inicio" className="flex items-center shrink-0 z-50 transition-transform hover:scale-105">
@@ -152,9 +152,8 @@ const Navbar = ({ onOpenContact, isLight = false }) => {
                         );})}
                     </div>
 
-                    {/* Desktop Contact Button & Language Switcher */}
+                    {/* Desktop Contact Button */}
                     <div className="hidden md:flex items-center gap-3 shrink-0 relative">
-                        <LanguageSwitcher />
                         <div className="relative group">
                         <div 
                             className="absolute inset-0 bg-amber-500/30 blur-[15px] rounded-full pointer-events-none group-hover:bg-amber-500/60 transition-all duration-500"

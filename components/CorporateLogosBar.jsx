@@ -1,14 +1,14 @@
 import Image from 'next/image';
 
 const corporateLogos = [
-    { name: "Maisons du Monde", src: "/images/logos/cards-dark/logo-maisons-du-monde.webp", width: 367, height: 164, customClass: "max-h-7 sm:max-h-10 md:max-h-12 max-w-[85px] sm:max-w-[125px] md:max-w-[145px]" },
-    { name: "Movistar Estudiantes", src: "/images/logos/cards-dark/logo-movistar.webp", width: 144, height: 161 },
-    { name: "Alcampo", src: "/images/logos/cards-dark/logo-alcampo.webp", width: 121, height: 136 },
-    { name: "Ahorramás", src: "/images/logos/cards-dark/logo-ahorramas.webp", width: 210, height: 52, customClass: "max-h-6 sm:max-h-9 md:max-h-11 max-w-[80px] sm:max-w-[120px] md:max-w-[140px]" },
-    { name: "Grupo Index", src: "/images/logos/cards-dark/logo-index.webp", width: 675, height: 310, customClass: "max-h-8 sm:max-h-11 md:max-h-13 max-w-[75px] sm:max-w-[115px] md:max-w-[135px]" },
-    { name: "Zeppelin TV", src: "/images/logos/cards-dark/logo-zeppelin.webp", width: 1051, height: 483, customClass: "max-h-8 sm:max-h-11 md:max-h-13 max-w-[80px] sm:max-w-[120px] md:max-w-[140px]" },
-    { name: "Catering Senescal", src: "/images/logos/cards-dark/logo-senescal.webp", width: 166, height: 110 },
-    { name: "Makaa Eventos", src: "/images/logos/cards-dark/logo-makaa.webp", width: 662, height: 250, customClass: "max-h-6 sm:max-h-8 md:max-h-10 max-w-[70px] sm:max-w-[105px] md:max-w-[125px]" }
+    { name: "Maisons du Monde", src: "/images/logos/monochrome/logo-maisons-du-monde.webp", width: 367, height: 164, customClass: "max-h-8 sm:max-h-10 md:max-h-12 max-w-[95px] sm:max-w-[125px] md:max-w-[145px]" },
+    { name: "Movistar Estudiantes", src: "/images/logos/monochrome/logo-movistar.webp", width: 134, height: 151, customClass: "max-h-9 sm:max-h-12 md:max-h-14 max-w-[85px] sm:max-w-[110px] md:max-w-[125px]" },
+    { name: "Alcampo", src: "/images/logos/monochrome/logo-alcampo.webp", width: 122, height: 136, customClass: "max-h-9 sm:max-h-12 md:max-h-14 max-w-[85px] sm:max-w-[110px] md:max-w-[125px]" },
+    { name: "Ahorramás", src: "/images/logos/monochrome/logo-ahorramas.webp", width: 180, height: 27, customClass: "max-h-5 sm:max-h-6 md:max-h-7 max-w-[100px] sm:max-w-[125px] md:max-w-[145px]" },
+    { name: "Index Exchange", src: "/images/logos/monochrome/logo-index.webp", width: 626, height: 281, customClass: "max-h-8 sm:max-h-10 md:max-h-12 max-w-[90px] sm:max-w-[120px] md:max-w-[140px]" },
+    { name: "Zeppelin TV", src: "/images/logos/monochrome/logo-zeppelin.webp", width: 1051, height: 483, customClass: "max-h-8 sm:max-h-10 md:max-h-12 max-w-[90px] sm:max-w-[120px] md:max-w-[140px]" },
+    { name: "Catering Senescal", src: "/images/logos/monochrome/logo-senescal.webp", width: 166, height: 110, customClass: "max-h-9 sm:max-h-12 md:max-h-14 max-w-[90px] sm:max-w-[115px] md:max-w-[130px]" },
+    { name: "Makaa Eventos", src: "/images/logos/monochrome/logo-makaa.webp", width: 662, height: 250, customClass: "max-h-6 sm:max-h-8 md:max-h-9 max-w-[80px] sm:max-w-[105px] md:max-w-[125px]" }
 ];
 
 export default function CorporateLogosBar({ 
@@ -79,7 +79,7 @@ export default function CorporateLogosBar({
                         {corporateLogos.map((logo, idx) => (
                             <div 
                                 key={`d-logo-${idx}`} 
-                                className="w-full h-20 md:h-28 flex items-center justify-center p-2 hover:scale-105 active:scale-95 transition-transform duration-200"
+                                className="w-full h-20 md:h-24 flex items-center justify-center p-2 opacity-80 hover:opacity-100 hover:scale-105 active:scale-95 transition-all duration-300"
                             >
                                 <Image
                                     src={logo.src}
@@ -87,7 +87,7 @@ export default function CorporateLogosBar({
                                     width={logo.width}
                                     height={logo.height}
                                     loading="lazy"
-                                    className={`w-auto object-contain drop-shadow-[0_4px_10px_rgba(0,0,0,0.5)] ${logo.customClass || 'max-h-14 md:max-h-20 max-w-[120px] md:max-w-[160px]'}`}
+                                    className={`w-auto object-contain ${logo.customClass || 'max-h-12 md:max-h-14 max-w-[115px] md:max-w-[145px]'}`}
                                 />
                             </div>
                         ))}

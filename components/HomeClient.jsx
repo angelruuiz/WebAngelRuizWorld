@@ -210,8 +210,8 @@ export default function HomeClient({ children }) {
                 </div>
 
                 {/* Pruebas de confianza antes del formulario completo */}
-                <section aria-labelledby="confianza-previa-form" className="py-10 px-4 sm:px-8 max-w-5xl mx-auto">
-                    <div className="rounded-3xl bg-white/[0.02] border border-white/10 p-6 sm:p-8">
+                <section aria-labelledby="confianza-previa-form" className="relative z-10 py-14 sm:py-16 px-4 sm:px-8 bg-surface-0">
+                    <div className="max-w-5xl mx-auto rounded-3xl bg-white/[0.03] border border-white/10 p-6 sm:p-8 shadow-[0_20px_50px_rgba(0,0,0,0.45)] backdrop-blur-md">
                         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 pb-4 border-b border-white/10">
                             <div>
                                 <p className="text-xs uppercase tracking-[0.2em] text-amber-400 font-bold mb-1">Opiniones verificadas</p>
@@ -229,17 +229,17 @@ export default function HomeClient({ children }) {
                             </a>
                         </div>
                         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm text-slate-200">
-                            <blockquote className="p-4 rounded-2xl bg-black/30 border border-white/[0.07]">
-                                <p className="font-light leading-relaxed mb-3">“Rompió el hielo en el cóctel de nuestra boda desde el minuto uno. Todos los invitados nos preguntaron por él.”</p>
-                                <footer className="text-xs text-amber-300 font-semibold">Boda en Madrid · Reseña Google</footer>
+                            <blockquote className="p-5 rounded-2xl bg-black/40 border border-white/[0.08] flex flex-col justify-between">
+                                <p className="font-light leading-relaxed mb-4 text-slate-100">“Rompió el hielo en el cóctel de nuestra boda desde el minuto uno. Todos los invitados nos preguntaron por él.”</p>
+                                <footer className="text-xs text-amber-300 font-semibold">★★★★★ · Boda en Madrid · Reseña Google</footer>
                             </blockquote>
-                            <blockquote className="p-4 rounded-2xl bg-black/30 border border-white/[0.07]">
-                                <p className="font-light leading-relaxed mb-3">“Cercano, elegante y con un humor genial. Hizo que la cena de empresa pasara de correcta a inolvidable.”</p>
-                                <footer className="text-xs text-amber-300 font-semibold">Evento Corporativo · Reseña Google</footer>
+                            <blockquote className="p-5 rounded-2xl bg-black/40 border border-white/[0.08] flex flex-col justify-between">
+                                <p className="font-light leading-relaxed mb-4 text-slate-100">“Cercano, elegante y con un humor genial. Hizo que la cena de empresa pasara de correcta a inolvidable.”</p>
+                                <footer className="text-xs text-amber-300 font-semibold">★★★★★ · Evento Corporativo · Reseña Google</footer>
                             </blockquote>
-                            <blockquote className="p-4 rounded-2xl bg-black/30 border border-white/[0.07]">
-                                <p className="font-light leading-relaxed mb-3">“Magia increíble a dos palmos de la cara. Trato directo, puntual y facilísimo de organizar.”</p>
-                                <footer className="text-xs text-amber-300 font-semibold">Celebración Privada · Reseña Google</footer>
+                            <blockquote className="p-5 rounded-2xl bg-black/40 border border-white/[0.08] flex flex-col justify-between">
+                                <p className="font-light leading-relaxed mb-4 text-slate-100">“Magia increíble a dos palmos de la cara. Trato directo, puntual y facilísimo de organizar.”</p>
+                                <footer className="text-xs text-amber-300 font-semibold">★★★★★ · Celebración Privada · Reseña Google</footer>
                             </blockquote>
                         </div>
                     </div>

@@ -33,12 +33,26 @@ export default function VideoShowModal({ isOpen, onClose, onOpenContact }) {
         };
     }, [isOpen]);
 
+    useEffect(() => {
+        if (!isOpen) return;
+        const handleKeyDown = (e) => {
+            if (e.key === 'Escape') onClose();
+        };
+        window.addEventListener('keydown', handleKeyDown);
+        return () => window.removeEventListener('keydown', handleKeyDown);
+    }, [isOpen, onClose]);
+
     if (!mounted) return null;
 
     const modalContent = (
         <AnimatePresence>
             {isOpen && (
-                <div className="fixed inset-0 z-[100003] flex items-center justify-center p-3 sm:p-4 overflow-hidden">
+                <div
+                    role="dialog"
+                    aria-modal="true"
+                    aria-label="Show en Directo de Ángel Ruiz"
+                    className="fixed inset-0 z-[100003] flex items-center justify-center p-3 sm:p-4 overflow-hidden"
+                >
                     {/* Backdrop */}
                     <motion.div
                         initial={{ opacity: 0 }}

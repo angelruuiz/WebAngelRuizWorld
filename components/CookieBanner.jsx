@@ -98,7 +98,7 @@ export default function CookieBanner() {
                     animate={{ y: 0, opacity: 1 }}
                     exit={{ y: 24, opacity: 0 }}
                     transition={{ duration: 0.22, ease: 'easeOut' }}
-                    className="fixed bottom-3 left-3 right-3 z-[999] sm:bottom-5 sm:left-5 sm:right-auto sm:max-w-[355px]"
+                    className="fixed bottom-24 left-3 right-3 z-[999] md:bottom-5 md:left-5 md:right-auto md:max-w-[355px]"
                 >
                     <div className="bg-slate-950/90 backdrop-blur-xl border border-white/12 px-4 py-3.5 rounded-2xl shadow-[0_12px_36px_rgba(0,0,0,0.65)] text-slate-200">
                         <p className="text-[11.5px] leading-snug text-slate-300">

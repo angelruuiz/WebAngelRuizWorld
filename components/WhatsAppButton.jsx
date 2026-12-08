@@ -79,7 +79,7 @@ export default function WhatsAppButton() {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={handleClick}
-                className={`fab-whatsapp group fixed flex bottom-6 right-6 md:bottom-8 md:right-8 bg-[#25D366] hover:bg-[#20ba5a] text-white w-14 h-14 rounded-full items-center justify-center shadow-2xl shadow-green-500/40 transition-all duration-300 hover:scale-110 active:scale-95 ${
+                className={`fab-whatsapp group fixed hidden md:flex bottom-7 right-7 bg-[#25D366] hover:bg-[#20ba5a] text-white w-14 h-14 rounded-full items-center justify-center shadow-2xl shadow-green-500/40 transition-all duration-300 hover:scale-110 active:scale-95 ${
                     isVisible
                         ? 'opacity-100 translate-y-0 scale-100 pointer-events-auto'
                         : 'opacity-0 translate-y-8 scale-75 pointer-events-none'
@@ -94,8 +94,8 @@ export default function WhatsAppButton() {
 
                 <WhatsApp className="w-7 h-7 text-white drop-shadow-sm" />
 
-                {/* Micro-píldora visible en desktop y hover */}
-                <span className="hidden md:flex items-center absolute right-[4.25rem] bg-slate-950/95 text-white text-xs font-semibold px-3.5 py-1.5 rounded-full whitespace-nowrap border border-emerald-500/30 shadow-2xl backdrop-blur-md transition-all duration-200 group-hover:border-emerald-400/60">
+                {/* Micro-píldora desplegable al pasar el ratón (evita solapar tarjetas y footer) */}
+                <span className="hidden md:flex items-center absolute right-[4.25rem] bg-slate-950/95 text-white text-xs font-semibold px-3.5 py-1.5 rounded-full whitespace-nowrap border border-emerald-500/30 shadow-2xl backdrop-blur-md opacity-0 translate-x-2 pointer-events-none group-hover:opacity-100 group-hover:translate-x-0 group-focus-visible:opacity-100 group-focus-visible:translate-x-0 transition-all duration-200 group-hover:border-emerald-400/60">
                     <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse mr-2 inline-block" />
                     <span>WhatsApp Express <strong className="text-emerald-400 font-bold">(&lt;1h)</strong></span>
                 </span>
