@@ -162,9 +162,10 @@ export default function EmpresasPage() {
                                     <Image
                                         src="/images/evento-angel-ruiz-magia.webp"
                                         alt="Ángel Ruiz mago para empresas Madrid - Evento Real"
-                                        fill
+                                        width={960}
+                                        height={640}
                                         sizes="(max-width: 1024px) 100vw, 33vw"
-                                        className="object-cover object-center"
+                                        className="absolute inset-0 w-full h-full object-cover object-center"
                                         priority
                                     />
                                     <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>

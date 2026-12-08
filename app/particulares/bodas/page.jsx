@@ -161,9 +161,10 @@ export default function BodasDetailPage() {
                                 <Image
                                     src="/images/boda-magia-madrid.webp"
                                     alt="Mago de bodas en Madrid Angel Ruiz creando recuerdos inolvidables"
-                                    fill
+                                    width={800}
+                                    height={1200}
                                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 550px"
-                                    className="object-cover object-top"
+                                    className="absolute inset-0 w-full h-full object-cover object-top"
                                     priority
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-t from-[#111111]/80 via-transparent to-transparent" />

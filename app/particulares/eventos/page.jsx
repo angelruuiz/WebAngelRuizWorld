@@ -157,9 +157,10 @@ export default function EventosDetailPage() {
                             <Image
                                 src="/images/fiesta-eventos-madrid.webp"
                                 alt="Mago para eventos privados en Madrid Ángel Ruiz ilusionista especializado en cumpleaños y fiestas"
-                                fill
+                                width={3239}
+                                height={2160}
                                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 550px"
-                                className="object-cover object-top group-hover:scale-105 transition-transform duration-700"
+                                className="absolute inset-0 w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
                                 placeholder={galleryBlurs['fiesta-eventos-madrid.webp'] ? 'blur' : 'empty'}
                                 blurDataURL={galleryBlurs['fiesta-eventos-madrid.webp']}
                                 priority
@@ -209,9 +210,10 @@ export default function EventosDetailPage() {
                                 <Image
                                     src="/images/mago-rooftop-eventos-privados-madrid.webp"
                                     alt="Fiestas privadas en áticos y terrazas de Madrid con mago Ángel Ruiz"
-                                    fill
+                                    width={1600}
+                                    height={1067}
                                     sizes="(max-width: 768px) 100vw, 33vw"
-                                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                                    className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                     placeholder={galleryBlurs['mago-rooftop-eventos-privados-madrid.webp'] ? 'blur' : 'empty'}
                                     blurDataURL={galleryBlurs['mago-rooftop-eventos-privados-madrid.webp']}
                                 />
@@ -226,9 +228,10 @@ export default function EventosDetailPage() {
                                 <Image
                                     src="/images/angel-ruiz-evento.webp"
                                     alt="Magia de cerca en salones y aniversarios privados"
-                                    fill
+                                    width={1400}
+                                    height={932}
                                     sizes="(max-width: 768px) 100vw, 33vw"
-                                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                                    className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                     placeholder={galleryBlurs['angel-ruiz-evento.webp'] ? 'blur' : 'empty'}
                                     blurDataURL={galleryBlurs['angel-ruiz-evento.webp']}
                                 />
@@ -243,9 +246,10 @@ export default function EventosDetailPage() {
                                 <Image
                                     src="/images/ilusionista-cocktail-jardin-madrid.webp"
                                     alt="Magia en fincas, villas y jardines en Madrid"
-                                    fill
+                                    width={1920}
+                                    height={1278}
                                     sizes="(max-width: 768px) 100vw, 33vw"
-                                    className="object-cover group-hover:scale-105 transition-transform duration-500"
+                                    className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                     placeholder={galleryBlurs['ilusionista-cocktail-jardin-madrid.webp'] ? 'blur' : 'empty'}
                                     blurDataURL={galleryBlurs['ilusionista-cocktail-jardin-madrid.webp']}
                                 />
