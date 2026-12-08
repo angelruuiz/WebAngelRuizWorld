@@ -51,6 +51,8 @@ faq:
 
 Organizar un **cumpleaños infantil en Madrid** que sea realmente especial no es tarea fácil. Ya has probado los parques de bolas, los castillos hinchables, los animadores con globoflexia. ¿El resultado? Los niños se divierten, pero la experiencia no destaca. Si buscas algo que realmente marque la diferencia, un **mago profesional para fiestas infantiles en Madrid** es la opción que más impacto genera.
 
+> **¿Buscas magia para una celebración de adultos o fiesta privada?** Esta guía está centrada exclusivamente en cumpleaños infantiles y fiestas de niños. Si organizas una reunión familiar, aniversario o fiesta privada de adultos, consulta el servicio de [mago para eventos en Madrid](/particulares/eventos).
+
 ## Por Qué la Magia Supera a Cualquier Otra Animación Infantil
 
 Los niños viven en un mundo de pantallas donde todo parece posible en lo digital. Pero cuando un mago profesional hace que una carta desaparezca en sus propias manos, cuando un objeto imposible aparece dentro de una caja que ellos mismos han sostenido, la reacción es completamente diferente a cualquier otra experiencia.
@@ -135,11 +137,11 @@ Después de cientos de fiestas infantiles, estos son los detalles que marcan la 
 Si estás organizando una celebración familiar, estos artículos te interesan:
 
 - [Mago para Comuniones en Madrid: Guía Completa](/particulares/comuniones)
-- [¿Cuánto Cuesta Contratar un [Mago en Madrid](/mago-madrid)? Precios Reales](/blog/cuanto-cuesta-mago-madrid-precios)
+- [¿Cuánto Cuesta Contratar un Mago en Madrid? Precios Reales](/blog/cuanto-cuesta-mago-madrid-precios)
 - [Guía Definitiva para Contratar un Mago en Madrid (2026)](/contratar-mago-madrid)
 - [Mago para Despedidas de Soltera en Madrid](/particulares/despedidas-soltera-madrid)
 
 
 ¿Quieres sorprender a tus invitados con una experiencia única de magia y mentalismo? [Pide presupuesto directo sin compromiso](/contratar-mago-madrid) o contacta por WhatsApp para resolver tus dudas al instante.
 
-> **Entretenimiento para todos los públicos:** Si estás buscando un entretenimiento que cautive tanto a niños como a adultos en eventos grandes, descubre el espectáculo familiar de [magia para bodas en Madrid](/particulares/bodas).
+> **Entretenimiento para celebraciones privadas:** Si además de cumpleaños infantiles estás organizando una fiesta privada de adultos, aniversario o reunión familiar, descubre nuestro servicio de [mago para eventos en Madrid](/particulares/eventos) o nuestra propuesta de [magia para bodas en Madrid](/particulares/bodas).

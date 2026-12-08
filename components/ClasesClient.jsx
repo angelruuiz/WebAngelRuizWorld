@@ -192,9 +192,9 @@ export default function ClasesClient() {
 
                     {/* H1 Principal con tipografía Biro Script */}
                     <h1 className="text-4xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white mb-6 leading-[1.08]">
-                        Aprende <span className="font-biro text-[#d4a853] text-5xl sm:text-7xl md:text-8xl block sm:inline font-normal pr-2">Magia Real</span>
+                        Clases de <span className="font-biro text-[#d4a853] text-5xl sm:text-7xl md:text-8xl block sm:inline font-normal pr-2">Magia Online</span>
                         <span className="block text-2xl sm:text-4xl md:text-5xl font-[Cinzel] mt-2 text-slate-100">
-                            Técnica, Psicología & Puesta en Escena
+                            1 a 1 · Cartomagia, Psicología y Puesta en Escena
                         </span>
                     </h1>
 
