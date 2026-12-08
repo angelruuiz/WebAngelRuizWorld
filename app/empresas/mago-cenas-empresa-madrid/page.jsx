@@ -13,22 +13,22 @@ const ParticleBackground = dynamic(() => import('@/components/VisualEffects').th
 const CorporateInlineForm = dynamic(() => import('@/components/CorporateInlineForm'), { ssr: false });
 
 export const metadata = {
-  title: { absolute: 'Mago para Cenas de Empresa en Madrid | Navidad y Sobremesa' },
-  description: 'Mago para cenas de empresa y Navidad en Madrid. Cóctel de bienvenida o show de sobremesa corporativo (500€–750€) sin agencias. Presupuesto en 1 hora.',
+  title: { absolute: 'Mago para Cenas de Empresa Divertidas en Madrid | Navidad' },
+  description: 'Convierte tu cena de empresa en Madrid en una velada divertida: magia de cerca en cóctel y show de sobremesa (500€–750€) sin agencias. Respuesta <1h.',
   keywords: ['mago para cenas de empresa', 'mago para cenas de empresa en madrid', 'mago cenas empresa madrid', 'mago para cena empresa madrid', 'mago cena navidad empresa madrid', 'contratar mago cena empresa', 'entretenimiento cenas empresa madrid', 'mago corporativo madrid', 'animacion cenas empresa madrid', 'mago para eventos de empresa madrid', 'cenas de empresa originales madrid', 'cena de navidad empresa madrid', 'cenas de empresa divertidas madrid'],
   alternates: {
     canonical: 'https://angelruiz.world/empresas/mago-cenas-empresa-madrid',
   },
   openGraph: {
     url: 'https://angelruiz.world/empresas/mago-cenas-empresa-madrid',
-    title: 'Mago para Cenas de Empresa en Madrid | Navidad y Eventos · Ángel Ruiz',
-    description: 'Mago profesional para cenas de empresa y Navidad en Madrid. Magia de cerca en cóctel, mesa a mesa o show de sobremesa sin agencias.',
+    title: 'Mago para Cenas de Empresa Divertidas en Madrid | Navidad',
+    description: 'Convierte tu cena de empresa en Madrid en una velada divertida: magia de cerca en cóctel y show de sobremesa (500€–750€) sin agencias. Respuesta <1h.',
     images: [{ url: '/images/evento-angel-ruiz-magia.webp', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Mago para Cenas de Empresa en Madrid | Navidad y Eventos · Ángel Ruiz',
-    description: 'Magia de cerca en cóctel, mesa a mesa o show de sobremesa para cenas de empresa en Madrid.',
+    title: 'Mago para Cenas de Empresa Divertidas en Madrid | Navidad',
+    description: 'Magia de cerca en cóctel y show de sobremesa para cenas de empresa divertidas en Madrid (500€–750€).',
     images: ['/images/evento-angel-ruiz-magia.webp'],
   },
 };
@@ -293,21 +293,21 @@ export default function Page() {
       <section className="py-20 border-b border-white/10 bg-slate-950/40">
         <div className="max-w-4xl mx-auto px-6">
           <h2 className="text-3xl font-[Cinzel] font-bold text-white uppercase tracking-wide mb-8 border-l-4 border-amber-500 pl-4">
-            El Nuevo Paradigma en Eventos Corporativos
+            Cenas de Empresa Divertidas en Madrid: Rompe el Hielo sin Clichés
           </h2>
           <div className="space-y-6 text-sm md:text-base text-slate-300 leading-relaxed font-light">
             <p>
-              El ecosistema empresarial de Madrid exige innovación. Los eventos corporativos tradicionales ya no generan el mismo impacto. Los asistentes están expuestos a una sobreinformación constante, lo que hace que los mensajes clave de tu empresa se pierdan. Aquí es donde interviene nuestro servicio de <strong>Mago para Cenas de Empresa</strong>, operando como un catalizador de atención y entusiasmo.
+              Organizar <strong>cenas de empresa divertidas en Madrid</strong> suele chocar siempre con el mismo muro: cada departamento acaba sentado con los mismos compañeros de oficina y la conversación gira otra vez alrededor del trabajo. Un <strong>mago para cenas de empresa</strong> cambia esa dinámica en cinco minutos, sin obligar a nadie a subir a un escenario ni poner en apuros a los perfiles más reservados.
             </p>
             <p>
-              Al introducir la magia de alto impacto en el entorno corporativo, desactivamos los filtros de resistencia del cliente o empleado. A través del asombro, generamos una emoción positiva que ancla tu marca y tu mensaje en la memoria del espectador de forma permanente.
+              Con humor inteligente, ritmo ágil y magia que ocurre directamente en las manos de los asistentes, el grupo se relaja, surgen carcajadas compartidas entre equipos y directivos, y la cena de Navidad o de cierre de año pasa a ser el plan más comentado en la oficina durante meses.
             </p>
             
             <h3 className="text-2xl font-[Cinzel] font-bold text-white mt-10 mb-4 border-l-4 border-amber-500 pl-4">
-              ¿Por Qué Elegir Ilusionismo Corporativo de Alta Gama?
+              ¿Por Qué Elegir Ilusionismo Corporativo para tu Cena?
             </h3>
             <p>
-              A diferencia de la magia convencional o de entretenimiento infantil, el ilusionismo corporativo está diseñado específicamente para cumplir objetivos de empresa. No se trata solo de sorprender, sino de <strong>comunicar</strong>. Cada rutina está diseñada bajo principios psicológicos para transmitir confianza, innovación y liderazgo en el mercado madrileño.
+              A diferencia de la magia convencional o de entretenimiento infantil, el ilusionismo corporativo está diseñado específicamente para cenas de empresa, cócteles de Navidad y sobremesas de equipo. No se trata solo de entretener, sino de <strong>conectar personas y reforzar el orgullo de marca</strong> con naturalidad y respeto al protocolo.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 my-6">
               <div className="p-5 rounded-2xl bg-slate-950/60 border border-white/10">
@@ -347,7 +347,10 @@ export default function Page() {
             </div>
 
             <p className="text-xs md:text-sm text-slate-400 pt-2">
-              Actuamos en restaurantes, hoteles y fincas de toda la Comunidad de Madrid: Castellana, Salamanca, Chamartín, Alcobendas, Las Rozas, Pozuelo e IFEMA. Tarifa cerrada directa de artista entre <strong className="text-amber-400">500 € y 750 €</strong>. <Link href="/empresas" className="text-amber-400 hover:underline">Ver todos los servicios para empresas →</Link>
+              Actuamos en hoteles, fincas, sedes corporativas y salones privados de toda la Comunidad de Madrid: Castellana, Salamanca, Chamartín, Alcobendas, Las Rozas, Pozuelo e IFEMA. Tarifa cerrada directa de artista entre <strong className="text-amber-400">500 € y 750 €</strong>. <Link href="/empresas" className="text-amber-400 hover:underline">Ver todos los servicios para empresas →</Link>
+            </p>
+            <p className="text-xs md:text-sm text-slate-400">
+              ¿Gestionas un local de hostelería y buscas programación recurrente mesa a mesa para tus comensales? Consulta nuestro servicio específico de <Link href="/empresas/mago-para-restaurantes-madrid" className="text-amber-400 hover:underline font-medium">mago para restaurantes en Madrid</Link>.
             </p>
           </div>
         </div>

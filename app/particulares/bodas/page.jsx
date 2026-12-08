@@ -14,22 +14,22 @@ const FadeIn = ({ children, className = "" }) => (
 );
 
 export const metadata = {
-    title: { absolute: 'Mago para Bodas en Madrid | Magia de Cerca en Cóctel · Ángel Ruiz' },
-    description: 'Mago profesional para bodas en Madrid y la Sierra. Magia de cerca elegante en cóctel y banquete (450€–650€) sin agencias. +60 reseñas 5★. Consulta tu fecha.',
+    title: { absolute: 'Mago para Bodas en Madrid | Cóctel y Banquete · 450€–650€' },
+    description: 'Sorprende a tus invitados en el cóctel y banquete de tu boda en Madrid y la Sierra. Magia de cerca sin tiempos muertos (450€–650€), +60 reseñas 5★.',
     keywords: ['mago para bodas', 'mago para bodas madrid', 'mago bodas madrid', 'contratar mago boda madrid', 'mago coctel boda madrid', 'ilusionista bodas madrid', 'mago para bodas precio madrid', 'mago boda noroeste madrid', 'entretenimiento bodas madrid', 'mago para mi boda madrid'],
     alternates: {
         canonical: 'https://angelruiz.world/particulares/bodas',
     },
     openGraph: {
         url: 'https://angelruiz.world/particulares/bodas',
-        title: 'Mago para Bodas en Madrid | Magia de Cerca en Cóctel · Ángel Ruiz',
-        description: 'Mago profesional para bodas en Madrid y la Sierra. Magia de cerca elegante en cóctel y banquete (450€–650€) sin agencias. Consulta tu fecha.',
+        title: 'Mago para Bodas en Madrid | Cóctel y Banquete · 450€–650€',
+        description: 'Sorprende a tus invitados en el cóctel y banquete de tu boda en Madrid y la Sierra. Magia de cerca sin tiempos muertos (450€–650€), +60 reseñas 5★.',
         images: [{ url: '/images/boda-magia-madrid.webp', width: 1200, height: 630 }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Mago para Bodas en Madrid | Magia de Cerca en Cóctel · Ángel Ruiz',
-        description: 'Magia de cerca elegante para el cóctel y banquete de tu boda en Madrid. Trato directo sin agencias.',
+        title: 'Mago para Bodas en Madrid | Cóctel y Banquete · 450€–650€',
+        description: 'Magia de cerca para el cóctel y banquete de tu boda en Madrid (450€–650€). Trato directo sin agencias.',
         images: ['/images/boda-magia-madrid.webp'],
     },
 };

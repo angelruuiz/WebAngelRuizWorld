@@ -19,8 +19,8 @@ export const metadata = {
     canonical: 'https://angelruiz.world/empresas/mago-para-restaurantes-madrid',
   },
   openGraph: {
-    title: 'Mago para Restaurantes en Madrid | Table Hopping · Ángel Ruiz',
-    description: 'Mago profesional para restaurantes en Madrid: magia de cerca mesa a mesa para cenas de grupo, cumpleaños y fidelización de clientes.',
+    title: 'Mago para Restaurantes en Madrid | Table Hopping en Sala',
+    description: 'Mago profesional para restaurantes en Madrid: magia de cerca mesa a mesa (table hopping) para cenas de grupo, cumpleaños y noches temáticas. Solicita demo.',
     url: 'https://angelruiz.world/empresas/mago-para-restaurantes-madrid',
     siteName: 'Ángel Ruiz | Mago e Ilusionista',
     images: [
@@ -36,7 +36,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Mago para Restaurantes en Madrid | Table Hopping · Ángel Ruiz',
+    title: 'Mago para Restaurantes en Madrid | Table Hopping en Sala',
     description: 'Magia de cerca mesa a mesa para restaurantes y reservados en Madrid. Solicita una demo en tu local.',
     images: ['https://angelruiz.world/images/evento-angel-ruiz-magia.webp'],
   },
@@ -313,7 +313,7 @@ export default function Page() {
               Modalidades de Colaboración en Hostelería (Madrid y Sierra)
             </h3>
             <p>
-              Adaptamos el servicio tanto a <strong>restaurantes que buscan programación recurrente</strong> (viernes, sábados o noches temáticas para diferenciar el turno de cenas) como a <strong>grupos y clientes particulares que reservan un salón privado</strong> para celebrar un <Link href="/particulares/fiestas-cumpleanos-madrid" className="text-amber-400 hover:underline">cumpleaños de adultos</Link> o una <Link href="/empresas/mago-cenas-empresa-madrid" className="text-amber-400 hover:underline">cena de empresa en restaurante</Link>.
+              Adaptamos el servicio tanto a <strong>restaurantes que buscan programación recurrente</strong> (viernes, sábados o noches temáticas para diferenciar el turno de cenas) como a <strong>grupos y clientes particulares que reservan un salón privado</strong> para celebrar un <Link href="/particulares/fiestas-cumpleanos-madrid" className="text-amber-400 hover:underline">cumpleaños de adultos</Link> o una <Link href="/empresas/mago-cenas-empresa-madrid" className="text-amber-400 hover:underline">cena de empresa en Madrid</Link>.
             </p>
             <ul className="space-y-3 text-slate-300 list-disc pl-5">
               <li><strong className="text-white font-medium">Residencias de Table Hopping (Noches de Jueves a Sábado):</strong> Pases de 2 a 3 horas cubriendo todas las mesas del comedor o terraza con tarifa especial para hostelería recurrente.</li>

@@ -12,21 +12,21 @@ const BioCarousel = dynamic(() => import('@/components/BioCarousel'), { ssr: fal
 import galleryBlurs from '@/public/images/gallery-blurs.json';
 
 export const metadata = {
-    title: { absolute: 'Mago Close-Up en Madrid | Magia de Cerca · Ángel Ruiz' },
-    description: 'Experto en magia de cerca (Close-Up) y cartomagia de autor en Madrid. Formado con Dani DaOrtiz. Ilusionismo puro a centímetros de tus ojos. ¡Pide tu fecha!',
+    title: { absolute: 'Mago Close-Up en Madrid | Magia de Cerca Sin Escenario' },
+    description: 'Mago de cerca (close-up) en Madrid formado con Dani DaOrtiz. Cartomagia y mentalismo en las manos de tus invitados para bodas y empresas. Desde 300€.',
     keywords: ['mago close up madrid', 'mago de cerca madrid', 'experto en magia en madrid', 'cartomagia madrid', 'ilusionismo de cerca madrid', 'mago close up bodas madrid', 'mago close up empresas madrid'],
     alternates: {
         canonical: 'https://angelruiz.world/mago-close-up-madrid',
     },
     openGraph: {
-        title: 'Mago Close-Up en Madrid | Magia de Cerca de Autor · Ángel Ruiz',
-        description: 'Experto en magia de cerca (Close-Up) y cartomagia de autor en Madrid. Formado con Dani DaOrtiz. Ilusionismo puro a centímetros de tus ojos. ¡Pide tu fecha!',
+        title: 'Mago Close-Up en Madrid | Magia de Cerca Sin Escenario',
+        description: 'Mago de cerca (close-up) en Madrid formado con Dani DaOrtiz. Cartomagia y mentalismo en las manos de tus invitados para bodas y empresas. Desde 300€.',
         images: [{ url: '/images/foto-bio.webp' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Mago Close-Up en Madrid | Magia de Cerca de Autor · Ángel Ruiz',
-        description: 'Experto en magia de cerca (Close-Up) y cartomagia de autor en Madrid. Ilusionismo puro a centímetros de tus ojos.',
+        title: 'Mago Close-Up en Madrid | Magia de Cerca Sin Escenario',
+        description: 'Mago de cerca (close-up) en Madrid formado con Dani DaOrtiz. Cartomagia y mentalismo para bodas y empresas.',
         images: ['/images/foto-bio.webp']
     }
 };
@@ -233,8 +233,8 @@ export default function MagoCloseUpMadridPage() {
                                     <span className="w-2 h-2 rounded-full bg-amber-500 animate-pulse" />
                                     Ilusionismo de Proximidad
                                 </p>
-                                <h1 className="text-5xl md:text-7xl font-[Cinzel] text-white font-bold leading-[1.1] mb-6">
-                                    MAGIA DE CERCA <br />EN MADRID
+                                <h1 className="text-5xl md:text-7xl font-[Cinzel] text-white font-bold uppercase leading-[1.1] mb-6">
+                                    Mago Close-Up y <br />Magia de Cerca en Madrid
                                 </h1>
                             </div>
                             <div className="max-w-md mt-12 md:mt-0">
