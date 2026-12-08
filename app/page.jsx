@@ -51,9 +51,13 @@ const SEOContent = () => {
                         <QuickEventSelector />
                     </div>
 
-                    {/* Campaña de Urgencia Q4: Cenas de Empresa y Navidad */}
+                    {/* Campaña de Urgencia Diciembre 2026: Cenas de Empresa y Navidad */}
                     <div className="mb-14 sm:mb-20">
-                        <ChristmasUrgencyBanner />
+                        <ChristmasUrgencyBanner
+                            title="Campaña Navidad & Cierre 2026"
+                            subtitle="Últimas fechas libres en diciembre 2026 para cenas de empresa y celebraciones navideñas en Madrid. Agenda 2027 ya abierta para bodas y eventos privados."
+                            waCustomMessage="Hola Ángel, quisiera consultar disponibilidad para nuestra cena de empresa o evento de Navidad en Madrid este diciembre 2026."
+                        />
                     </div>
 
                     {/* ── SECCIÓN EDITORIAL: EL ARTE Y LA AUTORIDAD ── */}
@@ -164,10 +168,34 @@ const SEOContent = () => {
                                         <span className="group-hover:translate-x-1 transition-transform">→</span>
                                     </Link>
                                     <Link href="/empresas/mago-cenas-empresa-madrid" className="text-[11px] text-slate-400 hover:text-amber-300 transition-colors">
-                                        Cenas de Navidad Q4 →
+                                        Cenas de Navidad 2026 →
                                     </Link>
                                 </div>
                             </div>
+                        </div>
+
+                        {/* Accesos rápidos a eventos privados y cobertura en la Sierra */}
+                        <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <Link
+                                href="/particulares/eventos"
+                                className="group flex items-center justify-between gap-4 rounded-2xl px-5 py-4 bg-white/[0.02] hover:bg-white/[0.05] border border-white/[0.08] hover:border-amber-400/35 transition-all"
+                            >
+                                <div>
+                                    <p className="text-[11px] uppercase tracking-wider text-amber-400 font-semibold">Fiestas Privadas & Cumpleaños</p>
+                                    <p className="text-sm text-slate-200 font-light mt-0.5">Cumpleaños de adultos, aniversarios y celebraciones en casa o chalets</p>
+                                </div>
+                                <span className="text-amber-400 group-hover:translate-x-1 transition-transform shrink-0">→</span>
+                            </Link>
+                            <Link
+                                href="/mago-sierra-madrid"
+                                className="group flex items-center justify-between gap-4 rounded-2xl px-5 py-4 bg-white/[0.02] hover:bg-white/[0.05] border border-white/[0.08] hover:border-amber-400/35 transition-all"
+                            >
+                                <div>
+                                    <p className="text-[11px] uppercase tracking-wider text-amber-400 font-semibold">Sierra de Madrid & Zona Noroeste</p>
+                                    <p className="text-sm text-slate-200 font-light mt-0.5">Fincas y villas en Torrelodones, Las Rozas, Villalba y El Escorial sin desplazamiento</p>
+                                </div>
+                                <span className="text-amber-400 group-hover:translate-x-1 transition-transform shrink-0">→</span>
+                            </Link>
                         </div>
                     </section>
 
@@ -261,7 +289,7 @@ const SEOContent = () => {
                                         <span className="text-amber-400 group-open:rotate-180 transition-transform duration-200 text-sm ml-4">↓</span>
                                     </summary>
                                     <p className="mt-4 text-xs sm:text-sm text-slate-300 leading-relaxed pt-3 border-t border-white/[0.06] font-light">
-                                        Para <Link href="/particulares/bodas" className="text-amber-400 hover:underline font-normal">bodas</Link> (temporada de mayo a octubre) y <Link href="/empresas/mago-cenas-empresa-madrid" className="text-amber-400 hover:underline font-normal">cenas de empresa navideñas</Link> (noviembre y diciembre), las fechas más cotizadas se cierran con varios meses de margen. Para eventos privados con menor antelación, consulta disponibilidad inmediata para comprobar agenda.
+                                        Para <Link href="/particulares/bodas" className="text-amber-400 hover:underline font-normal">bodas de la temporada 2027</Link> (mayo a octubre) y <Link href="/empresas/mago-cenas-empresa-madrid" className="text-amber-400 hover:underline font-normal">cenas de empresa de diciembre 2026</Link>, las fechas de viernes y sábado se cierran rápido. Para <Link href="/particulares/eventos" className="text-amber-400 hover:underline font-normal">fiestas privadas</Link> o eventos en <Link href="/mago-sierra-madrid" className="text-amber-400 hover:underline font-normal">fincas de la Sierra de Madrid</Link> con menos margen, escríbeme por WhatsApp y te confirmo agenda al momento.
                                     </p>
                                 </details>
 
