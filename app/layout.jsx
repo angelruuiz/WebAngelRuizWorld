@@ -1,6 +1,5 @@
 import './globals.css';
 import { Analytics } from '@vercel/analytics/react';
-import Script from 'next/script';
 import PageViewTracker from '../components/PageViewTracker';
 
 export const metadata = {
@@ -69,7 +68,6 @@ export const viewport = {
 };
 
 
-import NewsletterForm from '@/components/NewsletterForm';
 import WhatsAppButton from '@/components/WhatsAppButton';
 import ScrollToTop from '@/components/ScrollToTop';
 import AnalyticsLoader from '@/components/AnalyticsLoader';

@@ -138,16 +138,27 @@ const HeroClient = ({ onOpenVideo, onOpenContact }) => {
                         </button>
                     </div>
 
-                    {/* Enlace WhatsApp directo (sólo desktop/tablet; en móvil ya está en el dock inferior fijo) */}
-                    <a 
-                        href="https://wa.me/34648055636?text=Hola%20Ángel,%20me%20gustaría%20consultar%20disponibilidad%20para%20un%20evento"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="hidden sm:inline-flex items-center gap-2 text-xs text-emerald-400/90 hover:text-emerald-300 transition-colors pt-1"
-                    >
-                        <WhatsApp className="w-3.5 h-3.5 text-emerald-400" />
-                        <span>¿Prefieres WhatsApp directo? Escríbeme aquí</span>
-                    </a>
+                    {/* Enlaces directos de WhatsApp y Teléfono above-the-fold (trato directo sin agencias) */}
+                    <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs pt-1">
+                        <a 
+                            href="https://wa.me/34648055636?text=Hola%20Ángel,%20me%20gustaría%20consultar%20disponibilidad%20para%20un%20evento%20en%20Madrid"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-2 text-emerald-400/95 hover:text-emerald-300 transition-colors font-medium"
+                        >
+                            <WhatsApp className="w-3.5 h-3.5 text-emerald-400" />
+                            <span>WhatsApp directo</span>
+                        </a>
+                        <span className="text-white/25" aria-hidden="true">·</span>
+                        <a
+                            href="tel:+34648055636"
+                            className="inline-flex items-center gap-1.5 text-slate-200 hover:text-amber-300 transition-colors font-medium"
+                        >
+                            <span>Llamar: 648 055 636</span>
+                        </a>
+                        <span className="hidden sm:inline text-white/25" aria-hidden="true">·</span>
+                        <span className="hidden sm:inline text-slate-300/80">Sin agencias · Respuesta &lt;1h</span>
+                    </div>
                 </div>
             </div>
             
