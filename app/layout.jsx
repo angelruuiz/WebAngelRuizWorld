@@ -262,7 +262,12 @@ const globalSchema = {
       "name": "Ángel Ruiz Mago e Ilusionista",
       "description": "Web oficial de Ángel Ruiz, mago profesional en Madrid para bodas, empresas y eventos privados.",
       "inLanguage": "es",
-      "publisher": { "@id": "https://angelruiz.world/#organization" }
+      "publisher": { "@id": "https://angelruiz.world/#organization" },
+      "creator": {
+        "@type": "Organization",
+        "name": "TuWebClara",
+        "url": "https://tuwebclara.com"
+      }
     },
     {
       "@type": "Person",

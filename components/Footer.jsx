@@ -133,7 +133,22 @@ const Footer = ({ onOpenContact, isLight = false }) => {
             {/* Subfooter */}
             <div className="border-t border-white/10 w-full">
                 <div className="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-400">
-                    <p>© 2026 Ángel Ruiz | Marca Oficial Registrada. Todos los derechos reservados.</p>
+                    <p>
+                        © 2026 Ángel Ruiz | Marca Oficial Registrada. Todos los derechos reservados.
+                        {pathname === '/' && (
+                            <span className="text-slate-500">
+                                {' '}· Desarrollo web por{' '}
+                                <a
+                                    href="https://tuwebclara.com"
+                                    target="_blank"
+                                    rel="noopener"
+                                    className="hover:text-[#d4a853] transition-colors"
+                                >
+                                    TuWebClara
+                                </a>
+                            </span>
+                        )}
+                    </p>
                     <div className="flex flex-wrap gap-4 md:gap-6 items-center">
                         <Link href="/aviso-legal" className="hover:text-[#d4a853] transition-colors">Aviso Legal</Link>
                         <Link href="/privacidad" className="hover:text-[#d4a853] transition-colors">Política de Privacidad</Link>
