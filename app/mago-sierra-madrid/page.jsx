@@ -4,6 +4,9 @@ import galleryBlurs from '@/public/images/gallery-blurs.json';
 import { locations } from '@/lib/locations';
 import NavFooterClient from '@/components/NavFooterClient';
 import Link from 'next/link';
+import { getGoogleReviewsStats } from '@/lib/googleReviews';
+
+export const revalidate = 86400;
 import { WhatsApp, Phone } from '@/components/Icons';
 
 const ContactButtonClient = dynamic(() => import('@/components/ContactButtonClient'), { ssr: false });
@@ -39,7 +42,8 @@ export const metadata = {
     },
 };
 
-export default function MagoSierraMadridHub() {
+export default async function MagoSierraMadridHub() {
+    const { ratingFormatted, reviewCount } = await getGoogleReviewsStats();
     // Ordenamos para que Torrelodones aparezca primero, pero sin duplicar ya que viene en locations
     const torrelodonesFromLib = locations.find(l => l.slug === 'torrelodones');
     const otherLocations = locations.filter(l => l.slug !== 'torrelodones');
@@ -141,9 +145,9 @@ export default function MagoSierraMadridHub() {
 
                                 {/* Prueba social + CTAs above-the-fold */}
                                 <div className="mt-6 flex flex-wrap items-center gap-2 text-xs text-slate-300">
-                                    <span className="text-amber-400 font-bold">★★★★★ 5.0</span>
+                                    <span className="text-amber-400 font-bold">★★★★★ {ratingFormatted}</span>
                                     <span className="text-white/30">·</span>
-                                    <span>+60 reseñas reales en Google</span>
+                                    <span>{reviewCount} reseñas reales en Google</span>
                                     <span className="text-white/30">·</span>
                                     <span className="text-emerald-400 font-medium">Respuesta en &lt;1h</span>
                                 </div>

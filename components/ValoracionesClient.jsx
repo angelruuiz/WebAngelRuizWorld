@@ -70,7 +70,9 @@ const ReviewsGrid = ({ reviewsData }) => {
     );
 };
 
-export default function ValoracionesClient({ reviewsData }) {
+export default function ValoracionesClient({ reviewsData, reviewsStats }) {
+    const ratingText = reviewsStats?.ratingFormatted || '5.0';
+    const reviewCount = reviewsStats?.reviewCount || 60;
     const [isContactOpen, setIsContactOpen] = useState(false);
     
     return (
@@ -110,13 +112,13 @@ export default function ValoracionesClient({ reviewsData }) {
                 <section className="py-12 px-6 max-w-4xl mx-auto text-center relative z-10">
                     <div className="bg-[#1a1a1a] border border-amber-500/30 p-10 rounded-2xl flex flex-col items-center">
                         <div className="flex items-center gap-3 mb-6">
-                            <span className="text-white font-bold text-2xl">4.9</span>
+                            <span className="text-white font-bold text-2xl">{ratingText}</span>
                             <div className="flex gap-1">
                                 {[...Array(5)].map((_, i) => (<Star key={i} className="w-6 h-6 text-amber-400 fill-amber-400" />))}
                             </div>
                         </div>
                         <h3 className="text-2xl md:text-3xl font-[Cinzel] text-white font-bold uppercase mb-4">Descubre qué dicen de nosotros en Google</h3>
-                        <p className="text-slate-400 mb-8 max-w-2xl">Lee las experiencias reales de clientes satisfechos que avalan mi trayectoria con +60 reseñas de 5 estrellas en sus bodas y eventos corporativos.</p>
+                        <p className="text-slate-400 mb-8 max-w-2xl">Lee las experiencias reales de clientes satisfechos que avalan mi trayectoria con {reviewCount} reseñas de 5 estrellas en sus bodas y eventos corporativos.</p>
                         <a 
                             href="https://www.google.com/search?sca_esv=8001b418ab72b965&sxsrf=APpeQnttxDfKRtR6fpA2h7bYkWycKzmRVQ:1792418000314&q=%C3%81ngel+Ruiz+Mago+e+Ilusionista&si=APenkKmVGdgpMPDQZoEWS8RIAhsqXAKlNLP0B8DNkkiU9KPI0V2U8InyxO1tqoaWpGS1_Q7QhAgSRC07fbiiZx9SpnZjJDB5UXzd7BX6d41IdchYfOedo3rQx0et86krTkaw35SJ_yeQYQ3kpruL6sC1m1bAx0aXbA%3D%3D&sa=X&sqi=2&ved=2ahUKEwjJ6smxncaXAxWUXUEAHQovEbYQ_coHegQIKxAB&biw=1658&bih=797&dpr=1.16" 
                             target="_blank" 

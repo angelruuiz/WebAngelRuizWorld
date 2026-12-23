@@ -1,4 +1,7 @@
 import ValoracionesClient from '@/components/ValoracionesClient';
+import { getGoogleReviewsStats } from '@/lib/googleReviews';
+
+export const revalidate = 86400;
 
 export const metadata = {
     title: { absolute: 'Opiniones Verificadas | Ángel Ruiz · Mago en Madrid' },
@@ -28,7 +31,8 @@ export const metadata = {
     },
 };
 
-export default function ValoracionesPage() {
+export default async function ValoracionesPage() {
+    const reviewsStats = await getGoogleReviewsStats();
     const reviewsData = [
         { text: "He tenido la suerte de ver a muchos magos, pero lo que hace este es simplemente otro nivel. No es solo la técnica que es impecable, es la forma en la que conecta contigo desde el primer minuto. Cada truco está cuidado al detalle, pero lo realmente impresionante es cómo consigue que te olvides de que estás viendo magia... hasta que te deja completamente descolocado. Si buscas una experiencia diferente, de esas que recuerdas y comentas después, este es sin duda el mejor mago que puedes ver ahora mismo. Brutal.", author: "Jorge García-Alba" },
         { text: "El mejor mago que se haya visto en mucho tiempo, muy amable, divertidisimo y super profesional. Os lo recomiendo para cualquier evento que tengáis.", author: "Alejandra Alcalá Pereira" },
@@ -100,13 +104,13 @@ export default function ValoracionesPage() {
                             Las valoraciones de mis clientes no son solo palabras; son la base de mi <strong>reputación profesional como ilusionista</strong>. En cada evento en Madrid y la zona de la sierra, mi prioridad es la búsqueda de la <u>excelencia técnica y la satisfacción total del cliente</u>. Entiendo que un evento es un hito irrepetible, y por ello mi compromiso es con la puntualidad, la elegancia en el trato y, sobre todo, la entrega de un asombro de primer nivel.
                         </p>
                         <p>
-                            Contar con <strong className="text-white">+60 reseñas de 5 estrellas</strong> en plataformas independientes avala mi trayectoria como <strong>mago para empresas</strong> y bodas. Aquí puedes explorar testimonios detallados que reflejan la autenticidad de mi propuesta y la garantía de éxito para tu próxima celebración privada o corporativa.
+                            Contar con <strong className="text-white">{reviewsStats.reviewCount} reseñas de 5 estrellas</strong> en plataformas independientes avala mi trayectoria como <strong>mago para empresas</strong> y bodas. Aquí puedes explorar testimonios detallados que reflejan la autenticidad de mi propuesta y la garantía de éxito para tu próxima celebración privada o corporativa.
                         </p>
                     </div>
                 </div>
             </div>
 
-            <ValoracionesClient reviewsData={reviewsData} />
+            <ValoracionesClient reviewsData={reviewsData} reviewsStats={reviewsStats} />
         </>
     );
 }

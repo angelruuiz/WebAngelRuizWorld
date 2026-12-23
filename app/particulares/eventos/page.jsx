@@ -4,6 +4,9 @@ import Link from 'next/link';
 import galleryBlurs from '@/public/images/gallery-blurs.json';
 import NavFooterClient from '@/components/NavFooterClient';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import { getGoogleReviewsStats } from '@/lib/googleReviews';
+
+export const revalidate = 86400;
 import { WhatsApp, Phone } from '@/components/Icons';
 
 const ContactButtonClient = dynamic(() => import('@/components/ContactButtonClient'), { ssr: false });
@@ -30,7 +33,8 @@ export const metadata = {
     },
 };
 
-export default function EventosDetailPage() {
+export default async function EventosDetailPage() {
+    const { ratingFormatted, reviewCount } = await getGoogleReviewsStats();
     const serviceSchema = {
         "@context": "https://schema.org",
         "@type": "Service",
@@ -125,9 +129,9 @@ export default function EventosDetailPage() {
 
                                 {/* Prueba social + CTAs directos above-the-fold */}
                                 <div className="flex flex-wrap items-center gap-2 text-xs text-slate-300 pt-1">
-                                    <span className="text-amber-400 font-bold">★★★★★ 5.0</span>
+                                    <span className="text-amber-400 font-bold">★★★★★ {ratingFormatted}</span>
                                     <span className="text-white/30">·</span>
-                                    <span>+60 reseñas reales en Google</span>
+                                    <span>{reviewCount} reseñas reales en Google</span>
                                     <span className="text-white/30">·</span>
                                     <span className="text-emerald-400 font-medium">Trato directo · Respuesta &lt;1h</span>
                                 </div>

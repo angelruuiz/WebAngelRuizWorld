@@ -2,6 +2,9 @@ import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import NavFooterClient from '@/components/NavFooterClient';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import { getGoogleReviewsStats } from '@/lib/googleReviews';
+
+export const revalidate = 86400;
 
 const ContactButtonClient = dynamic(() => import('@/components/ContactButtonClient'), { ssr: false });
 const MagicCursor = dynamic(() => import('@/components/VisualEffects').then(mod => mod.MagicCursor), { ssr: false });
@@ -29,7 +32,8 @@ export const metadata = {
     }
 };
 
-export default function MagoMadridPage() {
+export default async function MagoMadridPage() {
+    const { reviewCount } = await getGoogleReviewsStats();
     const schema = {
         "@context": "https://schema.org",
         "@graph": [
@@ -141,7 +145,7 @@ export default function MagoMadridPage() {
                                 </p>
 
                                 <p className="bg-white/5 p-4 rounded-lg italic text-slate-300">
-                                    "+60 reseñas de 5 estrellas en Google. Empresas como Movistar Estudiantes y colegios oficiales ya confían en mi magia para sus eventos corporativos."
+                                    &ldquo;{reviewCount} reseñas de 5 estrellas en Google. Empresas como Movistar Estudiantes y colegios oficiales ya confían en mi magia para sus eventos corporativos.&rdquo;
                                 </p>
                             </div>
 

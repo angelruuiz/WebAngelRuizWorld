@@ -4,6 +4,9 @@ import galleryBlurs from '@/public/images/gallery-blurs.json';
 import Link from 'next/link';
 import dynamic from 'next/dynamic';
 import NavFooterClient from '@/components/NavFooterClient';
+import { getGoogleReviewsStats } from '@/lib/googleReviews';
+
+export const revalidate = 86400;
 import FAQItem from '@/components/FAQItem';
 import CorporateLogosBar from '@/components/CorporateLogosBar';
 import ChristmasUrgencyBanner from '@/components/ChristmasUrgencyBanner';
@@ -88,7 +91,8 @@ const schemaJson = {
   ]
 };
 
-export default function Page() {
+export default async function Page() {
+  const { ratingFormatted, reviewCount } = await getGoogleReviewsStats();
   return (
     <>
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaJson) }} />
@@ -190,8 +194,8 @@ export default function Page() {
             </div>
             <div className="p-8 rounded-3xl bg-white/[0.03] border border-white/10 backdrop-blur-xl hover:border-amber-400/50 transition-all duration-300">
               <div className="text-amber-400 text-xs uppercase tracking-widest font-semibold mb-3">Clave 02</div>
-              <div className="text-3xl md:text-4xl font-[Cinzel] font-bold text-white mb-2">5.0 ★</div>
-              <div className="text-amber-300 text-sm font-medium">+60 Reseñas en Google</div>
+              <div className="text-3xl md:text-4xl font-[Cinzel] font-bold text-white mb-2">{ratingFormatted} ★</div>
+              <div className="text-amber-300 text-sm font-medium">{reviewCount} Reseñas en Google</div>
               <p className="mt-3 text-xs sm:text-sm text-slate-300 leading-relaxed font-light">Interacción fluida que rompe el hielo y conecta a equipos y directivos con humor inteligente y cercanía.</p>
             </div>
             <div className="p-8 rounded-3xl bg-white/[0.03] border border-white/10 backdrop-blur-xl hover:border-amber-400/50 transition-all duration-300">
@@ -475,10 +479,10 @@ export default function Page() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/5 border border-amber-400/30 text-amber-300 text-xs font-semibold hover:bg-amber-400/10 hover:border-amber-400/60 transition-colors w-fit"
-                aria-label="Ver 4.9 estrellas en Google Reviews (+60 opiniones reales) en Google Maps"
+                aria-label={`Ver ${ratingFormatted} estrellas en Google Reviews (${reviewCount} opiniones reales) en Google Maps`}
               >
-                <span className="text-amber-400 font-bold">4.9 ★</span>
-                <span>en Google Reviews (+60 opiniones reales)</span>
+                <span className="text-amber-400 font-bold">{ratingFormatted} ★</span>
+                <span>en Google Reviews ({reviewCount} opiniones reales)</span>
                 <span className="text-slate-400 text-[10px]">↗</span>
               </a>
             </div>

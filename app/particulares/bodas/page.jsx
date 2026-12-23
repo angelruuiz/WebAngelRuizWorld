@@ -4,6 +4,9 @@ import Link from 'next/link';
 import FAQItem from '@/components/FAQItem';
 import NavFooterClient from '@/components/NavFooterClient';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import { getGoogleReviewsStats } from '@/lib/googleReviews';
+
+export const revalidate = 86400;
 
 const ContactButtonClient = dynamic(() => import('@/components/ContactButtonClient'), { ssr: false });
 const MagicCursor = dynamic(() => import('@/components/VisualEffects').then(mod => mod.MagicCursor), { ssr: false });
@@ -13,26 +16,31 @@ const FadeIn = ({ children, className = "" }) => (
     <div className={`transition-all duration-500 ease-out ${className}`}>{children}</div>
 );
 
-export const metadata = {
-    title: { absolute: 'Mago para Bodas en Madrid | Cóctel y Banquete · 450€–650€' },
-    description: 'Sorprende a tus invitados en el cóctel y banquete de tu boda en Madrid y la Sierra. Magia de cerca sin tiempos muertos (450€–650€), +60 reseñas 5★.',
-    keywords: ['mago para bodas', 'mago para bodas madrid', 'mago bodas madrid', 'contratar mago boda madrid', 'mago coctel boda madrid', 'ilusionista bodas madrid', 'mago para bodas precio madrid', 'mago boda noroeste madrid', 'entretenimiento bodas madrid', 'mago para mi boda madrid'],
-    alternates: {
-        canonical: 'https://angelruiz.world/particulares/bodas',
-    },
-    openGraph: {
-        url: 'https://angelruiz.world/particulares/bodas',
-        title: 'Mago para Bodas en Madrid | Cóctel y Banquete · 450€–650€',
-        description: 'Sorprende a tus invitados en el cóctel y banquete de tu boda en Madrid y la Sierra. Magia de cerca sin tiempos muertos (450€–650€), +60 reseñas 5★.',
-        images: [{ url: '/images/boda-magia-madrid.webp', width: 1200, height: 630 }],
-    },
-    twitter: {
-        card: 'summary_large_image',
-        title: 'Mago para Bodas en Madrid | Cóctel y Banquete · 450€–650€',
-        description: 'Magia de cerca para el cóctel y banquete de tu boda en Madrid (450€–650€). Trato directo sin agencias.',
-        images: ['/images/boda-magia-madrid.webp'],
-    },
-};
+export async function generateMetadata() {
+    const { reviewCount } = await getGoogleReviewsStats();
+    const description = `Sorprende a tus invitados en el cóctel y banquete de tu boda en Madrid y la Sierra. Magia de cerca sin tiempos muertos (450€–650€), ${reviewCount} reseñas 5★.`;
+
+    return {
+        title: { absolute: 'Mago para Bodas en Madrid | Cóctel y Banquete · 450€–650€' },
+        description,
+        keywords: ['mago para bodas', 'mago para bodas madrid', 'mago bodas madrid', 'contratar mago boda madrid', 'mago coctel boda madrid', 'ilusionista bodas madrid', 'mago para bodas precio madrid', 'mago boda noroeste madrid', 'entretenimiento bodas madrid', 'mago para mi boda madrid'],
+        alternates: {
+            canonical: 'https://angelruiz.world/particulares/bodas',
+        },
+        openGraph: {
+            url: 'https://angelruiz.world/particulares/bodas',
+            title: 'Mago para Bodas en Madrid | Cóctel y Banquete · 450€–650€',
+            description,
+            images: [{ url: '/images/boda-magia-madrid.webp', width: 1200, height: 630 }],
+        },
+        twitter: {
+            card: 'summary_large_image',
+            title: 'Mago para Bodas en Madrid | Cóctel y Banquete · 450€–650€',
+            description: 'Magia de cerca para el cóctel y banquete de tu boda en Madrid (450€–650€). Trato directo sin agencias.',
+            images: ['/images/boda-magia-madrid.webp'],
+        },
+    };
+}
 
 const weddingFaqs = [
     { name: "¿Cuál es el mejor momento para la magia en una boda?", acceptedAnswer: { text: "El cóctel de bienvenida es el momento estrella para la magia de cerca, ya que ayuda a romper el hielo entre los invitados. También es muy efectiva durante el banquete para amenizar las esperas entre platos." } },
@@ -46,7 +54,8 @@ const weddingFaqs = [
     { name: "¿La magia es apta para todos los invitados, incluidos niños?", acceptedAnswer: { text: "Totalmente. Mi magia de cerca es visual, participativa y apta para todas las edades. Los niños disfrutan tanto como los adultos, y de hecho suelen ser los más expresivos cuando ven un efecto imposible. Es magia elegante, cercana y pensada para que todos se lleven un recuerdo especial de tu boda." } }
 ];
 
-export default function BodasDetailPage() {
+export default async function BodasDetailPage() {
+    const { reviewCount } = await getGoogleReviewsStats();
     const serviceSchema = {
         "@type": "Service",
         "@id": "https://angelruiz.world/particulares/bodas/#service",
@@ -573,7 +582,7 @@ export default function BodasDetailPage() {
                                     <ul className="space-y-4">
                                         {[
                                             'Más de 12 años especializado en bodas en Madrid y Sierra',
-                                            '+60 reseñas de 5 estrellas verificadas en Google',
+                                            `${reviewCount} reseñas de 5 estrellas verificadas en Google`,
                                             'Formado en la Escuela de Dani DaOrtiz (cartomagia de autor)',
                                             'Coordinación directa con wedding planners, catering y fincas',
                                             'Magia elegante, participativa y adaptada a todas las edades',

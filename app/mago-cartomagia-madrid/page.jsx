@@ -4,6 +4,9 @@ import Link from 'next/link';
 import FAQItem from '@/components/FAQItem';
 import NavFooterClient from '@/components/NavFooterClient';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import { getGoogleReviewsStats } from '@/lib/googleReviews';
+
+export const revalidate = 86400;
 
 const ContactButtonClient = dynamic(() => import('@/components/ContactButtonClient'), { ssr: false });
 const MagicCursor = dynamic(() => import('@/components/VisualEffects').then(mod => mod.MagicCursor), { ssr: false });
@@ -131,7 +134,8 @@ const cartomagiaFaqs = [
     }
 ];
 
-export default function MagoCartomagiaMadridPage() {
+export default async function MagoCartomagiaMadridPage() {
+    const { reviewCount } = await getGoogleReviewsStats();
     const breadcrumbSchema = {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
@@ -249,7 +253,7 @@ export default function MagoCartomagiaMadridPage() {
                                     <div className="flex items-center gap-6 mt-8 text-xs text-slate-400">
                                         <span className="flex items-center gap-1.5">
                                             <span className="text-amber-400 font-bold">★★★★★</span>
-                                            <span>+60 opiniones reales en Google</span>
+                                            <span>{reviewCount} opiniones reales en Google</span>
                                         </span>
                                         <span>•</span>
                                         <span>Trato directo sin intermediarios</span>

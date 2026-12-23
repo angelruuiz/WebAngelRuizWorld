@@ -1,4 +1,7 @@
 import ClasesClient from '@/components/ClasesClient';
+import { getGoogleReviewsStats } from '@/lib/googleReviews';
+
+export const revalidate = 86400;
 
 export const metadata = {
     title: { absolute: 'Clases Particulares de Magia Online 1 a 1 | Cartomagia' },
@@ -20,7 +23,8 @@ export const metadata = {
     },
 };
 
-export default function ClasesPage() {
+export default async function ClasesPage() {
+    const reviewsStats = await getGoogleReviewsStats();
     const courseSchema = {
         "@type": "Course",
         "@id": "https://angelruiz.world/clases/#course",
@@ -61,7 +65,7 @@ export default function ClasesPage() {
                     ]
                 }) }} 
             />
-            <ClasesClient />
+            <ClasesClient reviewsStats={reviewsStats} />
         </>
     );
 }

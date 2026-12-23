@@ -6,6 +6,7 @@ import NavFooterClient from '@/components/NavFooterClient';
 import ContactButtonClient from '@/components/ContactButtonClient';
 import Link from 'next/link';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import { replaceReviewCountInText } from '@/lib/googleReviews';
 
 const MagicCursor = dynamic(() => import('@/components/VisualEffects').then(mod => mod.MagicCursor), { ssr: false });
 const ParticleBackground = dynamic(() => import('@/components/VisualEffects').then(mod => mod.ParticleBackground), { ssr: false });
@@ -50,7 +51,11 @@ const MagicalCarousel = ({ locationName, locationImages }) => {
     );
 };
 
-export default function LocationPageTemplate({ location, allLocations }) {
+export default function LocationPageTemplate({ location, allLocations, reviewsStats }) {
+    const reviewCount = reviewsStats?.reviewCount;
+    const resolvedDescription = reviewCount ? replaceReviewCountInText(location.description, reviewCount) : location.description;
+    const resolvedTextMain1 = reviewCount ? replaceReviewCountInText(location.text_main_1 || "", reviewCount) : (location.text_main_1 || "");
+    const resolvedTextMain2 = reviewCount ? replaceReviewCountInText(location.text_main_2 || "", reviewCount) : (location.text_main_2 || "");
     const pageSchema = {
         "@type": ["EntertainmentBusiness", "ProfessionalService"],
         "@id": `https://angelruiz.world/mago-${location.slug}/#localbusiness`,
@@ -74,7 +79,7 @@ export default function LocationPageTemplate({ location, allLocations }) {
             "latitude": location.lat,
             "longitude": location.lng
         },
-        "description": location.description,
+        "description": resolvedDescription,
         "hasOfferCatalog": {
             "@type": "OfferCatalog",
             "name": `Tarifas de Magia en ${location.name}`,
@@ -226,8 +231,8 @@ export default function LocationPageTemplate({ location, allLocations }) {
                     <section className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start mb-16">
                         <div className="space-y-6 text-white text-sm md:text-base leading-relaxed text-justify opacity-90">
                             <h2 className="text-2xl font-[Cinzel] text-amber-500 font-bold mb-4 uppercase tracking-wider">{location.h2_main || "Magia Profesional en tu Ciudad"}</h2>
-                            <p dangerouslySetInnerHTML={{ __html: location.text_main_1 || "" }} />
-                            <p dangerouslySetInnerHTML={{ __html: location.text_main_2 || "" }} />
+                            <p dangerouslySetInnerHTML={{ __html: resolvedTextMain1 }} />
+                            <p dangerouslySetInnerHTML={{ __html: resolvedTextMain2 }} />
                         </div>
                         <div className="relative h-[300px] md:h-[450px] rounded-2xl overflow-hidden border border-slate-800 shadow-xl">
                             <MagicalCarousel locationName={location.name} locationImages={location.images} />

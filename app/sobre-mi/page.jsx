@@ -1,5 +1,8 @@
 import SobreMiClient from '@/components/SobreMiClient';
 import Link from 'next/link';
+import { getGoogleReviewsStats } from '@/lib/googleReviews';
+
+export const revalidate = 86400;
 
 export const metadata = {
     title: { absolute: 'Ángel Ruiz | Mago Profesional en Madrid (+12 Años)' },
@@ -21,7 +24,8 @@ export const metadata = {
     },
 };
 
-export default function SobreMiPage() {
+export default async function SobreMiPage() {
+    const { ratingFormatted, reviewCount } = await getGoogleReviewsStats();
     const personSchema = {
         "@type": "Person",
         "@id": "https://angelruiz.world/#person",
@@ -160,8 +164,8 @@ export default function SobreMiPage() {
                         </div>
                         <div className="w-[1px] h-8 bg-white/15 hidden sm:block" />
                         <div>
-                            <span className="text-amber-400 font-bold text-lg block font-[Cinzel]">5.0 ★★★★★</span>
-                            <span className="text-slate-300 text-xs uppercase tracking-wider">+60 Reseñas Google</span>
+                            <span className="text-amber-400 font-bold text-lg block font-[Cinzel]">{ratingFormatted} ★★★★★</span>
+                            <span className="text-slate-300 text-xs uppercase tracking-wider">{reviewCount} Reseñas Google</span>
                         </div>
                         <div className="w-[1px] h-8 bg-white/15 hidden sm:block" />
                         <div>

@@ -3,6 +3,9 @@ import HomeClient from '@/components/HomeClient';
 import QuickEventSelector from '@/components/QuickEventSelector';
 import CorporateLogosBar from '@/components/CorporateLogosBar';
 import ChristmasUrgencyBanner from '@/components/ChristmasUrgencyBanner';
+import { getGoogleReviewsStats } from '@/lib/googleReviews';
+
+export const revalidate = 86400;
 
 export const metadata = {
     title: { absolute: 'Mago en Madrid: Magia de Cerca para Bodas y Empresas · Ángel Ruiz' },
@@ -34,7 +37,9 @@ export const metadata = {
     },
 };
 
-const SEOContent = () => {
+const SEOContent = ({ reviewsStats }) => {
+    const ratingText = reviewsStats?.ratingFormatted || '5.0';
+    const reviewCount = reviewsStats?.reviewCount || 60;
     return (
         <>
             {/* Franja de Autoridad Inmediata tras el Hero */}
@@ -106,8 +111,8 @@ const SEOContent = () => {
                                         <p className="text-xs text-slate-300 uppercase tracking-wider">Años de Magia</p>
                                     </div>
                                     <div className="space-y-1 border-x border-white/[0.08]">
-                                        <p className="text-xl sm:text-2xl font-[Cinzel] font-bold text-amber-400">5.0 ★</p>
-                                        <p className="text-xs text-slate-300 uppercase tracking-wider">+60 Reseñas Google</p>
+                                        <p className="text-xl sm:text-2xl font-[Cinzel] font-bold text-amber-400">{ratingText} ★</p>
+                                        <p className="text-xs text-slate-300 uppercase tracking-wider">{reviewCount} Reseñas Google</p>
                                     </div>
                                     <div className="space-y-1">
                                         <p className="text-xl sm:text-2xl font-[Cinzel] font-bold text-amber-400">100%</p>
@@ -332,7 +337,8 @@ const SEOContent = () => {
     );
 };
 
-export default function Home() {
+export default async function Home() {
+    const reviewsStats = await getGoogleReviewsStats();
     const homeSchema = {
         "@context": "https://schema.org",
         "@graph": [
@@ -382,8 +388,8 @@ export default function Home() {
                 type="application/ld+json" 
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(homeSchema) }} 
             />
-            <HomeClient>
-                <SEOContent />
+            <HomeClient reviewsStats={reviewsStats}>
+                <SEOContent reviewsStats={reviewsStats} />
             </HomeClient>
         </>
     );

@@ -172,7 +172,9 @@ const FAQS_CLASES = [
     }
 ];
 
-export default function ClasesClient() {
+export default function ClasesClient({ reviewsStats }) {
+    const ratingText = reviewsStats?.ratingFormatted || '5.0';
+    const reviewCount = reviewsStats?.reviewCount || 60;
     const [isContactOpen, setIsContactOpen] = useState(false);
 
     return (
@@ -512,8 +514,8 @@ export default function ClasesClient() {
                             </div>
 
                             <div className="lg:col-span-4 flex flex-col items-center justify-center text-center p-6 rounded-2xl bg-black/40 border border-white/10">
-                                <span className="text-amber-400 text-3xl font-bold font-[Cinzel] block mb-1">5.0 ★</span>
-                                <span className="text-xs text-slate-300 font-medium mb-3">+60 Reseñas Reales en Google Maps</span>
+                                <span className="text-amber-400 text-3xl font-bold font-[Cinzel] block mb-1">{ratingText} ★</span>
+                                <span className="text-xs text-slate-300 font-medium mb-3">{reviewCount} Reseñas Reales en Google Maps</span>
                                 <p className="text-[11px] text-slate-400 leading-relaxed mb-4">
                                     "La pasión y cercanía con la que explica cada detalle hace que avances en una sola sesión lo que tardarías meses por tu cuenta."
                                 </p>

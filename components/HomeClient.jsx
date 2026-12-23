@@ -26,7 +26,9 @@ const HERO_SLIDES = [
     }
 ];
 
-const HeroClient = ({ onOpenVideo, onOpenContact }) => {
+const HeroClient = ({ onOpenVideo, onOpenContact, reviewsStats }) => {
+    const ratingText = reviewsStats?.ratingFormatted || '5.0';
+    const reviewCount = reviewsStats?.reviewCount || 60;
     const [currentSlide, setCurrentSlide] = useState(0);
 
     // Reinicia el contador de 8s cada vez que cambia la diapositiva (automática o manualmente)
@@ -109,9 +111,9 @@ const HeroClient = ({ onOpenVideo, onOpenContact }) => {
                         className="inline-flex items-center gap-2 py-1.5 px-3.5 rounded-full bg-black/40 hover:bg-amber-500/10 border border-white/10 hover:border-amber-400/40 transition-all text-xs text-slate-200 group backdrop-blur-md cursor-pointer mb-5"
                         aria-label="Ver reseñas 5 estrellas de Ángel Ruiz en Google Maps"
                     >
-                        <span className="text-amber-400 font-bold tracking-widest">★★★★★ 5.0</span>
+                        <span className="text-amber-400 font-bold tracking-widest">★★★★★ {ratingText}</span>
                         <span className="text-white/30">·</span>
-                        <span className="text-slate-300 font-medium">+60 Reseñas Reales en Google Maps</span>
+                        <span className="text-slate-300 font-medium">{reviewCount} Reseñas Reales en Google Maps</span>
                         <span className="text-amber-400 text-xs group-hover:translate-x-0.5 transition-transform">↗</span>
                     </a>
 
@@ -187,7 +189,9 @@ const HeroClient = ({ onOpenVideo, onOpenContact }) => {
     );
 };
 
-export default function HomeClient({ children }) {
+export default function HomeClient({ children, reviewsStats }) {
+    const ratingText = reviewsStats?.ratingFormatted || '5.0';
+    const reviewCount = reviewsStats?.reviewCount || 60;
     const [isContactOpen, setIsContactOpen] = useState(false);
     const [isVideoOpen, setIsVideoOpen] = useState(false);
 
@@ -202,6 +206,7 @@ export default function HomeClient({ children }) {
                 <HeroClient 
                     onOpenVideo={() => setIsVideoOpen(true)} 
                     onOpenContact={() => setIsContactOpen(true)}
+                    reviewsStats={reviewsStats}
                 />
                 
                 {/* Contenido Server-Rendered directo */}
@@ -225,7 +230,7 @@ export default function HomeClient({ children }) {
                                 rel="noopener noreferrer"
                                 className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-amber-500/10 border border-amber-400/30 text-amber-300 text-xs font-semibold hover:bg-amber-500/20 transition-colors w-fit"
                             >
-                                <span>★★★★★ 5.0 · +60 reseñas en Google ↗</span>
+                                <span>★★★★★ {ratingText} · {reviewCount} reseñas en Google ↗</span>
                             </a>
                         </div>
                         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm text-slate-200">

@@ -4,6 +4,9 @@ import Link from 'next/link';
 import NavFooterClient from '@/components/NavFooterClient';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import FAQItem from '@/components/FAQItem';
+import { getGoogleReviewsStats } from '@/lib/googleReviews';
+
+export const revalidate = 86400;
 import CorporateLogosBar from '@/components/CorporateLogosBar';
 import ChristmasUrgencyBanner from '@/components/ChristmasUrgencyBanner';
 
@@ -33,7 +36,8 @@ export const metadata = {
     },
 };
 
-export default function EmpresasPage() {
+export default async function EmpresasPage() {
+    const { ratingFormatted, reviewCount } = await getGoogleReviewsStats();
     const serviceSchema = {
         "@type": "Service",
         "@id": "https://angelruiz.world/empresas/#service",
@@ -143,8 +147,8 @@ export default function EmpresasPage() {
                                         <span className="text-xs uppercase tracking-wider text-slate-300 mt-1 font-medium">Años de Experiencia</span>
                                     </div>
                                     <div className="flex flex-col p-3 rounded-xl bg-black/30 border border-white/10">
-                                        <span className="text-[#d4a853] text-2xl md:text-3xl font-[Cinzel] font-bold">5.0 ★</span>
-                                        <span className="text-xs uppercase tracking-wider text-slate-300 mt-1 font-medium">+60 Reseñas Reales</span>
+                                        <span className="text-[#d4a853] text-2xl md:text-3xl font-[Cinzel] font-bold">{ratingFormatted} ★</span>
+                                        <span className="text-xs uppercase tracking-wider text-slate-300 mt-1 font-medium">{reviewCount} Reseñas Reales</span>
                                     </div>
                                     <div className="flex flex-col p-3 rounded-xl bg-black/30 border border-white/10">
                                         <span className="text-[#d4a853] text-2xl md:text-3xl font-[Cinzel] font-bold">0%</span>
@@ -361,10 +365,10 @@ export default function EmpresasPage() {
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/5 border border-amber-400/30 text-amber-300 text-xs font-semibold hover:bg-amber-400/10 hover:border-amber-400/60 transition-colors w-fit"
-                                        aria-label="Ver 4.9 estrellas en Google Reviews (+60 opiniones reales) en Google Maps"
+                                        aria-label={`Ver ${ratingFormatted} estrellas en Google Reviews (${reviewCount} opiniones reales) en Google Maps`}
                                     >
-                                        <span className="text-amber-400 font-bold">4.9 ★</span>
-                                        <span>en Google Reviews (+60 opiniones reales)</span>
+                                        <span className="text-amber-400 font-bold">{ratingFormatted} ★</span>
+                                        <span>en Google Reviews ({reviewCount} opiniones reales)</span>
                                         <span className="text-slate-400 text-[10px]">↗</span>
                                     </a>
                                 </div>
