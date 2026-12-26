@@ -3,43 +3,49 @@ import HomeClient from '@/components/HomeClient';
 import QuickEventSelector from '@/components/QuickEventSelector';
 import CorporateLogosBar from '@/components/CorporateLogosBar';
 import ChristmasUrgencyBanner from '@/components/ChristmasUrgencyBanner';
-import { getGoogleReviewsStats } from '@/lib/googleReviews';
+import { getGoogleReviewsStats, getExperienceYears } from '@/lib/googleReviews';
 
 export const revalidate = 86400;
 
-export const metadata = {
-    title: { absolute: 'Mago en Madrid: Magia de Cerca para Bodas y Empresas · Ángel Ruiz' },
-    description: 'No es magia para niños: es asombro real a 20 cm de tus ojos para bodas exclusivas y eventos de empresa en Madrid. Trato directo sin agencias. Conoce a Ángel.',
-    alternates: {
-        canonical: 'https://angelruiz.world',
-    },
-    openGraph: {
-        url: 'https://angelruiz.world',
-        title: 'Mago en Madrid: Magia de Cerca para Bodas y Empresas · Ángel Ruiz',
-        description: 'No es magia para niños: es asombro real a 20 cm de tus ojos para bodas exclusivas y eventos de empresa en Madrid. Trato directo sin agencias. Conoce a Ángel.',
-        siteName: 'Ángel Ruiz | Mago e Ilusionista',
-        locale: 'es_ES',
-        type: 'website',
-        images: [{
-            url: '/images/foto-bio.webp',
-            width: 1200,
-            height: 630,
-            alt: 'Ángel Ruiz - Mago e Ilusionista en Madrid'
-        }],
-    },
-    twitter: {
-        card: 'summary_large_image',
-        title: 'Mago en Madrid: Magia de Cerca para Bodas y Empresas · Ángel Ruiz',
-        description: 'No es magia para niños: es asombro real a 20 cm de tus ojos para bodas exclusivas y eventos de empresa en Madrid. Trato directo sin agencias. Conoce a Ángel.',
-        images: ['/images/foto-bio.webp'],
-        site: '@angellruuizz',
-        creator: '@angellruuizz',
-    },
-};
+export async function generateMetadata() {
+    const { reviewCount, ratingFormatted } = await getGoogleReviewsStats();
+    const description = `Magia de cerca cara a cara y mentalismo para bodas y eventos de empresa en Madrid. Asombro real sin escenarios ni agencias · ${ratingFormatted}★ (${reviewCount} reseñas).`;
+
+    return {
+        title: { absolute: 'Mago en Madrid | Ángel Ruiz · Bodas y Empresas' },
+        description,
+        alternates: {
+            canonical: 'https://angelruiz.world',
+        },
+        openGraph: {
+            url: 'https://angelruiz.world',
+            title: 'Mago en Madrid | Ángel Ruiz · Bodas y Empresas',
+            description,
+            siteName: 'Ángel Ruiz | Mago e Ilusionista',
+            locale: 'es_ES',
+            type: 'website',
+            images: [{
+                url: '/images/foto-bio.webp',
+                width: 1200,
+                height: 630,
+                alt: 'Ángel Ruiz - Mago e Ilusionista en Madrid'
+            }],
+        },
+        twitter: {
+            card: 'summary_large_image',
+            title: 'Mago en Madrid | Ángel Ruiz · Bodas y Empresas',
+            description,
+            images: ['/images/foto-bio.webp'],
+            site: '@angellruuizz',
+            creator: '@angellruuizz',
+        },
+    };
+}
 
 const SEOContent = ({ reviewsStats }) => {
     const ratingText = reviewsStats?.ratingFormatted || '5.0';
-    const reviewCount = reviewsStats?.reviewCount || 60;
+    const reviewCount = reviewsStats?.reviewCount || 79;
+    const expYears = getExperienceYears();
     return (
         <>
             {/* Franja de Autoridad Inmediata tras el Hero */}
@@ -89,9 +95,9 @@ const SEOContent = ({ reviewsStats }) => {
                                 <Link href="/mago-close-up-madrid" className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.08] hover:border-amber-400/40 text-slate-300 hover:text-amber-300 transition-all text-xs font-medium">
                                     <span className="text-slate-400 text-sm">♠</span> Magia de Cerca Close-Up
                                 </Link>
-                                <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.04] border border-white/[0.08] text-slate-300 text-xs font-medium">
+                                <Link href="/contratar-mago-madrid" className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.04] hover:bg-white/[0.08] border border-white/[0.08] hover:border-amber-400/40 text-slate-300 hover:text-amber-300 transition-all text-xs font-medium">
                                     <span className="text-emerald-400 text-xs">●</span> Trato Directo Sin Intermediarios
-                                </span>
+                                </Link>
                             </div>
 
                             {/* Narrativa y Métricas */}
@@ -107,7 +113,7 @@ const SEOContent = ({ reviewsStats }) => {
 
                                 <div className="lg:col-span-5 grid grid-cols-3 gap-3 p-4 sm:p-5 rounded-2xl bg-black/40 border border-white/[0.06] text-center">
                                     <div className="space-y-1">
-                                        <p className="text-xl sm:text-2xl font-[Cinzel] font-bold text-amber-400">+12</p>
+                                        <p className="text-xl sm:text-2xl font-[Cinzel] font-bold text-amber-400">{expYears}</p>
                                         <p className="text-xs text-slate-300 uppercase tracking-wider">Años de Magia</p>
                                     </div>
                                     <div className="space-y-1 border-x border-white/[0.08]">
@@ -304,7 +310,7 @@ const SEOContent = ({ reviewsStats }) => {
                                         <span className="text-amber-400 group-open:rotate-180 transition-transform duration-200 text-sm ml-4">↓</span>
                                     </summary>
                                     <p className="mt-4 text-xs sm:text-sm text-slate-300 leading-relaxed pt-3 border-t border-white/[0.06] font-light">
-                                        El presupuesto depende de la fecha, la ubicación exacta y el formato seleccionado (<Link href="/mago-close-up-madrid" className="text-amber-400 hover:underline font-normal">magia de cerca en cóctel</Link> o dinamización entre platos en banquete). Al contratar directamente con el artista sin comisiones de agencia, obtienes una tarifa cerrada y transparente en menos de 1 hora.
+                                        El presupuesto depende de la fecha, la ubicación exacta y el formato seleccionado (<Link href="/mago-close-up-madrid" className="text-amber-400 hover:underline font-normal">magia de cerca en cóctel</Link> o dinamización entre platos en banquete). Al <Link href="/contratar-mago-madrid" className="text-amber-400 hover:underline font-normal">contratar mago en Madrid</Link> directamente sin comisiones de agencia, obtienes una tarifa cerrada y transparente en menos de 1 hora.
                                     </p>
                                 </details>
 
@@ -314,7 +320,7 @@ const SEOContent = ({ reviewsStats }) => {
                                         <span className="text-amber-400 group-open:rotate-180 transition-transform duration-200 text-sm ml-4">↓</span>
                                     </summary>
                                     <p className="mt-4 text-xs sm:text-sm text-slate-300 leading-relaxed pt-3 border-t border-white/[0.06] font-light">
-                                        Cero complicaciones logísticas. El ilusionismo de cerca viaja en los bolsillos del artista. No necesitas tarima, altavoces ni iluminación especial; los efectos suceden de manera itinerante y autónoma en las manos de tus invitados en jardines, salones o restaurantes.
+                                        Cero complicaciones logísticas. El ilusionismo de cerca viaja en los bolsillos del artista. No necesitas tarima, altavoces ni iluminación especial; los efectos suceden de manera itinerante y autónoma en las manos de tus invitados en jardines, salones o <Link href="/empresas/mago-para-restaurantes-madrid" className="text-amber-400 hover:underline font-normal">restaurantes en Madrid</Link>.
                                     </p>
                                 </details>
 

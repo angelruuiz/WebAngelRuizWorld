@@ -78,20 +78,6 @@ export default function CumpleanosAdultosPage() {
                     "@context": "https://schema.org",
                     "@graph": [
                         {
-                            "@type": "ProfessionalService",
-                            "@id": "https://angelruiz.world/#organization",
-                            "name": "Ángel Ruiz | Mago e Ilusionista",
-                            "url": "https://angelruiz.world",
-                            "image": "https://angelruiz.world/images/foto-bio.webp",
-                            "telephone": "+34648055636",
-                            "priceRange": "€€",
-                            "address": {
-                                "@type": "PostalAddress",
-                                "addressRegion": "Comunidad de Madrid",
-                                "addressCountry": "ES"
-                            }
-                        },
-                        {
                             ...serviceSchema,
                             "@id": "https://angelruiz.world/particulares/fiestas-cumpleanos-madrid/#service"
                         },
@@ -283,7 +269,7 @@ export default function CumpleanosAdultosPage() {
 
                     {/* FAQ */}
                     <FadeIn y={30} className="py-24 border-t border-white/5">
-                        <h2 className="text-3xl font-[Cinzel] text-white mb-12 text-center">Preguntas Frecuentes</h2>
+                        <h2 className="text-3xl font-[Cinzel] text-white mb-12 text-center">Preguntas Frecuentes sobre Cumpleaños con Magia</h2>
                         <div className="max-w-4xl mx-auto space-y-4">
                             {faqs.map((faq, index) => (
                                 <FAQItem key={index} faq={faq} />

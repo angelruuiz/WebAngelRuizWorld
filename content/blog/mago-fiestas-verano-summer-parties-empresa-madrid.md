@@ -97,4 +97,4 @@ Si estás planificando el próximo evento estival de tu compañía y quieres ase
 > **Temporada de invierno y fin de año:** Cuando llegue el frío, traslada esta energía festiva a tus [cenas de Navidad y empresa en Madrid con magia](/empresas/mago-cenas-empresa-madrid).
 
 
-* **Jornadas familiares:** Si en la celebración participan también las familias de los empleados, revisa las ideas para [Family Day en empresas de Madrid](/blog/family-day-empresas-madrid-magia-familiar).
+* **Jornadas familiares:** Si en la celebración participan también las familias de los empleados, revisa las ideas para [Family Day en empresas de Madrid](/empresas).

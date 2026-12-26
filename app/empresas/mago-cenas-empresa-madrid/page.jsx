@@ -51,22 +51,6 @@ const schemaJson = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "ProfessionalService",
-      "@id": "https://angelruiz.world/#organization",
-      "name": "Ángel Ruiz Mago e Ilusionista",
-      "url": "https://angelruiz.world",
-      "telephone": "+34648055636",
-      "hasMap": "https://www.google.com/search?q=%C3%81ngel+Ruiz+Mago+e+Ilusionista&si=AE1YtOpq69kQPYJq7TIn_jext5SiMwQcb6Hqfr7QepP6tJJpjxxm8uN8Zj8gXbRThCA0dqOTKKnoP1rdWc4GqyqO2bKbWfqsHXjGeyQRTmrHnWHBn9wKhEzJxiJeiVnIQ6f7Qe-aM4TANzD10CaC73LbtE26xVuKIQ%3D%3D",
-      "sameAs": [
-        "https://www.google.com/search?q=%C3%81ngel+Ruiz+Mago+e+Ilusionista&si=AE1YtOpq69kQPYJq7TIn_jext5SiMwQcb6Hqfr7QepP6tJJpjxxm8uN8Zj8gXbRThCA0dqOTKKnoP1rdWc4GqyqO2bKbWfqsHXjGeyQRTmrHnWHBn9wKhEzJxiJeiVnIQ6f7Qe-aM4TANzD10CaC73LbtE26xVuKIQ%3D%3D",
-        "https://www.instagram.com/angellruuiz",
-        "https://www.tiktok.com/@angellruuiz",
-        "https://www.youtube.com/@angellruuiz"
-      ],
-      "priceRange": "€€€",
-      "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressRegion": "Comunidad de Madrid", "addressCountry": "ES" }
-    },
-    {
       "@type": "Service",
       "name": "Mago para Cenas de Empresa en Madrid",
       "provider": {
@@ -407,59 +391,20 @@ export default async function Page() {
         </div>
       </section>
 
-      {/* FICHA TÉCNICA GEO EXTRACTABLE Y FORMATOS */}
-      <section aria-label="Ficha Técnica y Formatos de Cenas de Empresa en Madrid" className="py-12 border-b border-white/10 bg-slate-950/50">
+      {/* FICHA TÉCNICA GEO EXTRACTABLE */}
+      <section aria-label="Ficha Técnica de Cenas de Empresa en Madrid" className="py-12 border-b border-white/10 bg-slate-950/50">
         <div className="max-w-4xl mx-auto px-6">
           <div className="p-6 md:p-8 rounded-2xl bg-amber-500/10 border border-amber-400/30">
             <h3 className="text-amber-400 font-bold text-sm uppercase tracking-wider mb-4 flex items-center gap-2">
-              <span>⚡ Ficha Técnica: Ilusionismo para Cenas de Empresa y Navidad</span>
+              <span>⚡ Resumen de Contratación: Cenas de Empresa</span>
             </h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm text-neutral-300">
-              <div><strong className="text-white">Artista:</strong> Ángel Ruiz (Discípulo de Dani DaOrtiz, +10 años exp.).</div>
+              <div><strong className="text-white">Artista:</strong> Ángel Ruiz (Formado con Dani DaOrtiz, +12 años exp.).</div>
               <div><strong className="text-white">Tarifas Oficiales:</strong> 500€ – 750€ (Directo de artista, sin comisión).</div>
-              <div><strong className="text-white">Formatos:</strong> Cóctel Networking, Pases por Mesa y Show de Sobremesa.</div>
-              <div><strong className="text-white">Duración:</strong> 60 a 90 minutos adaptables al ritmo del banquete.</div>
-              <div><strong className="text-white">Zona de Cobertura:</strong> Madrid Capital y municipios (Las Rozas, Pozuelo, Alcobendas).</div>
+              <div><strong className="text-white">Formatos:</strong> Cóctel (45–60 min), Mesas (60–90 min) o Sobremesa (25–35 min).</div>
+              <div><strong className="text-white">Idiomas:</strong> Español e Inglés para equipos internacionales.</div>
+              <div><strong className="text-white">Zona de Cobertura:</strong> Toda la Comunidad de Madrid y zona Noroeste.</div>
               <div><strong className="text-white">Presupuesto Express:</strong> Respuesta formal por WhatsApp o email en menos de 1h.</div>
-            </div>
-
-            {/* Tabla Comparativa de Formatos para Cenas */}
-            <div className="mt-8 pt-6 border-t border-amber-400/20">
-              <h4 className="text-xs font-mono uppercase tracking-wider text-amber-300 mb-3 font-semibold">
-                ✦ Formatos de Ilusionismo para Cenas Corporativas
-              </h4>
-              <div className="overflow-x-auto">
-                <table className="w-full text-xs text-left border border-white/10 rounded-xl overflow-hidden">
-                  <thead>
-                    <tr className="bg-white/5 text-amber-400 uppercase tracking-wider text-[11px]">
-                      <th className="px-4 py-3 font-medium">Formato</th>
-                      <th className="px-4 py-3 font-medium">Momento Óptimo</th>
-                      <th className="px-4 py-3 font-medium">Duración</th>
-                      <th className="px-4 py-3 font-medium">Impacto en Asistentes</th>
-                    </tr>
-                  </thead>
-                  <tbody className="text-slate-300 font-light divide-y divide-white/5">
-                    <tr>
-                      <td className="px-4 py-3 text-white font-medium">Cóctel de Bienvenida</td>
-                      <td className="px-4 py-3">Recepción y copa inicial</td>
-                      <td className="px-4 py-3">45–60 min</td>
-                      <td className="px-4 py-3">Rompe el hielo y conecta grupos</td>
-                    </tr>
-                    <tr className="bg-white/[0.02]">
-                      <td className="px-4 py-3 text-white font-medium">Magia en Mesas (Close-Up)</td>
-                      <td className="px-4 py-3">Entre platos o sobremesa</td>
-                      <td className="px-4 py-3">60–90 min</td>
-                      <td className="px-4 py-3">Asombro interactivo a centímetros</td>
-                    </tr>
-                    <tr>
-                      <td className="px-4 py-3 text-white font-medium">Show de Sobremesa</td>
-                      <td className="px-4 py-3">Café / brindis final</td>
-                      <td className="px-4 py-3">30–45 min</td>
-                      <td className="px-4 py-3">Cierre unificado y mentalismo corporativo</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
             </div>
           </div>
         </div>
@@ -488,7 +433,7 @@ export default async function Page() {
             </div>
             <blockquote className="mb-6 border-b border-white/10 pb-6">
               <p className="italic text-slate-200 mb-3 leading-relaxed">
-                "Contamos con Ángel para los eventos de Movistar Estudiantes y el resultado fue extraordinario: profesionalidad absoluta, cercanía y una magia que dejó a todo el mundo boquiabierto."
+                "Ángel animó nuestro encuentro corporativo y el resultado superó todas las expectativas: puntualidad, trato impecable con los asistentes y una magia de cerca que rompió el hielo desde el primer minuto."
               </p>
               <footer className="text-xs text-amber-400/90 font-bold">— Movistar Estudiantes</footer>
             </blockquote>
@@ -507,7 +452,7 @@ export default async function Page() {
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-[Cinzel] font-bold text-white uppercase tracking-wide">
-              Preguntas Frecuentes
+              Preguntas Frecuentes sobre Cenas de Empresa
             </h2>
           </div>
           
@@ -526,25 +471,25 @@ export default async function Page() {
             Guías y Consejos para tu Cena de Empresa en Madrid
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <Link href="/blog/como-organizar-cena-navidad-empresa-madrid-guia" className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-amber-400/50 transition-colors block">
-              <span className="text-amber-400 text-xs font-mono block mb-1">Guía Esencial 2026</span>
-              <strong className="text-white text-sm block">Cómo Organizar la Cena de Navidad de Empresa</strong>
-              <span className="text-slate-400 text-xs">Planificación, timings y selección de entretenimiento →</span>
+            <Link href="/blog/caso-exito-index-exchange-magia-ingles-makaa-gran-via" className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-amber-400/50 transition-colors block">
+              <span className="text-amber-400 text-xs font-mono block mb-1">Caso Real · Rooftop Gran Vía</span>
+              <strong className="text-white text-sm block">Cena de Index Exchange en Makaá (100% en Inglés)</strong>
+              <span className="text-slate-400 text-xs">Cartas, monedas y magia digital sin barreras de idioma →</span>
             </Link>
-            <Link href="/blog/coctel-fin-de-ano-empresa-madrid-ideas-animacion" className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-amber-400/50 transition-colors block">
-              <span className="text-amber-400 text-xs font-mono block mb-1">Cóctel de Cierre</span>
-              <strong className="text-white text-sm block">Cóctel de Fin de Año Corporativo</strong>
-              <span className="text-slate-400 text-xs">Ideas dinámicas para celebrar el cierre de año con el equipo →</span>
+            <Link href="/blog/caso-exito-inmobiliaria-altter-cena-navidad-mentalismo" className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-amber-400/50 transition-colors block">
+              <span className="text-amber-400 text-xs font-mono block mb-1">Caso Real · Navidad</span>
+              <strong className="text-white text-sm block">Cena de Navidad de Inmobiliaria ALTTER</strong>
+              <span className="text-slate-400 text-xs">Mentalismo, humor y magia premium de cerca →</span>
             </Link>
-            <Link href="/blog/mago-fiesta-fin-de-ano-nochevieja-madrid" className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-amber-400/50 transition-colors block">
-              <span className="text-amber-400 text-xs font-mono block mb-1">Nochevieja & Gala</span>
-              <strong className="text-white text-sm block">Magia para Fiestas de Fin de Año y Nochevieja</strong>
-              <span className="text-slate-400 text-xs">Asombro exclusivo para galas y cotillones de empresa →</span>
+            <Link href="/blog/caso-exito-maisons-du-monde-navidad-serrano-madrid" className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-amber-400/50 transition-colors block">
+              <span className="text-amber-400 text-xs font-mono block mb-1">Caso Real · Calle Serrano</span>
+              <strong className="text-white text-sm block">Presentación de Navidad de Maisons du Monde</strong>
+              <span className="text-slate-400 text-xs">Magia con llaves, anillos y objetos de su nueva colección →</span>
             </Link>
-            <Link href="/blog/tardevieja-madrid-ideas-celebraciones-navidad-privadas" className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-amber-400/50 transition-colors block">
-              <span className="text-amber-400 text-xs font-mono block mb-1">Tendencia de Día</span>
-              <strong className="text-white text-sm block">Tardevieja y Celebraciones Navideñas en Madrid</strong>
-              <span className="text-slate-400 text-xs">Tardeo exclusivo de fin de año con magia de cerca →</span>
+            <Link href="/blog/presupuesto-mago-cena-de-empresa-madrid-cuanto-cuesta" className="p-4 rounded-xl bg-white/5 border border-white/10 hover:border-amber-400/50 transition-colors block">
+              <span className="text-amber-400 text-xs font-mono block mb-1">Tarifas Directas</span>
+              <strong className="text-white text-sm block">¿Cuánto Cuesta un Mago para Cena de Empresa?</strong>
+              <span className="text-slate-400 text-xs">Desglose de precios, formatos y contratación sin agencias →</span>
             </Link>
           </div>
         </div>

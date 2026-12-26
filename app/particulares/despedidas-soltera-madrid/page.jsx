@@ -42,22 +42,6 @@ export default function DespedidasSolteraMadridPage() {
         "@context": "https://schema.org",
         "@graph": [
             {
-                "@type": "ProfessionalService",
-                "@id": "https://angelruiz.world/#organization",
-                "name": "Ángel Ruiz | Mago e Ilusionista",
-                "url": "https://angelruiz.world",
-                "image": "https://angelruiz.world/images/foto-bio.webp",
-                "telephone": "+34648055636",
-                "priceRange": "€€",
-                "address": {
-                    "@type": "PostalAddress",
-                    "addressLocality": "Torrelodones",
-                    "addressRegion": "Comunidad de Madrid",
-                    "postalCode": "28250",
-                    "addressCountry": "ES"
-                }
-            },
-            {
                 "@type": "Service",
                 "@id": "https://angelruiz.world/particulares/despedidas-soltera-madrid/#service",
                 "name": "Mago para Despedidas de Soltera en Madrid",
@@ -252,7 +236,7 @@ export default function DespedidasSolteraMadridPage() {
                     {/* FAQ */}
                     <div className="py-24 border-t border-white/5">
                         <div className="max-w-4xl mx-auto">
-                            <h2 className="text-3xl font-[Cinzel] text-white mb-8">Preguntas Frecuentes</h2>
+                            <h2 className="text-3xl font-[Cinzel] text-white mb-8">Preguntas Frecuentes sobre Despedidas de Soltera</h2>
                             <div className="space-y-4">
                                 {faqs.map((faq, index) => (
                                     <FAQItem key={index} faq={faq} />

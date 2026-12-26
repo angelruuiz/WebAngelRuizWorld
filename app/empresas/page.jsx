@@ -49,7 +49,7 @@ export default async function EmpresasPage() {
             "url": "https://angelruiz.world"
         },
         "areaServed": "Comunidad de Madrid",
-        "description": "Espectáculos de magia close-up para empresas en Madrid. Servicio profesional de ilusionismo corporativo para cenas de empresa, team building, ferias y congresos. Más de 10 años de experiencia y valoraciones 100% 5 estrellas.",
+        "description": "Espectáculos de magia close-up para empresas en Madrid. Servicio profesional de ilusionismo corporativo para cenas de empresa, team building, ferias y congresos. Más de 12 años de experiencia y valoraciones 100% 5 estrellas.",
         "serviceType": "Magia para Empresas y Eventos Corporativos",
         "url": "https://angelruiz.world/empresas"
     };
@@ -84,30 +84,6 @@ export default async function EmpresasPage() {
                 dangerouslySetInnerHTML={{ __html: JSON.stringify({
                     "@context": "https://schema.org",
                     "@graph": [
-                        {
-                            "@type": "ProfessionalService",
-                            "@id": "https://angelruiz.world/#organization",
-                            "name": "Ángel Ruiz Mago e Ilusionista",
-                            "url": "https://angelruiz.world",
-                            "image": "https://angelruiz.world/images/foto-bio.webp",
-                            "telephone": "+34648055636",
-                            "hasMap": "https://www.google.com/search?q=%C3%81ngel+Ruiz+Mago+e+Ilusionista&si=AE1YtOpq69kQPYJq7TIn_jext5SiMwQcb6Hqfr7QepP6tJJpjxxm8uN8Zj8gXbRThCA0dqOTKKnoP1rdWc4GqyqO2bKbWfqsHXjGeyQRTmrHnWHBn9wKhEzJxiJeiVnIQ6f7Qe-aM4TANzD10CaC73LbtE26xVuKIQ%3D%3D",
-                            "sameAs": [
-                                "https://www.google.com/search?q=%C3%81ngel+Ruiz+Mago+e+Ilusionista&si=AE1YtOpq69kQPYJq7TIn_jext5SiMwQcb6Hqfr7QepP6tJJpjxxm8uN8Zj8gXbRThCA0dqOTKKnoP1rdWc4GqyqO2bKbWfqsHXjGeyQRTmrHnWHBn9wKhEzJxiJeiVnIQ6f7Qe-aM4TANzD10CaC73LbtE26xVuKIQ%3D%3D",
-                                "https://www.instagram.com/angellruuiz",
-                                "https://www.tiktok.com/@angellruuiz",
-                                "https://www.youtube.com/@angellruuiz"
-                            ],
-                            "priceRange": "€€€",
-                            "address": {
-                                "@type": "PostalAddress",
-                                "streetAddress": "Zona Noroeste",
-                                "addressLocality": "Torrelodones",
-                                "addressRegion": "Comunidad de Madrid",
-                                "postalCode": "28250",
-                                "addressCountry": "ES"
-                            }
-                        },
                         serviceSchema,
                         {
                             "@type": "BreadcrumbList",
@@ -571,7 +547,28 @@ export default async function EmpresasPage() {
                                         Tarifas y Reserva Directa →
                                     </Link>
                                 </div>
-                        </div>
+                            </div>
+
+                            <div className="rounded-2xl bg-slate-950/50 p-6 border border-white/10 backdrop-blur-md mt-6">
+                                <h3 className="text-xs text-amber-400 uppercase tracking-widest font-bold mb-4">Casos de Éxito Reales</h3>
+                                <div className="flex flex-wrap gap-3">
+                                    <Link href="/blog/caso-exito-index-exchange-magia-ingles-makaa-gran-via" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
+                                        Index Exchange · Makaá Gran Vía (EN) →
+                                    </Link>
+                                    <Link href="/blog/caso-exito-maisons-du-monde-navidad-serrano-madrid" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
+                                        Maisons du Monde · Calle Serrano →
+                                    </Link>
+                                    <Link href="/blog/caso-exito-inmobiliaria-altter-cena-navidad-mentalismo" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
+                                        Inmobiliaria ALTTER · Navidad →
+                                    </Link>
+                                    <Link href="/blog/caso-exito-movistar-estudiantes-campamento-sierra-nevada" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
+                                        Movistar Estudiantes · Sierra Nevada →
+                                    </Link>
+                                    <Link href="/blog/caso-exito-show-magia-el-badulaque-madrid" className="text-sm text-slate-300 hover:text-amber-400 transition-colors border border-white/10 hover:border-amber-400/50 rounded-xl px-4 py-2 bg-white/[0.02]">
+                                        Show en Sala · El Badulaque →
+                                    </Link>
+                                </div>
+                            </div>
                     </section>
                 </div>
             </main>

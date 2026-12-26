@@ -12,12 +12,12 @@ export default function QuickEventSelector() {
             cta: "Ver Magia para Bodas"
         },
         {
-            title: "Cenas de Empresa & Navidad",
-            badge: "Temporada Alta",
-            description: "Ilusionismo corporativo para cenas de empresa, galas de fin de año y team building en Madrid.",
-            href: "/empresas/mago-cenas-empresa-madrid",
+            title: "Empresas & Cenas",
+            badge: "Corporativo",
+            description: "Ilusionismo corporativo para eventos de empresa, cenas, ferias en IFEMA y team building en Madrid.",
+            href: "/empresas",
             icon: "🏢",
-            cta: "Ver Cenas de Empresa"
+            cta: "Ver Magia para Empresas"
         },
         {
             title: "Fiestas & Particulares",

@@ -56,30 +56,36 @@ export default function LocationPageTemplate({ location, allLocations, reviewsSt
     const resolvedDescription = reviewCount ? replaceReviewCountInText(location.description, reviewCount) : location.description;
     const resolvedTextMain1 = reviewCount ? replaceReviewCountInText(location.text_main_1 || "", reviewCount) : (location.text_main_1 || "");
     const resolvedTextMain2 = reviewCount ? replaceReviewCountInText(location.text_main_2 || "", reviewCount) : (location.text_main_2 || "");
-    const pageSchema = {
-        "@type": ["EntertainmentBusiness", "ProfessionalService"],
-        "@id": `https://angelruiz.world/mago-${location.slug}/#localbusiness`,
-        "name": `Ángel Ruiz | Mago e Ilusionista en ${location.name}`,
-        "image": "https://angelruiz.world/images/foto-bio.webp",
+    const faqs = location.faqs ? location.faqs.map(f => ({
+        name: f.question,
+        acceptedAnswer: {
+            text: f.answer
+        }
+    })) : [
+        { name: `¿Ofreces servicios de mago en ${location.name} a domicilio?`, acceptedAnswer: { text: `Sí, como mago profesional en ${location.name}, me desplazo a domicilios particulares para cumpleaños, cenas privadas y celebraciones familiares en zonas como ${location.neighborhoods}.` } },
+        { name: "¿En qué tipo de eventos trabajas?", acceptedAnswer: { text: "Estoy especializado en magia de cerca para bodas, eventos corporativos y celebraciones exclusivas, adaptando mi repertorio a cada tipo de público y espacio." } },
+        { name: "¿Con cuánta antelación debo reservar?", acceptedAnswer: { text: `Para eventos en ${location.name} y la zona noroeste, recomiendo reservar con al menos 2-4 semanas de antelación para garantizar disponibilidad en la fecha deseada.` } }
+    ];
+
+    const serviceSchema = {
+        "@type": "Service",
+        "@id": `https://angelruiz.world/mago-${location.slug}/#service`,
+        "name": `Mago e Ilusionista en ${location.name}`,
+        "serviceType": "Ilusionismo y Magia de Cerca para Eventos",
+        "description": resolvedDescription || `Servicio profesional de magia de cerca y espectáculos de ilusionismo para bodas, empresas y celebraciones privadas en ${location.name}.`,
+        "provider": { "@id": "https://angelruiz.world/#organization" },
+        "areaServed": {
+            "@type": "City",
+            "name": location.name,
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": location.name,
+                "postalCode": location.zip,
+                "addressRegion": "Comunidad de Madrid",
+                "addressCountry": "ES"
+            }
+        },
         "url": `https://angelruiz.world/mago-${location.slug}`,
-        "telephone": "+34648055636",
-        "priceRange": "300€ - 750€",
-        "currenciesAccepted": "EUR",
-        "parentOrganization": { "@id": "https://angelruiz.world/#organization" },
-        "address": {
-            "@type": "PostalAddress",
-            "streetAddress": location.name,
-            "addressLocality": location.name,
-            "addressRegion": "Comunidad de Madrid",
-            "postalCode": location.zip,
-            "addressCountry": "ES"
-        },
-        "geo": {
-            "@type": "GeoCoordinates",
-            "latitude": location.lat,
-            "longitude": location.lng
-        },
-        "description": resolvedDescription,
         "hasOfferCatalog": {
             "@type": "OfferCatalog",
             "name": `Tarifas de Magia en ${location.name}`,
@@ -129,37 +135,6 @@ export default function LocationPageTemplate({ location, allLocations, reviewsSt
         }
     };
 
-    
-    const faqs = location.faqs ? location.faqs.map(f => ({
-        name: f.question,
-        acceptedAnswer: {
-            text: f.answer
-        }
-    })) : [
-        { name: `¿Ofreces servicios de mago en ${location.name} a domicilio?`, acceptedAnswer: { text: `Sí, como mago profesional en ${location.name}, me desplazo a domicilios particulares para cumpleaños, cenas privadas y celebraciones familiares en zonas como ${location.neighborhoods}.` } },
-        { name: "¿En qué tipo de eventos trabajas?", acceptedAnswer: { text: "Estoy especializado en magia de cerca para bodas, eventos corporativos y celebraciones exclusivas, adaptando mi repertorio a cada tipo de público y espacio." } },
-        { name: "¿Con cuánta antelación debo reservar?", acceptedAnswer: { text: `Para eventos en ${location.name} y la zona noroeste, recomiendo reservar con al menos 2-4 semanas de antelación para garantizar disponibilidad en la fecha deseada.` } }
-    ];
-
-        const serviceSchema = {
-        "@type": "Service",
-        "@id": `https://angelruiz.world/mago-${location.slug}/#service`,
-        "name": `Mago e Ilusionista en ${location.name}`,
-        "serviceType": "Ilusionismo y Magia de Cerca para Eventos",
-        "description": `Servicio profesional de magia de cerca y espectáculos de ilusionismo para bodas, empresas y celebraciones privadas en ${location.name}.`,
-        "provider": {
-            "@type": "Person",
-            "@id": "https://angelruiz.world/#person",
-            "name": "Ángel Ruiz",
-            "url": "https://angelruiz.world"
-        },
-        "areaServed": {
-            "@type": "AdministrativeArea",
-            "name": `${location.name}, Comunidad de Madrid`
-        },
-        "url": `https://angelruiz.world/mago-${location.slug}`
-    };
-
     const isSur = ['alcorcon', 'leganes', 'getafe', 'mostoles'].includes(location.slug);
     const parentName = isSur ? "Mago Madrid" : "Mago Sierra Madrid";
     const parentSlug = isSur ? "mago-madrid" : "mago-sierra-madrid";
@@ -182,27 +157,10 @@ export default function LocationPageTemplate({ location, allLocations, reviewsSt
                 dangerouslySetInnerHTML={{ __html: JSON.stringify({
                     "@context": "https://schema.org",
                     "@graph": [
-                        {
-                            "@type": ["EntertainmentBusiness", "ProfessionalService"],
-                            "@id": "https://angelruiz.world/#organization",
-                            "name": "Ángel Ruiz | Mago e Ilusionista",
-                            "url": "https://angelruiz.world",
-                            "image": "https://angelruiz.world/images/foto-bio.webp",
-                            "telephone": "+34648055636",
-                            "priceRange": "300€ - 750€",
-                            "address": {
-                                "@type": "PostalAddress",
-                                "streetAddress": "Zona Noroeste",
-                                "addressLocality": "Torrelodones",
-                                "addressRegion": "Comunidad de Madrid",
-                                "postalCode": "28250",
-                                "addressCountry": "ES"
-                            }
-                        },
-                        pageSchema,
                         serviceSchema,
                         {
                             "@type": "BreadcrumbList",
+                            "@id": `https://angelruiz.world/mago-${location.slug}/#breadcrumb`,
                             "itemListElement": breadcrumbSchema.itemListElement
                         }
                     ]
@@ -287,7 +245,7 @@ export default function LocationPageTemplate({ location, allLocations, reviewsSt
                             </Link>
                         </div>
                         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                            <Link href="/blog/timing-animacion-boda-madrid-coctel-banquete" className="p-4 rounded-xl bg-white/[0.04] border border-white/5 hover:border-amber-400/40 hover:bg-white/[0.07] transition-all group">
+                            <Link href="/particulares/bodas" className="p-4 rounded-xl bg-white/[0.04] border border-white/5 hover:border-amber-400/40 hover:bg-white/[0.07] transition-all group">
                                 <span className="text-base mb-2 block">💍</span>
                                 <h3 className="text-sm font-bold text-white group-hover:text-amber-300 transition-colors mb-1.5 leading-snug">
                                     El Timing Perfecto en Bodas: Cóctel sin Tiempos Muertos

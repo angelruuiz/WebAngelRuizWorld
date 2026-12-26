@@ -120,10 +120,10 @@ Tanto si buscas las risas y el asombro dinámico de la **magia de cerca**, como 
 
 ### 🔮 Sigue leyendo
 
-- [Magia de Cerca vs Escenario: ¿Qué Elegir?](/blog/magia-de-cerca-vs-escenario)
+- [Magia de Cerca vs Escenario: ¿Qué Elegir?](/mago-close-up-madrid)
 - [Cómo Elegir Mago para tu Evento: Errores a Evitar](/blog/como-elegir-mago-evento-madrid-errores)
 - [Guía Definitiva para Contratar un Mago en Madrid](/contratar-mago-madrid)
 - [¿Cuánto Cuesta un [Mago en Madrid](/mago-madrid)?](/blog/cuanto-cuesta-mago-madrid-precios)
 
 
-* **Ilusionismo corporativo:** Explora las aplicaciones del mentalismo empresarial en nuestra guía de [mentalista en Madrid para eventos de empresa](/blog/mago-mentalista-madrid-eventos-corporativos).
+* **Ilusionismo corporativo:** Explora las aplicaciones del mentalismo empresarial en nuestra guía de [mentalista en Madrid para eventos de empresa](/blog/diferencias-mago-mentalista-que-contratar).

@@ -70,4 +70,4 @@ Haz de tu próximo cumpleaños un día irrepetible. [Reserva tu fecha directamen
 > **Magia para el gran día:** Si te atrae la idea de asombro de cercanía pero estás inmerso en los preparativos de tu enlace, conoce mi espectáculo de [magia de cóctel para bodas en Madrid](/particulares/bodas).
 
 
-* **Planes y entretenimiento:** Revisa más sugerencias en nuestra guía de [ideas de entretenimiento para fiestas privadas en Madrid](/blog/ideas-entretenimiento-fiestas-privadas-madrid).
+* **Planes y entretenimiento:** Revisa más sugerencias en nuestra guía de [ideas de entretenimiento para fiestas privadas en Madrid](/particulares/eventos).

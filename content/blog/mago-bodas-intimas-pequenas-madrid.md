@@ -50,7 +50,7 @@ La **[magia de cerca (*close-up*) para bodas en Madrid](/particulares/bodas)** e
 En la Comunidad de Madrid existen ubicaciones con encanto singular donde este formato brilla con luz propia:
 
 * **Palacetes y Hoteles Boutique:** Espacios en el centro de Madrid, Chamberí, Salamanca o El Viso con salones privados para alta gastronomía.
-* **Fincas Boutique y Casas de Campo:** Espacios selectos en Torrelodones, Boadilla del Monte, Pozuelo de Alarcón o San Lorenzo de El Escorial. Descubre más en [mejores fincas para bodas en Madrid](/blog/mejores-fincas-bodas-madrid-magia) y [bodas en fincas de la Sierra de Madrid](/mago-sierra-madrid).
+* **Fincas Boutique y Casas de Campo:** Espacios selectos en Torrelodones, Boadilla del Monte, Pozuelo de Alarcón o San Lorenzo de El Escorial. Descubre más en [mejores fincas para bodas en Madrid](/particulares/bodas) y [bodas en fincas de la Sierra de Madrid](/mago-sierra-madrid).
 * **Restaurantes con Estrella Michelin o Reservados con Terraza:** Donde el maridaje culinario se enriquece con pequeñas cápsulas de magia entre plato y plato o durante los cócteles de autor.
 
 ---
@@ -75,14 +75,14 @@ Para comparar estos costes con la animación tradicional para bodas, lee nuestra
 
 * **Durante el Cóctel de Bienvenida:** Ideal mientras la pareja termina de realizar los retratos íntimos. Los invitados se relajan y el ambiente cobra una vitalidad instantánea.
 * **Entre el Postre y las Copas:** Una transición impecable para revivir la energía del almuerzo o la cena antes de dar paso al baile.
-* Para saber cuál encaja mejor en tu caso, revisa nuestra guía sobre [el timing de animación en bodas: cóctel vs banquete](/blog/timing-animacion-boda-madrid-coctel-banquete).
+* Para saber cuál encaja mejor en tu caso, revisa nuestra guía sobre [el timing de animación en bodas: cóctel vs banquete](/particulares/bodas).
 
 ---
 
 ## 5. Otros Recursos para Planificar tu Enlace
 
 * [¿Pensando en regalar magia a los novios? Guía para padrinos y testigos](/blog/sorprender-a-los-novios-regalo-mago-boda-madrid)
-* [Bodas 2027 en Madrid: Reserva de fechas y planificación](/blog/mago-bodas-2027-madrid-reserva-fechas)
+* [Bodas 2027 en Madrid: Reserva de fechas y planificación](/particulares/bodas)
 * [Servicio Oficial de Ángel Ruiz para Bodas](/particulares/bodas)
 
 ---

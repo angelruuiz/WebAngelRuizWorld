@@ -66,30 +66,6 @@ export default async function ValoracionesPage() {
                         {
                             "@type": "BreadcrumbList",
                             "itemListElement": breadcrumbSchema.itemListElement
-                        },
-                        {
-                            "@type": "ProfessionalService",
-                            "@id": "https://angelruiz.world/#organization",
-                            "name": "Ángel Ruiz Mago e Ilusionista",
-                            "url": "https://angelruiz.world",
-                            "image": "https://angelruiz.world/images/foto-bio.webp",
-                            "telephone": "+34648055636",
-                            "hasMap": "https://www.google.com/search?q=%C3%81ngel+Ruiz+Mago+e+Ilusionista&si=AE1YtOpq69kQPYJq7TIn_jext5SiMwQcb6Hqfr7QepP6tJJpjxxm8uN8Zj8gXbRThCA0dqOTKKnoP1rdWc4GqyqO2bKbWfqsHXjGeyQRTmrHnWHBn9wKhEzJxiJeiVnIQ6f7Qe-aM4TANzD10CaC73LbtE26xVuKIQ%3D%3D",
-                            "sameAs": [
-                                "https://www.google.com/search?q=%C3%81ngel+Ruiz+Mago+e+Ilusionista&si=AE1YtOpq69kQPYJq7TIn_jext5SiMwQcb6Hqfr7QepP6tJJpjxxm8uN8Zj8gXbRThCA0dqOTKKnoP1rdWc4GqyqO2bKbWfqsHXjGeyQRTmrHnWHBn9wKhEzJxiJeiVnIQ6f7Qe-aM4TANzD10CaC73LbtE26xVuKIQ%3D%3D",
-                                "https://www.instagram.com/angellruuiz",
-                                "https://www.tiktok.com/@angellruuiz",
-                                "https://www.youtube.com/@angellruuiz"
-                            ],
-                            "priceRange": "€€€",
-                            "address": {
-                                "@type": "PostalAddress",
-                                "streetAddress": "Zona Noroeste",
-                                "addressLocality": "Torrelodones",
-                                "addressRegion": "Comunidad de Madrid",
-                                "postalCode": "28250",
-                                "addressCountry": "ES"
-                            }
                         }
                     ]
                 }) }} 

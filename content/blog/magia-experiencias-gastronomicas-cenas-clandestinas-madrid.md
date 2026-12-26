@@ -66,4 +66,4 @@ Si estás organizando una experiencia culinaria irrepetible en Madrid, [reserva 
 > **Experiencias para empresas:** Este mismo concepto de maridaje entre alta cocina e ilusión resulta extraordinario para eventos corporativos; conoce cómo adaptarlo en tus [cenas de empresa con magia de cerca](/empresas/mago-cenas-empresa-madrid).
 
 
-* **Cenas privadas a domicilio:** Si prefieres disfrutar de esta experiencia en tu propia casa, descubre el formato de [mago a domicilio para cenas privadas en Madrid](/blog/mago-domicilio-cenas-privadas-madrid).
+* **Cenas privadas a domicilio:** Si prefieres disfrutar de esta experiencia en tu propia casa, descubre el formato de [mago a domicilio para cenas privadas en Madrid](/particulares/eventos).

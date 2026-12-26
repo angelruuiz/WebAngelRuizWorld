@@ -6,7 +6,7 @@ export const revalidate = 86400;
 
 export const metadata = {
     title: { absolute: 'Ángel Ruiz | Mago Profesional en Madrid (+12 Años)' },
-    description: 'Conoce a Ángel Ruiz, mago profesional en Madrid formado con Dani DaOrtiz. Especialista en magia de cerca para bodas y empresas con +10 años de trayectoria (+12 años).',
+    description: 'Conoce a Ángel Ruiz, mago profesional en Madrid formado con Dani DaOrtiz. Especialista en magia de cerca para bodas y empresas con +12 años de trayectoria (+12 años).',
     alternates: {
         canonical: 'https://angelruiz.world/sobre-mi',
     },
@@ -40,11 +40,7 @@ export default async function SobreMiPage() {
             "https://x.com/angellruuizz",
             "https://facebook.com/angellruuiz"
         ],
-        "worksFor": {
-            "@type": "ProfessionalService",
-            "@id": "https://angelruiz.world/#organization",
-            "name": "Ángel Ruiz | Mago e Ilusionista"
-        },
+        "worksFor": { "@id": "https://angelruiz.world/#organization" },
         "knowsAbout": ["Magia de Cerca", "Cartomagia", "Ilusionismo Corporativo", "Magia para Bodas"],
         "alumniOf": {
             "@type": "EducationalOrganization",

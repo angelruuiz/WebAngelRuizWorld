@@ -146,37 +146,9 @@ export default async function MagoCartomagiaMadridPage() {
         ]
     };
 
-    const businessSchema = {
-        "@type": ["EntertainmentBusiness", "ProfessionalService"],
-        "@id": "https://angelruiz.world/#organization",
-        "name": "Ángel Ruiz Mago e Ilusionista",
-        "alternateName": ["Ángel Ruiz | Especialista en Cartomagia", "Ángel Ruiz | Mago en Madrid"],
-        "description": "Especialista en cartomagia de autor en Madrid. Discípulo de Dani DaOrtiz con más de 10 años de experiencia en bodas de lujo, eventos corporativos y fiestas privadas.",
-        "url": "https://angelruiz.world",
-        "logo": "https://angelruiz.world/icon.webp",
-        "image": "https://angelruiz.world/images/foto-bio.webp",
-        "priceRange": "450€ - 750€",
-        "telephone": "+34648055636",
-        "founder": { "@id": "https://angelruiz.world/#person" },
-        "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Torrelodones",
-            "addressRegion": "Comunidad de Madrid",
-            "postalCode": "28250",
-            "addressCountry": "ES"
-        },
-        "areaServed": [
-            { "@type": "City", "name": "Madrid" },
-            { "@type": "City", "name": "Las Rozas" },
-            { "@type": "City", "name": "Pozuelo de Alarcón" },
-            { "@type": "City", "name": "Majadahonda" },
-            { "@type": "City", "name": "Torrelodones" },
-            { "@type": "City", "name": "Boadilla del Monte" }
-        ]
-    };
-
     const serviceSchema = {
         "@type": "Service",
+        "@id": "https://angelruiz.world/mago-cartomagia-madrid/#service",
         "name": "Cartomagia de Autor en Madrid",
         "serviceType": "Entertainment Service",
         "provider": { "@id": "https://angelruiz.world/#organization" },
@@ -190,7 +162,7 @@ export default async function MagoCartomagiaMadridPage() {
 
     const schemaGraph = {
         "@context": "https://schema.org",
-        "@graph": [breadcrumbSchema, businessSchema, serviceSchema]
+        "@graph": [breadcrumbSchema, serviceSchema]
     };
 
     return (

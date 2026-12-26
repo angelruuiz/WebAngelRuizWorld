@@ -53,7 +53,7 @@ export default function ChristmasUrgencyBanner({
             <span>Sin agencias ni intermediarios</span>
           </div>
           <div className="mt-3">
-            <Link href="/blog/como-organizar-cena-navidad-empresa-madrid-guia" className="text-amber-300 hover:text-amber-200 underline text-xs font-medium inline-flex items-center gap-1.5 transition-colors">
+            <Link href="/empresas/mago-cenas-empresa-madrid" className="text-amber-300 hover:text-amber-200 underline text-xs font-medium inline-flex items-center gap-1.5 transition-colors">
               <span>Descubre la guía completa para organizar la cena de Navidad corporativa</span>
               <span>→</span>
             </Link>

@@ -16,7 +16,7 @@ const SierraMadridMap = dynamic(() => import('@/components/SierraMadridMap'), { 
 
 export const metadata = {
     title: { absolute: 'Mago en la Sierra de Madrid | Bodas y Eventos Noroeste' },
-    description: 'Mago profesional en la sierra de Madrid y zona noroeste (Collado Villalba, Galapagar, El Escorial). Especialista en magia de cerca para bodas y eventos exclusivos.',
+    description: 'Mago profesional en la Sierra de Madrid (Torrelodones, Collado Villalba, Galapagar, El Escorial). Magia de cerca para bodas y eventos. Sin agencias.',
     alternates: {
         canonical: 'https://angelruiz.world/mago-sierra-madrid',
     },
@@ -87,23 +87,6 @@ export default async function MagoSierraMadridHub() {
                 dangerouslySetInnerHTML={{ __html: JSON.stringify({
                     "@context": "https://schema.org",
                     "@graph": [
-                        {
-                            "@type": "ProfessionalService",
-                            "@id": "https://angelruiz.world/#organization",
-                            "name": "Ángel Ruiz | Mago e Ilusionista",
-                            "url": "https://angelruiz.world",
-                            "image": "https://angelruiz.world/images/foto-bio.webp",
-                            "telephone": "+34648055636",
-                            "priceRange": "€€€",
-                            "address": {
-                                "@type": "PostalAddress",
-                                "streetAddress": "Zona Noroeste",
-                                "addressLocality": "Torrelodones",
-                                "addressRegion": "Comunidad de Madrid",
-                                "postalCode": "28250",
-                                "addressCountry": "ES"
-                            }
-                        },
                         {
                             ...serviceSchema,
                             "@id": "https://angelruiz.world/mago-sierra-madrid/#service"

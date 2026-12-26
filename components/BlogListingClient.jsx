@@ -139,11 +139,28 @@ export default function BlogListingClient({ posts }) {
                                     <Link href={`/blog/${post.slug}`} className="group block h-full">
                                         <article className="bg-[#111111]/90 backdrop-blur-sm h-full p-5 flex flex-col justify-between transition-colors duration-300 hover:bg-white/10 border border-white/5 group-hover:border-amber-500/30 rounded-[1.5rem] shadow-xl">
                                             <div className="relative z-10">
-                                                <div className="flex items-center gap-2 mb-3">
-                                                    <span className="w-3 h-[1px] bg-amber-500/50" />
-                                                    <span className="text-[9px] font-bold tracking-[0.2em] text-amber-500/80 uppercase">
-                                                        {post.category || 'General'}
-                                                    </span>
+                                                <div className="flex items-start justify-between gap-3 mb-3">
+                                                    <div className="flex items-center gap-2 pt-1">
+                                                        <span className="w-3 h-[1px] bg-amber-500/50" />
+                                                        <span className="text-[9px] font-bold tracking-[0.2em] text-amber-500/80 uppercase">
+                                                            {post.category || 'General'}
+                                                        </span>
+                                                    </div>
+                                                    {post.clientLogo && (
+                                                        <div
+                                                            title={post.clientName || ''}
+                                                            className="shrink-0 h-10 w-20 rounded-lg bg-black/60 border border-white/10 group-hover:border-amber-500/35 px-2 py-1 flex items-center justify-center transition-colors"
+                                                        >
+                                                            <img
+                                                                src={post.clientLogo}
+                                                                alt={`Logo de ${post.clientName || 'empresa'}`}
+                                                                width={72}
+                                                                height={32}
+                                                                loading="lazy"
+                                                                className="max-h-7 max-w-[64px] w-auto h-auto object-contain"
+                                                            />
+                                                        </div>
+                                                    )}
                                                 </div>
                                                 <h2 className="text-base md:text-lg font-black urban-title mb-2 group-hover:text-amber-400 transition-colors leading-snug">
                                                     {post.title}

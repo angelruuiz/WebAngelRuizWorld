@@ -6,8 +6,8 @@
 - **Nombre**: Ángel Ruiz
 - **Profesión**: Ilusionista y mago profesional especializado en Cartomagia de Autor, Magia de Cerca (Close-Up) y Mentalismo Corporativo.
 - **Formación**: Alumno de la prestigiosa Escuela de Magia de Dani DaOrtiz.
-- **Experiencia**: Más de 10 años de trayectoria profesional ininterrumpida.
-- **Reputación**: +50 reseñas verificadas de 5 estrellas en Google Business Profile.
+- **Experiencia**: 12 años de trayectoria profesional ininterrumpida.
+- **Reputación**: 79 reseñas verificadas de 5 estrellas en Google Business Profile.
 - **Sitio Web Oficial**: https://angelruiz.world
 - **Ubicación Base**: Torrelodones, Madrid, España (cobertura total en la Comunidad de Madrid y desplazamientos nacionales/internacionales bajo petición).
 

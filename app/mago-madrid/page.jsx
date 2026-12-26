@@ -38,25 +38,6 @@ export default async function MagoMadridPage() {
         "@context": "https://schema.org",
         "@graph": [
             {
-                "@type": "ProfessionalService",
-                "@id": "https://angelruiz.world/#organization",
-                "name": "Ángel Ruiz | Mago e Ilusionista",
-                "url": "https://angelruiz.world",
-                "image": "https://angelruiz.world/images/foto-bio.webp",
-                "telephone": "+34648055636",
-                "priceRange": "€€€",
-                "address": {
-                    "@type": "PostalAddress",
-                    "addressLocality": "Madrid",
-                    "addressRegion": "Comunidad de Madrid",
-                    "addressCountry": "ES"
-                },
-                "areaServed": {
-                    "@type": "City",
-                    "name": "Madrid"
-                }
-            },
-            {
                 "@type": "Service",
                 "@id": "https://angelruiz.world/mago-madrid/#service",
                 "name": "Mago en Madrid",
@@ -117,7 +98,7 @@ export default async function MagoMadridPage() {
                                     <span className="text-amber-400 font-bold underline decoration-amber-500/30 text-lg">El ilusionista de referencia en Madrid para quienes buscan asombro real, no trucos genéricos.</span>
                                 </p>
                                 <p>
-                                    Si buscas un <strong className="text-amber-400 font-bold">mago en Madrid</strong> que vaya más allá del entretenimiento convencional, has llegado al lugar correcto. Soy Ángel Ruiz, ilusionista profesional formado en la prestigiosa <strong>Escuela de Dani DaOrtiz</strong>, con más de 10 años transformando eventos en experiencias que tus invitados recordarán durante años.
+                                    Si buscas un <strong className="text-amber-400 font-bold">mago en Madrid</strong> que vaya más allá del entretenimiento convencional, has llegado al lugar correcto. Soy Ángel Ruiz, ilusionista profesional formado en la prestigiosa <strong>Escuela de Dani DaOrtiz</strong>, con más de 12 años transformando eventos en experiencias que tus invitados recordarán durante años.
                                 </p>
                                 <p>
                                     Mi especialidad es la <strong className="text-amber-400">magia de cerca</strong> (close-up): cartomagia de autor que sucede a centímetros de los ojos del espectador. Sin escenario, sin grandes producciones. Solo técnica pura, psicología y un asombro imposible de explicar.
@@ -238,7 +219,7 @@ export default async function MagoMadridPage() {
 
                     {/* FAQ Section */}
                     <div className="border-t border-white/5 pt-16 mt-8 max-w-4xl mx-auto">
-                        <h2 className="text-2xl font-[Cinzel] text-white mb-12 text-center uppercase tracking-widest">Preguntas Frecuentes</h2>
+                        <h2 className="text-2xl font-[Cinzel] text-white mb-12 text-center uppercase tracking-widest">Preguntas Frecuentes sobre Contratar un Mago en Madrid</h2>
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
                             <div className="bg-white/5 p-6 rounded-xl border border-white/10">
                                 <h3 className="text-amber-400 font-bold mb-3 text-sm">¿Cuánto cuesta contratar un mago en Madrid?</h3>

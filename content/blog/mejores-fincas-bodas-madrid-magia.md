@@ -76,7 +76,7 @@ Para exprimir al máximo el impacto del ilusionismo, el cronograma óptimo es el
 
 * **Pase de Cóctel (Walk-Around):** Desde que se sirve la primera copa hasta que el metre invita a los comensales a pasar al salón del banquete.
 * **El Milagro para los Novios:** En cuanto la pareja regresa de su sesión de fotos, el ilusionista realiza una rutina íntima para ellos y sus testigos más cercanos antes de la entrada triunfal al salón.
-* Si tienes dudas sobre los tiempos, consulta nuestra guía sobre [el timing perfecto para la animación de boda: cóctel vs banquete](/blog/timing-animacion-boda-madrid-coctel-banquete).
+* Si tienes dudas sobre los tiempos, consulta nuestra guía sobre [el timing perfecto para la animación de boda: cóctel vs banquete](/particulares/bodas).
 
 ---
 
@@ -84,7 +84,7 @@ Para exprimir al máximo el impacto del ilusionismo, el cronograma óptimo es el
 
 * [Mago para bodas íntimas y pequeñas en Madrid](/blog/mago-bodas-intimas-pequenas-madrid)
 * [Sorprender a los novios: cómo regalar un mago para su boda en Madrid](/blog/sorprender-a-los-novios-regalo-mago-boda-madrid)
-* [Reserva de fechas para bodas 2027 en Madrid](/blog/mago-bodas-2027-madrid-reserva-fechas)
+* [Reserva de fechas para bodas 2027 en Madrid](/particulares/bodas)
 * [Tabla general de tarifas de mago en Madrid](/blog/cuanto-cuesta-mago-madrid-precios)
 
 ---

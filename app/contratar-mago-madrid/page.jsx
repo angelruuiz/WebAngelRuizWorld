@@ -104,25 +104,6 @@ export default function ContratarMagoMadridPage() {
         "@context": "https://schema.org",
         "@graph": [
             {
-                "@type": "ProfessionalService",
-                "@id": "https://angelruiz.world/#organization",
-                "name": "Ángel Ruiz | Mago e Ilusionista",
-                "url": "https://angelruiz.world",
-                "image": "https://angelruiz.world/images/foto-bio.webp",
-                "telephone": "+34648055636",
-                "priceRange": "300€ - 750€",
-                "address": {
-                    "@type": "PostalAddress",
-                    "addressLocality": "Madrid",
-                    "addressRegion": "Comunidad de Madrid",
-                    "addressCountry": "ES"
-                },
-                "areaServed": {
-                    "@type": "City",
-                    "name": "Madrid"
-                }
-            },
-            {
                 "@type": "Service",
                 "@id": "https://angelruiz.world/contratar-mago-madrid/#service",
                 "name": "Contratación de Mago en Madrid — Ángel Ruiz",
@@ -254,7 +235,7 @@ export default function ContratarMagoMadridPage() {
                                     <div>
                                         <span className="text-slate-400 block mb-0.5">Especialización</span>
                                         <span className="text-white font-bold text-sm">Escuela DaOrtiz</span>
-                                        <span className="text-[10px] text-slate-400 block">+10 años trayectoria</span>
+                                        <span className="text-[10px] text-slate-400 block">+12 años trayectoria</span>
                                     </div>
                                     <div>
                                         <span className="text-slate-400 block mb-0.5">Cobertura</span>
@@ -634,7 +615,7 @@ export default function ContratarMagoMadridPage() {
                     {/* EXTENSIVE FAQS */}
                     <section className="mb-24">
                         <div className="text-center mb-12">
-                            <h2 className="text-3xl md:text-4xl font-[Cinzel] text-white font-bold mb-4">Preguntas Frecuentes al Contratar</h2>
+                            <h2 className="text-3xl md:text-4xl font-[Cinzel] text-white font-bold mb-4">Preguntas Frecuentes sobre Tarifas y Contratación</h2>
                             <p className="text-slate-400">Todo lo que necesitas saber antes de asegurar tu fecha en Madrid.</p>
                         </div>
                         <div className="max-w-3xl mx-auto space-y-4">

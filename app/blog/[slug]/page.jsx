@@ -116,16 +116,7 @@ export default async function BlogPost({ params }) {
         "https://www.youtube.com/@angellruuiz"
       ]
     },
-    "publisher": {
-      "@type": "Organization",
-      "@id": "https://angelruiz.world/#organization",
-      "name": "Ángel Ruiz | Mago e Ilusionista",
-      "url": "https://angelruiz.world",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://angelruiz.world/images/logo-grande.webp"
-      }
-    },
+    "publisher": { "@id": "https://angelruiz.world/#organization" },
     "isPartOf": {
       "@type": "Blog",
       "@id": "https://angelruiz.world/blog/#blog",
@@ -163,16 +154,6 @@ export default async function BlogPost({ params }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify({
           "@context": "https://schema.org",
           "@graph": [
-            {
-              "@type": "ProfessionalService",
-              "@id": "https://angelruiz.world/#organization",
-              "name": "Ángel Ruiz | Mago e Ilusionista",
-              "url": "https://angelruiz.world",
-              "logo": "https://angelruiz.world/images/logo-grande.webp",
-              "image": "https://angelruiz.world/images/foto-bio.webp",
-              "telephone": "+34648055636",
-              "priceRange": "€€€"
-            },
             blogArticle,
             breadcrumbSchema
           ]
@@ -189,11 +170,43 @@ export default async function BlogPost({ params }) {
       </div>
 
       <div className="max-w-5xl mx-auto">
-        <header className="mb-12 text-center">
-          <h1 className="text-2xl md:text-5xl urban-title mb-6 leading-tight text-white uppercase italic tracking-tighter">
-            {postData.title}
-          </h1>
-          <div className="h-[2px] w-20 bg-amber-500 mx-auto rounded-full" />
+        <header className={`mb-12 ${postData.clientLogo ? 'flex flex-col md:flex-row md:items-center md:justify-between gap-6 md:gap-10 text-left' : 'text-center'}`}>
+          <div className={postData.clientLogo ? 'flex-1' : ''}>
+            <h1 className="text-2xl md:text-5xl urban-title mb-6 leading-tight text-white uppercase italic tracking-tighter">
+              {postData.title}
+            </h1>
+            <div className={`h-[2px] w-20 bg-amber-500 rounded-full ${postData.clientLogo ? '' : 'mx-auto'}`} />
+          </div>
+
+          {postData.clientLogo && (
+            <aside
+              aria-label={`Evento realizado para ${postData.clientName || 'cliente'}`}
+              className="self-start md:self-center shrink-0 w-full sm:w-auto min-w-[210px] max-w-[260px] rounded-2xl bg-white/[0.04] border border-amber-500/25 p-4 sm:p-5 backdrop-blur-xl shadow-[0_8px_30px_rgba(0,0,0,0.45)] flex flex-col items-center text-center"
+            >
+              <span className="text-[9px] font-mono uppercase tracking-[0.22em] text-amber-400/90 font-bold mb-2.5">
+                Protagonista del Evento
+              </span>
+              <div className="w-36 h-16 flex items-center justify-center rounded-xl bg-black/50 border border-white/10 px-3 py-2 mb-2.5">
+                <img
+                  src={postData.clientLogo}
+                  alt={`Logotipo oficial de ${postData.clientName || 'la empresa'}`}
+                  width={144}
+                  height={64}
+                  className="max-h-12 max-w-[128px] w-auto h-auto object-contain"
+                />
+              </div>
+              {postData.clientName && (
+                <strong className="text-xs font-bold text-white tracking-wide block">
+                  {postData.clientName}
+                </strong>
+              )}
+              {postData.clientVenue && (
+                <span className="text-[10px] text-slate-400 font-light mt-0.5 block">
+                  {postData.clientVenue}
+                </span>
+              )}
+            </aside>
+          )}
         </header>
 
         {isCorporateOrChristmas && (

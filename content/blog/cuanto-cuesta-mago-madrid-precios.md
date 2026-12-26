@@ -18,7 +18,7 @@ faq:
       Las tarifas oficiales de Ángel Ruiz en Madrid son: eventos privados y cumpleaños familiares a 300€; bodas desde 450€ (solo cóctel) hasta 650€ (experiencia completa cóctel + banquete); y eventos de empresa y cenas corporativas desde 500€ hasta 750€. Precios directos sin intermediarios de agencia.
   - question: ¿Por qué los precios varían tanto entre un mago y otro en Madrid?
     answer: >-
-      El precio refleja principalmente la experiencia, la especialización en eventos adultos y la calidad del material. Un profesional con más de 10 años garantiza el éxito del evento, mientras que una opción 'low-cost' suele carecer de tablas de control social, seguro de responsabilidad civil o repertorio adecuado para público exigente.
+      El precio refleja principalmente la experiencia, la especialización en eventos adultos y la calidad del material. Un profesional con 12 años garantiza el éxito del evento, mientras que una opción 'low-cost' suele carecer de tablas de control social, seguro de responsabilidad civil o repertorio adecuado para público exigente.
   - question: ¿El desplazamiento influye en el precio final?
     answer: >-
       Con base en Torrelodones, todas las tarifas de Ángel Ruiz incluyen el desplazamiento a Madrid capital, toda la zona noroeste (Las Rozas, Majadahonda, Pozuelo, Boadilla) y los municipios del sur y este de la Comunidad de Madrid.

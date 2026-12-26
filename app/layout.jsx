@@ -5,10 +5,10 @@ import PageViewTracker from '../components/PageViewTracker';
 export const metadata = {
   metadataBase: new URL('https://angelruiz.world'),
   title: {
-    default: 'Mago en Madrid: Magia de Cerca para Bodas y Empresas · Ángel Ruiz',
+    default: 'Mago en Madrid | Ángel Ruiz · Bodas y Empresas',
     template: '%s | Ángel Ruiz'
   },
-  description: 'No es magia para niños: es asombro real a 20 cm de tus ojos para bodas exclusivas y eventos de empresa en Madrid. Trato directo sin agencias. Conoce a Ángel.',
+  description: 'Ilusionismo de autor y magia de cerca a 20 cm para bodas exclusivas y eventos de empresa en Madrid. Trato directo sin agencias. Presupuesto en menos de 1h.',
   keywords: ['mago madrid', 'mago en madrid', 'contratar mago madrid', 'mago profesional madrid', 'ilusionista madrid', 'magia de cerca madrid', 'mago cenas empresa madrid', 'mago comuniones madrid', 'mago team building madrid', 'mago close-up madrid', 'Ángel Ruiz mago'],
   authors: [{ name: 'Ángel Ruiz | Mago e Ilusionista' }],
   creator: 'Ángel Ruiz | Mago e Ilusionista',
@@ -26,8 +26,8 @@ export const metadata = {
   openGraph: {
     type: 'website',
     locale: 'es_ES',
-    title: 'Mago en Madrid: Magia de Cerca para Bodas y Empresas · Ángel Ruiz',
-    description: 'No es magia para niños: es asombro real a 20 cm de tus ojos para bodas exclusivas y eventos de empresa en Madrid. Trato directo sin agencias.',
+    title: 'Mago en Madrid | Ángel Ruiz · Bodas y Empresas',
+    description: 'Ilusionismo de autor y magia de cerca a 20 cm para bodas exclusivas y eventos de empresa en Madrid. Trato directo sin agencias.',
     siteName: 'Ángel Ruiz | Mago e Ilusionista',
     images: [{
       url: 'https://angelruiz.world/images/foto-bio.webp',
@@ -38,8 +38,8 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Mago en Madrid: Magia de Cerca para Bodas y Empresas · Ángel Ruiz',
-    description: 'No es magia para niños: es asombro real a 20 cm de tus ojos para bodas exclusivas y eventos de empresa en Madrid. Trato directo sin agencias.',
+    title: 'Mago en Madrid | Ángel Ruiz · Bodas y Empresas',
+    description: 'Ilusionismo de autor y magia de cerca a 20 cm para bodas exclusivas y eventos de empresa en Madrid. Trato directo sin agencias.',
     images: ['https://angelruiz.world/images/foto-bio.webp'],
     site: '@angellruuizz',
     creator: '@angellruuizz',
@@ -121,6 +121,7 @@ const globalSchema = {
         "Mago Ángel Ruiz Madrid"
       ],
       "url": "https://angelruiz.world",
+      "foundingDate": "2014",
       "logo": "https://angelruiz.world/images/logo-pequeno.webp",
       "image": "https://angelruiz.world/images/foto-bio.webp",
       "telephone": "+34648055636",
@@ -140,7 +141,6 @@ const globalSchema = {
       "hasMap": "https://www.google.com/search?q=%C3%81ngel+Ruiz+Mago+e+Ilusionista&si=AE1YtOpq69kQPYJq7TIn_jext5SiMwQcb6Hqfr7QepP6tJJpjxxm8uN8Zj8gXbRThCA0dqOTKKnoP1rdWc4GqyqO2bKbWfqsHXjGeyQRTmrHnWHBn9wKhEzJxiJeiVnIQ6f7Qe-aM4TANzD10CaC73LbtE26xVuKIQ%3D%3D",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Calle Real",
         "addressLocality": "Torrelodones",
         "postalCode": "28250",
         "addressRegion": "Comunidad de Madrid",
@@ -339,7 +339,7 @@ const globalSchema = {
           "@type": "SiteNavigationElement",
           "position": 5,
           "name": "Sobre Ángel Ruiz",
-          "description": "Biografía, trayectoria de +10 años y formación en la Escuela DaOrtiz",
+          "description": "Biografía, 12 años de trayectoria profesional (desde 2014) y formación en la Escuela DaOrtiz",
           "url": "https://angelruiz.world/sobre-mi"
         },
         {

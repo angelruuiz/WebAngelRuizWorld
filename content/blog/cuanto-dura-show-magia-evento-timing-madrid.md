@@ -71,4 +71,4 @@ Si estás planificando el horario de tu próximo evento en Madrid y quieres ases
 > **Planificación de timings:** Si estás cuadrando la escaleta para una velada corporativa o un enlace, revisa las recomendaciones para [cenas de empresa con magia](/empresas/mago-cenas-empresa-madrid) y [tiempos en bodas](/particulares/bodas).
 
 
-* **Aspectos técnicos:** Para que todo encaje a la perfección el día del show, revisa los [requisitos técnicos y espacio para un espectáculo de magia](/blog/requisitos-tecnicos-espacio-mago-boda-evento-madrid).
+* **Aspectos técnicos:** Para que todo encaje a la perfección el día del show, revisa los [requisitos técnicos y espacio para un espectáculo de magia](/contratar-mago-madrid).

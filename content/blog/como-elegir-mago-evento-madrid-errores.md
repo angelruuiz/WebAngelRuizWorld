@@ -43,7 +43,7 @@ Pide siempre **vídeos de actuaciones reales** (no montajes de estudio). Las rea
 
 ## Error 2: No verificar las reseñas
 
-Las reseñas en Google son el termómetro más fiable. Un profesional con **+50 reseñas de 5 estrellas** tiene un historial demostrable. Desconfía de perfiles sin opiniones o con valoraciones genéricas tipo "muy bien".
+Las reseñas en Google son el termómetro más fiable. Un profesional con **79 reseñas de 5 estrellas** tiene un historial demostrable. Desconfía de perfiles sin opiniones o con valoraciones genéricas tipo "muy bien".
 
 ### Cómo evitarlo
 Busca su nombre en Google Maps y lee las reseñas. Fíjate en si los clientes mencionan eventos concretos (bodas, empresas, comuniones). Eso indica experiencia real en el tipo de evento que tú estás organizando.
@@ -88,7 +88,7 @@ Elegir bien a tu mago es elegir bien la experiencia que vivirán tus invitados. 
 Si te ha parecido interesante, quizás te interese seguir leyendo estos artículos relacionados:
 
 - [¿Cuánto Cuesta un Mago en Madrid? [Tarifas y Precios 2026]](/blog/cuanto-cuesta-mago-madrid-precios)
-- [Magia de Cerca vs. Magia de Escenario: ¿Cuál es el formato ideal para tu evento?](/blog/magia-de-cerca-vs-escenario)
+- [Magia de Cerca vs. Magia de Escenario: ¿Cuál es el formato ideal para tu evento?](/mago-close-up-madrid)
 - [Magia de Cerca en Madrid: El Secreto para un Evento o Boda Inolvidable (2026)](/mago-close-up-madrid)
 
 

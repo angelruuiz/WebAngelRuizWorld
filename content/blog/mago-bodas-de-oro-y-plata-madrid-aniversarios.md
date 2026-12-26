@@ -61,4 +61,4 @@ Si deseas regalar una sorpresa inolvidable a tus padres o abuelos en sus Bodas d
 > **Celebraciones nupciales:** Si además de aniversarios estás organizando un enlace matrimonial en una finca o jardín, explora todos los secretos de un [mago para bodas en Madrid](/particulares/bodas) y cómo dinamizar el cóctel nupcial.
 
 
-* **Temporada fría:** Si la celebración coincide con los meses de otoño o invierno, revisa los consejos de [magia para bodas de otoño e invierno en Madrid](/blog/mago-para-bodas-otono-invierno-madrid).
+* **Temporada fría:** Si la celebración coincide con los meses de otoño o invierno, revisa los consejos de [magia para bodas de otoño e invierno en Madrid](/particulares/bodas).

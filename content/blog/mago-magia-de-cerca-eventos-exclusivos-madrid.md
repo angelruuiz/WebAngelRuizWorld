@@ -73,4 +73,4 @@ Para planificar la animación de tu próxima velada exclusiva en Madrid con trat
 > **Magia de impacto para negocios:** En el ámbito corporativo, esta disciplina transforma las veladas de networking; descubre mi trabajo como [ilusionista en cenas de empresa de Madrid](/empresas/mago-cenas-empresa-madrid).
 
 
-* **Fiestas residenciales VIP:** Si buscas esta misma elegancia para tu chalet o urbanización, descubre los espectáculos de [magia en La Moraleja y Pozuelo](/blog/mago-fiestas-privadas-la-moraleja-pozuelo-madrid).
+* **Fiestas residenciales VIP:** Si buscas esta misma elegancia para tu chalet o urbanización, descubre los espectáculos de [magia en La Moraleja y Pozuelo](/mago-pozuelo).

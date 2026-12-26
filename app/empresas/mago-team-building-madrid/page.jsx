@@ -54,22 +54,6 @@ const schemaJson = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "ProfessionalService",
-      "@id": "https://angelruiz.world/#organization",
-      "name": "Ángel Ruiz Mago e Ilusionista",
-      "url": "https://angelruiz.world",
-      "telephone": "+34648055636",
-      "hasMap": "https://www.google.com/search?q=%C3%81ngel+Ruiz+Mago+e+Ilusionista&si=AE1YtOpq69kQPYJq7TIn_jext5SiMwQcb6Hqfr7QepP6tJJpjxxm8uN8Zj8gXbRThCA0dqOTKKnoP1rdWc4GqyqO2bKbWfqsHXjGeyQRTmrHnWHBn9wKhEzJxiJeiVnIQ6f7Qe-aM4TANzD10CaC73LbtE26xVuKIQ%3D%3D",
-      "sameAs": [
-        "https://www.google.com/search?q=%C3%81ngel+Ruiz+Mago+e+Ilusionista&si=AE1YtOpq69kQPYJq7TIn_jext5SiMwQcb6Hqfr7QepP6tJJpjxxm8uN8Zj8gXbRThCA0dqOTKKnoP1rdWc4GqyqO2bKbWfqsHXjGeyQRTmrHnWHBn9wKhEzJxiJeiVnIQ6f7Qe-aM4TANzD10CaC73LbtE26xVuKIQ%3D%3D",
-        "https://www.instagram.com/angellruuiz",
-        "https://www.tiktok.com/@angellruuiz",
-        "https://www.youtube.com/@angellruuiz"
-      ],
-      "priceRange": "€€€",
-      "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressRegion": "Comunidad de Madrid", "addressCountry": "ES" }
-    },
-    {
       "@type": "Service",
       "name": "Mago para Team Building en Madrid",
       "provider": {
@@ -363,7 +347,7 @@ export default function Page() {
         <div className="max-w-4xl mx-auto px-6">
           <div className="text-center mb-12">
             <h2 className="text-3xl font-[Cinzel] font-bold text-white uppercase tracking-wide">
-              Preguntas Frecuentes
+              Preguntas Frecuentes sobre Team Building con Magia
             </h2>
           </div>
           

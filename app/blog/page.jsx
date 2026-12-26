@@ -49,12 +49,6 @@ export default function BlogIndex() {
           "@context": "https://schema.org",
           "@graph": [
             {
-              "@type": "ProfessionalService",
-              "@id": "https://angelruiz.world/#organization",
-              "name": "Ángel Ruiz | Mago e Ilusionista",
-              "url": "https://angelruiz.world"
-            },
-            {
               "@type": "BreadcrumbList",
               "itemListElement": breadcrumbSchema.itemListElement
             },

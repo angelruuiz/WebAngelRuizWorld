@@ -89,30 +89,6 @@ export default async function BodasDetailPage() {
                     "@context": "https://schema.org",
                     "@graph": [
                         {
-                            "@type": "ProfessionalService",
-                            "@id": "https://angelruiz.world/#organization",
-                            "name": "Ángel Ruiz Mago e Ilusionista",
-                            "url": "https://angelruiz.world",
-                            "image": "https://angelruiz.world/images/foto-bio.webp",
-                            "telephone": "+34648055636",
-                            "hasMap": "https://www.google.com/search?q=%C3%81ngel+Ruiz+Mago+e+Ilusionista&si=AE1YtOpq69kQPYJq7TIn_jext5SiMwQcb6Hqfr7QepP6tJJpjxxm8uN8Zj8gXbRThCA0dqOTKKnoP1rdWc4GqyqO2bKbWfqsHXjGeyQRTmrHnWHBn9wKhEzJxiJeiVnIQ6f7Qe-aM4TANzD10CaC73LbtE26xVuKIQ%3D%3D",
-                            "sameAs": [
-                                "https://www.google.com/search?q=%C3%81ngel+Ruiz+Mago+e+Ilusionista&si=AE1YtOpq69kQPYJq7TIn_jext5SiMwQcb6Hqfr7QepP6tJJpjxxm8uN8Zj8gXbRThCA0dqOTKKnoP1rdWc4GqyqO2bKbWfqsHXjGeyQRTmrHnWHBn9wKhEzJxiJeiVnIQ6f7Qe-aM4TANzD10CaC73LbtE26xVuKIQ%3D%3D",
-                                "https://www.instagram.com/angellruuiz",
-                                "https://www.tiktok.com/@angellruuiz",
-                                "https://www.youtube.com/@angellruuiz"
-                            ],
-                            "priceRange": "€€€",
-                            "address": {
-                                "@type": "PostalAddress",
-                                "streetAddress": "Zona Noroeste",
-                                "addressLocality": "Torrelodones",
-                                "addressRegion": "Comunidad de Madrid",
-                                "postalCode": "28250",
-                                "addressCountry": "ES"
-                            }
-                        },
-                        {
                             ...serviceSchema,
                             "@type": "Service",
                             "@id": "https://angelruiz.world/particulares/bodas/#service",
@@ -356,7 +332,7 @@ export default async function BodasDetailPage() {
                     <div className="py-24 border-t border-white/5">
                         <div className="grid grid-cols-1 lg:grid-cols-2 gap-20">
                             <FadeIn>
-                                <h2 className="text-3xl font-[Cinzel] text-white mb-8">Preguntas Frecuentes</h2>
+                                <h2 className="text-3xl font-[Cinzel] text-white mb-8">Preguntas Frecuentes sobre Magia para Bodas</h2>
                                 <div className="space-y-4">
                                     {weddingFaqs.map((faq, index) => (
                                 <FAQItem key={index} faq={faq} />
@@ -371,10 +347,10 @@ export default async function BodasDetailPage() {
                                         <h3 className="text-white text-xl mb-2">¿Cuánto cuesta un mago para boda?</h3>
                                         <p className="text-slate-400 font-light text-sm">Guía completa de precios y formatos en Madrid.</p>
                                     </a>
-                                    <a href="/blog/ideas-originales-entretenimiento-bodas-madrid" className="block p-8 rounded-3xl bg-gradient-to-br from-[#111111] to-[#1a1a1a] border border-white/5 hover:border-[#d4a853]/30 transition-all">
-                                        <span className="text-[#d4a853] text-[10px] uppercase tracking-widest mb-3 block">Ideas Creativas</span>
-                                        <h3 className="text-white text-xl mb-2">10 Ideas de Entretenimiento</h3>
-                                        <p className="text-slate-400 font-light text-sm">Sorprende a tus invitados con detalles únicos.</p>
+                                    <a href="/blog/cuanto-cuesta-animacion-boda-madrid-comparativa" className="block p-8 rounded-3xl bg-gradient-to-br from-[#111111] to-[#1a1a1a] border border-white/5 hover:border-[#d4a853]/30 transition-all">
+                                        <span className="text-[#d4a853] text-[10px] uppercase tracking-widest mb-3 block">Comparativa Real</span>
+                                        <h3 className="text-white text-xl mb-2">Animación para Bodas: Comparativa</h3>
+                                        <p className="text-slate-400 font-light text-sm">Cómo elegir el mejor entretenimiento para tus invitados.</p>
                                     </a>
                                 </div>
                             </FadeIn>
@@ -424,8 +400,8 @@ export default async function BodasDetailPage() {
                                     <a href="/blog/cuanto-cuesta-mago-boda-madrid" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
                                         Leer guía completa de precios →
                                     </a>
-                                    <a href="/blog/mago-bodas-2027-madrid-reserva-fechas" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
-                                        ¿Te casas en 2027? Guía de fechas y tendencias →
+                                    <a href="/blog/mago-bodas-intimas-pequenas-madrid" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
+                                        ¿Celebras una boda íntima? Magia de cerca a medida →
                                     </a>
                                 </div>
                             </div>
@@ -434,24 +410,24 @@ export default async function BodasDetailPage() {
                             <div className="space-y-8">
                                 <h3 className="text-2xl md:text-3xl font-[Cinzel] text-white">Las Mejores Fincas para Bodas con Magia en Madrid</h3>
                                 <p className="text-slate-300 font-light text-lg leading-relaxed text-justify">
-                                    He tenido el privilegio de actuar en algunas de las fincas más exclusivas de Madrid y alrededores. La magia de cerca se adapta perfectamente tanto a jardines al aire libre como a salones interiores. Algunas de las zonas donde más actuamos:
+                                    He tenido el privilegio de actuar coordinado con wedding planners y maîtres en algunas de las fincas más exclusivas de la región. La <Link href="/mago-close-up-madrid" className="text-[#d4a853] hover:underline">magia de cerca itinerante</Link> se adapta tanto a jardines al aire libre como a salones interiores sin necesidad de escenario ni megafonía:
                                 </p>
                                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                                     <div className="bg-[#111111]/80 rounded-[2rem] p-8 border border-white/5 space-y-3">
-                                        <h4 className="text-white font-[Cinzel] text-lg">Sierra de Madrid</h4>
-                                        <p className="text-slate-400 font-light text-sm">Torrelodones, El Escorial, Cercedilla. Fincas con encanto rodeadas de naturaleza, perfectas para cócteles al aire libre.</p>
+                                        <h4 className="text-white font-[Cinzel] text-lg"><Link href="/mago-sierra-madrid" className="hover:text-[#d4a853] transition-colors">Sierra de Madrid</Link></h4>
+                                        <p className="text-slate-400 font-light text-sm"><Link href="/mago-torrelodones" className="text-slate-300 hover:text-[#d4a853]">Torrelodones</Link>, <Link href="/mago-el-escorial" className="text-slate-300 hover:text-[#d4a853]">El Escorial</Link>, <Link href="/mago-galapagar" className="text-slate-300 hover:text-[#d4a853]">Galapagar</Link>. Fincas rodeadas de naturaleza, perfectas para cócteles al aire libre.</p>
                                     </div>
                                     <div className="bg-[#111111]/80 rounded-[2rem] p-8 border border-white/5 space-y-3">
                                         <h4 className="text-white font-[Cinzel] text-lg">Zona Noroeste</h4>
-                                        <p className="text-slate-400 font-light text-sm">Las Rozas, Majadahonda, Pozuelo. Espacios exclusivos y bien comunicados para celebraciones de alto nivel.</p>
+                                        <p className="text-slate-400 font-light text-sm"><Link href="/mago-las-rozas" className="text-slate-300 hover:text-[#d4a853]">Las Rozas</Link>, <Link href="/mago-majadahonda" className="text-slate-300 hover:text-[#d4a853]">Majadahonda</Link>, <Link href="/mago-pozuelo" className="text-slate-300 hover:text-[#d4a853]">Pozuelo</Link>, <Link href="/mago-boadilla" className="text-slate-300 hover:text-[#d4a853]">Boadilla</Link>. Espacios exclusivos y bien comunicados.</p>
                                     </div>
                                     <div className="bg-[#111111]/80 rounded-[2rem] p-8 border border-white/5 space-y-3">
-                                        <h4 className="text-white font-[Cinzel] text-lg">Madrid Capital</h4>
-                                        <p className="text-slate-400 font-light text-sm">Retiro, Casa de Campo, La Quinta de los Molinos. Venues urbanos con personalidad y estilo.</p>
+                                        <h4 className="text-white font-[Cinzel] text-lg"><Link href="/mago-madrid" className="hover:text-[#d4a853] transition-colors">Madrid Capital</Link></h4>
+                                        <p className="text-slate-400 font-light text-sm">Palacetes y hoteles del Centro, Salamanca, Retiro y El Pardo con personalidad propia.</p>
                                     </div>
                                     <div className="bg-[#111111]/80 rounded-[2rem] p-8 border border-white/5 space-y-3">
                                         <h4 className="text-white font-[Cinzel] text-lg">Sur de Madrid</h4>
-                                        <p className="text-slate-400 font-light text-sm">Aranjuez, Ciempozuelos, Getafe. Fincas con historia y amplios jardines ideales para bodas grandes.</p>
+                                        <p className="text-slate-400 font-light text-sm">Aranjuez, Ciempozuelos y <Link href="/mago-getafe" className="text-slate-300 hover:text-[#d4a853]">Getafe</Link>. Fincas con historia y amplios jardines ideales para grandes enlaces.</p>
                                     </div>
                                 </div>
                                 <a href="/blog/mejores-fincas-bodas-madrid-magia" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
@@ -564,20 +540,9 @@ export default async function BodasDetailPage() {
                                 </p>
                             </div>
 
-                            {/* Fincas y Zonas de Bodas en Madrid */}
-                            <div className="space-y-6">
-                                <h3 className="text-2xl md:text-3xl font-[Cinzel] text-white">Fincas y Espacios para Bodas en Madrid y la Sierra</h3>
-                                <p className="text-slate-300 font-light text-base leading-relaxed text-justify">
-                                    Cada finca y hotel tiene su propio ritmo y acústica. Por eso trabajo habitualmente coordinado con wedding planners, maîtres y responsables de finca en <strong className="text-white font-normal">Madrid capital</strong> (palacetes y hoteles del centro, Salamanca y El Pardo), el <strong className="text-white font-normal">noroeste de Madrid</strong> (<Link href="/mago-torrelodones" className="text-[#d4a853] hover:underline">Torrelodones</Link>, <Link href="/mago-las-rozas" className="text-[#d4a853] hover:underline">Las Rozas</Link>, <Link href="/mago-pozuelo" className="text-[#d4a853] hover:underline">Pozuelo</Link>, <Link href="/mago-majadahonda" className="text-[#d4a853] hover:underline">Majadahonda</Link>, <Link href="/mago-boadilla" className="text-[#d4a853] hover:underline">Boadilla</Link>) y las fincas de la <Link href="/mago-sierra-madrid" className="text-[#d4a853] hover:underline">Sierra de Madrid</Link> (<Link href="/mago-el-escorial" className="text-[#d4a853] hover:underline">El Escorial</Link>, <Link href="/mago-galapagar" className="text-[#d4a853] hover:underline">Galapagar</Link>, Guadarrama).
-                                </p>
-                                <p className="text-slate-300 font-light text-base leading-relaxed text-justify">
-                                    Al ser <Link href="/mago-close-up-madrid" className="text-[#d4a853] hover:underline">magia de cerca itinerante</Link>, no necesito escenario ni megafonía que compita con la música del cóctel: me acerco a cada corrillo mientras disfrutáis de la sesión de fotos, y si contratáis cobertura completa, continúo mesa por mesa durante el banquete culminando con un efecto exclusivo para los novios.
-                                </p>
-                            </div>
-
                             {/* Por Qué Elegir a Ángel Ruiz */}
                             <div className="space-y-8">
-                                <h3 className="text-2xl md:text-3xl font-[Cinzel] text-white">¿Por Qué Elegir a Ángel Ruiz como Mago para Tu Boda en Madrid?</h3>
+                                <h3 className="text-2xl md:text-3xl font-[Cinzel] text-white">¿Por Qué Elegir a Ángel Ruiz para Tu Boda?</h3>
                                 <div className="bg-[#111111]/80 rounded-[2rem] p-10 border border-white/5">
                                     <ul className="space-y-4">
                                         {[
@@ -605,7 +570,7 @@ export default async function BodasDetailPage() {
                                     <Link href="/blog/cuanto-cuesta-mago-boda-madrid" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
                                         ¿Cuánto cuesta un mago para bodas? →
                                     </Link>
-                                    <Link href="/blog/timing-animacion-boda-madrid-coctel-banquete" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
+                                    <Link href="/blog/cuanto-dura-show-magia-evento-timing-madrid" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">
                                         Cómo encajar la magia en el timing →
                                     </Link>
                                     <Link href="/valoraciones" className="inline-flex items-center text-[#d4a853] hover:underline text-sm font-light gap-2">

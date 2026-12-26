@@ -58,7 +58,7 @@ Zonas gastronómicas como Chamberí (Ponzano), Malasaña, Chueca o el Barrio de 
 Celebrar en una terraza con vistas al skyline de la Gran Vía o de Madrid Río aporta una estética cosmopolita incomparable. La magia itinerante de pie se adapta a la perfección al flujo de invitados con una copa en la mano.
 
 ### C. Chalets y Casas Particulares en Zonas Residenciales
-Si prefieres una fiesta privada en casa, jardín o ático con barbacoa en zonas como **[Pozuelo](/mago-pozuelo)**, **[Majadahonda](/mago-majadahonda)** o **[Las Rozas](/mago-las-rozas)**, la experiencia se transforma en un club de magia clandestino sumamente exclusivo. Consulta los detalles de este formato en [mago en casa para cenas privadas y fiestas VIP](/blog/mago-en-casa-cenas-privadas-madrid-experiencia-vip).
+Si prefieres una fiesta privada en casa, jardín o ático con barbacoa en zonas como **[Pozuelo](/mago-pozuelo)**, **[Majadahonda](/mago-majadahonda)** o **[Las Rozas](/mago-las-rozas)**, la experiencia se transforma en un club de magia clandestino sumamente exclusivo. Consulta los detalles de este formato en [mago en casa para cenas privadas y fiestas VIP](/particulares/eventos).
 
 ### D. Locales de Eventos Polivalentes
 El alquiler de un local privado por horas con catering y barra libre permite integrar un show central de 60 minutos como momento cumbre de la noche, justo antes de dar paso a la sesión de DJ.
@@ -91,9 +91,9 @@ Para maximizar el impacto de la magia en tu fiesta de 30 años, sigue este crono
 
 Si estás organizando un cumpleaños para otra edad o un evento familiar diferente, también disponemos de formatos especializados:
 * [Ideas originales para celebrar cumpleaños diferentes de adultos en Madrid](/blog/celebrar-cumpleanos-diferente-madrid-adultos-ideas)
-* [Mago para cumpleaños de 40 años en Madrid: claves y formatos](/blog/mago-cumpleanos-40-anos-madrid-ideas)
+* [Mago para cumpleaños de 40 años en Madrid: claves y formatos](/particulares/fiestas-cumpleanos-madrid)
 * [Mago para cumpleaños de 50 años en Madrid: fiestas memorables](/blog/mago-para-cumpleanos-adultos-50-anos-madrid)
-* [Mago para cumpleaños de 60 años y celebraciones familiares](/blog/mago-para-cumpleanos-60-anos-madrid-fiestas-familiares)
+* [Mago para cumpleaños de 60 años y celebraciones familiares](/particulares/fiestas-cumpleanos-madrid)
 
 ---
 
@@ -106,4 +106,4 @@ Los fines de semana (viernes noche y sábados) son las fechas más cotizadas del
 > **Planes de boda:** Para aquellos que dan el siguiente paso y planean su enlace matrimonial, descubrid cómo transformar el cóctel de bienvenida con un [mago profesional de bodas en Madrid](/particulares/bodas).
 
 
-* **Cambio de década:** Descubre cómo organizamos también la magia en [cumpleaños de 40 años para adultos](/blog/mago-cumpleanos-40-anos-madrid-ideas).
+* **Cambio de década:** Descubre cómo organizamos también la magia en [cumpleaños de 40 años para adultos](/particulares/fiestas-cumpleanos-madrid).

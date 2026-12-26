@@ -77,23 +77,6 @@ export default async function EventosDetailPage() {
                     "@context": "https://schema.org",
                     "@graph": [
                         {
-                            "@type": "ProfessionalService",
-                            "@id": "https://angelruiz.world/#organization",
-                            "name": "Ángel Ruiz | Mago e Ilusionista",
-                            "url": "https://angelruiz.world",
-                            "image": "https://angelruiz.world/images/foto-bio.webp",
-                            "telephone": "+34648055636",
-                            "priceRange": "€€€",
-                            "address": {
-                                "@type": "PostalAddress",
-                                "streetAddress": "Zona Noroeste",
-                                "addressLocality": "Torrelodones",
-                                "addressRegion": "Comunidad de Madrid",
-                                "postalCode": "28250",
-                                "addressCountry": "ES"
-                            }
-                        },
-                        {
                             ...serviceSchema,
                             "@type": "Service",
                             "@id": "https://angelruiz.world/particulares/eventos/#service"
@@ -328,7 +311,7 @@ export default async function EventosDetailPage() {
                     </section>
 
                     <section className="border-t border-white/5 pt-16 mt-16">
-                        <h2 className="text-3xl font-[Cinzel] text-white mb-12 text-center uppercase tracking-widest">Preguntas Frecuentes</h2>
+                        <h2 className="text-3xl font-[Cinzel] text-white mb-12 text-center uppercase tracking-widest">Preguntas Frecuentes sobre Magia para Eventos Privados</h2>
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
                             {faqs.map((faq, index) => (
                                 <div key={index} className="bg-slate-900/40 p-8 rounded-xl border border-white/10 hover:border-amber-500/20 transition-colors">
@@ -343,9 +326,9 @@ export default async function EventosDetailPage() {
                     <section className="border-t border-white/5 pt-16 mt-16 pb-8">
                         <h2 className="text-3xl font-[Cinzel] text-white mb-10 text-center uppercase tracking-widest">Inspiración para tu Fiesta</h2>
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
-                            <Link href="/blog/ideas-entretenimiento-fiestas-privadas-madrid" className="group bg-slate-900/40 p-8 rounded-xl border border-slate-800 hover:border-amber-500/30 transition-all">
+                            <Link href="/blog/celebrar-cumpleanos-diferente-madrid-adultos-ideas" className="group bg-slate-900/40 p-8 rounded-xl border border-slate-800 hover:border-amber-500/30 transition-all">
                                 <p className="text-amber-500 text-[10px] uppercase font-bold tracking-tighter mb-2">Entretenimiento</p>
-                                <h3 className="text-white font-[Cinzel] text-lg group-hover:text-amber-400 transition-colors">Ideas de entretenimiento para fiestas privadas en Madrid</h3>
+                                <h3 className="text-white font-[Cinzel] text-lg group-hover:text-amber-400 transition-colors">Ideas para celebrar una fiesta o cumpleaños diferente en Madrid</h3>
                             </Link>
                             <Link href="/particulares/despedidas-soltera-madrid" className="group bg-slate-900/40 p-8 rounded-xl border border-slate-800 hover:border-amber-500/30 transition-all">
                                 <p className="text-amber-500 text-[10px] uppercase font-bold tracking-tighter mb-2">Despedidas</p>

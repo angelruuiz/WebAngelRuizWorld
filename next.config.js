@@ -34,6 +34,7 @@ const nextConfig = {
                 source: '/butrero/',
                 destination: '/butrero/index.html',
             },
+
         ];
     },
     async redirects() {
@@ -60,17 +61,17 @@ const nextConfig = {
             },
             {
                 source: '/blog/mago-comuniones-madrid',
-                destination: '/blog/mago-comuniones-madrid-guia',
+                destination: '/particulares/comuniones',
                 permanent: true,
             },
             {
                 source: '/blog/team-building-magia-madrid',
-                destination: '/blog/team-building-madrid-actividades-empresas',
+                destination: '/empresas/mago-team-building-madrid',
                 permanent: true,
             },
             {
                 source: '/blog/cenas-empresa-originales-madrid',
-                destination: '/blog/ideas-cenas-empresa-madrid-originales',
+                destination: '/blog/cenas-empresa-originales-madrid-ideas-magia',
                 permanent: true,
             },
             {
@@ -182,6 +183,77 @@ const nextConfig = {
             {
                 source: '/blog/magia-de-cerca-madrid-eventos-bodas',
                 destination: '/mago-close-up-madrid',
+                permanent: true,
+            },
+            // Poda SEO Dic 2026: redirecciones 301 estrictas 1:1 (el resto de posts dados de baja devuelven 410 Gone en middleware)
+            {
+                source: '/blog/team-building-madrid-actividades-empresas',
+                destination: '/empresas/mago-team-building-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/como-organizar-cena-navidad-empresa-madrid-guia',
+                destination: '/empresas/mago-cenas-empresa-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/ideas-cenas-empresa-madrid-originales',
+                destination: '/blog/cenas-empresa-originales-madrid-ideas-magia',
+                permanent: true,
+            },
+            {
+                source: '/blog/mago-para-stands-ferias-ifema-madrid',
+                destination: '/empresas/mago-ferias-congresos-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/coctel-fin-de-ano-empresa-madrid-ideas-animacion',
+                destination: '/empresas/mago-cenas-empresa-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/dinamizacion-coctel-copa-navidad-oficina-madrid',
+                destination: '/empresas/mago-cenas-empresa-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/mago-fiesta-fin-de-ano-nochevieja-madrid',
+                destination: '/empresas/mago-cenas-empresa-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/mago-mentalista-madrid-eventos-corporativos',
+                destination: '/blog/diferencias-mago-mentalista-que-contratar',
+                permanent: true,
+            },
+            {
+                source: '/blog/magia-de-cerca-vs-escenario',
+                destination: '/mago-close-up-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/mago-congresos-medicos-convenciones-madrid',
+                destination: '/empresas/mago-ferias-congresos-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/mentalismo-captar-leads-ferias-ifema-madrid',
+                destination: '/empresas/mago-ferias-congresos-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/mago-cumpleanos-40-anos-madrid-ideas',
+                destination: '/particulares/fiestas-cumpleanos-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/mago-para-cumpleanos-60-anos-madrid-fiestas-familiares',
+                destination: '/particulares/fiestas-cumpleanos-madrid',
+                permanent: true,
+            },
+            {
+                source: '/blog/requisitos-tecnicos-espacio-mago-boda-evento-madrid',
+                destination: '/contratar-mago-madrid',
                 permanent: true,
             },
         ];

@@ -50,7 +50,7 @@ Cuando los adultos asisten a una celebración, el objetivo principal es conversa
 En función del espacio elegido en Madrid para la fiesta, la actuación se adapta con total versatilidad:
 
 ### 1. Fiestas en Chalets y Jardines Privados (Pozuelo, Las Rozas, Majadahonda, La Moraleja)
-Durante el cóctel al aire libre o en el porche, me desplazo entre los corrillos mientras los invitados toman una copa. Posteriormente, podemos reunir a todos en el salón para un pase central de mentalismo y magia de sobremesa. Si buscas ideas para celebrarlo en casa, consulta nuestra guía de [mago a domicilio para cenas privadas en Madrid](/blog/mago-en-casa-cenas-privadas-madrid-experiencia-vip).
+Durante el cóctel al aire libre o en el porche, me desplazo entre los corrillos mientras los invitados toman una copa. Posteriormente, podemos reunir a todos en el salón para un pase central de mentalismo y magia de sobremesa. Si buscas ideas para celebrarlo en casa, consulta nuestra guía de [mago a domicilio para cenas privadas en Madrid](/particulares/eventos).
 
 ### 2. Cenas en Restaurantes o Espacios Reservados en Madrid Capital
 En restaurantes del Barrio de Salamanca, Chamberí o el centro de Madrid, la magia se realiza durante los postres o entre platos, adaptándose al ritmo del servicio del restaurante sin interferir con los camareros. Descubre cómo coordinarlo en nuestra guía sobre [magia en restaurante para cumpleaños de adultos en Madrid](/blog/magia-restaurante-cumpleanos-adultos-madrid).
@@ -58,7 +58,7 @@ En restaurantes del Barrio de Salamanca, Chamberí o el centro de Madrid, la mag
 ### 3. Fiestas Especiales por Cambio de Década
 Cada hito vital tiene su propio carácter:
 - **30 y 40 Años**: Fiestas con amigos de alto dinamismo. Consulta más ideas en nuestra guía de [celebrar un cumpleaños diferente en Madrid](/blog/celebrar-cumpleanos-diferente-madrid-adultos-ideas).
-- **50 y 60 Años**: Grandes reuniones familiares intergeneracionales. Lee los detalles de [mago para 60 cumpleaños en Madrid](/blog/mago-para-cumpleanos-60-anos-madrid-fiestas-familiares).
+- **50 y 60 Años**: Grandes reuniones familiares intergeneracionales. Lee los detalles de [mago para 60 cumpleaños en Madrid](/particulares/fiestas-cumpleanos-madrid).
 
 ---
 
@@ -82,4 +82,4 @@ Si deseas consultar disponibilidad y solicitar un presupuesto a tu medida para t
 > **Magia en cócteles de boda:** La cercanía y el humor inteligente que cautivan en los 50 cumpleaños son la fórmula perfecta para enamorar a los invitados en un [cóctel de boda en Madrid con magia](/particulares/bodas).
 
 
-* **Otras celebraciones de cumpleaños:** Consulta también ideas para [fiestas de 30 años en Madrid](/blog/mago-cumpleanos-30-anos-madrid-fiestas-adultos) y [celebraciones de 40 cumpleaños con magia](/blog/mago-cumpleanos-40-anos-madrid-ideas).
+* **Otras celebraciones de cumpleaños:** Consulta también ideas para [fiestas de 30 años en Madrid](/blog/mago-cumpleanos-30-anos-madrid-fiestas-adultos) y [celebraciones de 40 cumpleaños con magia](/particulares/fiestas-cumpleanos-madrid).

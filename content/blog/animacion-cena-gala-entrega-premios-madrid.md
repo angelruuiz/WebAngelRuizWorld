@@ -83,4 +83,4 @@ Explora también nuestras opciones de [mago para ferias y congresos en IFEMA](/e
 ¿Quieres sorprender a tus invitados con una experiencia única de magia y mentalismo? [Pide presupuesto directo sin compromiso](/contratar-mago-madrid) o contacta por WhatsApp para resolver tus dudas al instante.
 
 
-* **Celebraciones institucionales:** Si el evento conmemora una fecha especial de la compañía, descubre nuestras opciones de [magia para aniversarios de empresa](/blog/mago-aniversario-empresa-madrid).
+* **Celebraciones institucionales:** Si el evento conmemora una fecha especial de la compañía, descubre nuestras opciones de [magia para aniversarios de empresa](/empresas).

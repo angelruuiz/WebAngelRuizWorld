@@ -10,6 +10,7 @@ const ContactFormModal = dynamic(() => import('@/components/Modals').then(mod =>
 const VideoShowModal = dynamic(() => import('@/components/VideoShowModal'), { ssr: false });
 
 import LiquidGlassForm from '@/components/LiquidGlassForm';
+import { getExperienceYears } from '@/lib/googleReviews';
 
 const HERO_SLIDES = [
     {
@@ -100,7 +101,7 @@ const HeroClient = ({ onOpenVideo, onOpenContact, reviewsStats }) => {
                     
                     {/* Propuesta de valor limpia y editorial */}
                     <p className="text-slate-200 text-sm sm:text-base md:text-lg leading-relaxed max-w-lg mb-4 font-light drop-shadow">
-                        Magia de cerca, cara a cara y con ese punto pícaro que rompe el hielo al instante. <strong className="text-amber-300 font-semibold">+12 años</strong> creando momentos imposibles directamente en las manos de tus invitados.
+                        Magia de cerca, cara a cara y con ese punto pícaro que rompe el hielo al instante. <strong className="text-amber-300 font-semibold">{getExperienceYears()} años</strong> creando momentos imposibles directamente en las manos de tus invitados.
                     </p>
 
                     {/* Prueba social verificada con Google Reviews */}

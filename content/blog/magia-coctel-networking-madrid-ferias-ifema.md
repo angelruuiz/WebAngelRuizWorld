@@ -81,14 +81,14 @@ Realizamos servicios de dinamización y networking en los principales centros de
 Para consultar disponibilidad en el calendario de ferias de IFEMA o solicitar una propuesta detallada, visita la sección de [mago para ferias y congresos en Madrid](/empresas/mago-ferias-congresos-madrid) o solicita presupuesto.
 
 
-Descubre más sobre cómo [captar clientes en stands de IFEMA con mentalismo](/blog/mentalismo-captar-leads-ferias-ifema-madrid) y las soluciones de [magia para empresas en Madrid](/empresas).
+Descubre más sobre cómo [captar clientes en stands de IFEMA con mentalismo](/empresas/mago-ferias-congresos-madrid) y las soluciones de [magia para empresas en Madrid](/empresas).
 
 ¿Quieres sorprender a tus invitados con una experiencia única de magia y mentalismo? [Pide presupuesto directo sin compromiso](/contratar-mago-madrid) o contacta por WhatsApp para resolver tus dudas al instante.
 
 > **Networking nocturno:** Tras la jornada ferial en IFEMA, lleva el asombro a vuestra velada con un [espectáculo de magia en cenas de empresa](/empresas/mago-cenas-empresa-madrid).
 
 
-* **Atracción en recintos feriales:** Conoce cómo multiplicar tus visitas al espacio ferial con un [mago para stands en ferias de IFEMA](/blog/mago-para-stands-ferias-ifema-madrid).
+* **Atracción en recintos feriales:** Conoce cómo multiplicar tus visitas al espacio ferial con un [mago para stands en ferias de IFEMA](/empresas/mago-ferias-congresos-madrid).
 
 
-* **Atracción de clientes:** Conoce técnicas de impacto en [mentalismo para captar leads en ferias de IFEMA](/blog/mentalismo-captar-leads-ferias-ifema-madrid).
+* **Atracción de clientes:** Conoce técnicas de impacto en [mentalismo para captar leads en ferias de IFEMA](/empresas/mago-ferias-congresos-madrid).
