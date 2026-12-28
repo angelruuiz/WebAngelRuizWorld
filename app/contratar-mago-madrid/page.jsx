@@ -5,12 +5,12 @@ import Link from 'next/link';
 import NavFooterClient from '@/components/NavFooterClient';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import CorporateLogosBar from '@/components/CorporateLogosBar';
+import BioCarousel from '@/components/BioCarousel';
 import galleryBlurs from '@/public/images/gallery-blurs.json';
 
 const ContactButtonClient = dynamic(() => import('@/components/ContactButtonClient'), { ssr: false });
 const MagicCursor = dynamic(() => import('@/components/VisualEffects').then(mod => mod.MagicCursor), { ssr: false });
 const ParticleBackground = dynamic(() => import('@/components/VisualEffects').then(mod => mod.ParticleBackground), { ssr: false });
-const BioCarousel = dynamic(() => import('@/components/BioCarousel'), { ssr: false });
 
 export const metadata = {
     title: { absolute: 'Contratar Mago en Madrid | Precios 2026 y Reserva Directa' },

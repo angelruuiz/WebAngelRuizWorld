@@ -30,9 +30,6 @@ const pageLastModifiedDates = {
   'https://angelruiz.world/mago-getafe': new Date('2026-09-03T04:51:55+02:00'),
   'https://angelruiz.world/mago-alcobendas': new Date('2026-09-03T04:51:55+02:00'),
   'https://angelruiz.world/particulares/despedidas-soltera-madrid': new Date('2026-12-26T12:30:00+01:00'),
-  'https://angelruiz.world/privacidad': new Date('2026-09-14T18:33:43+02:00'),
-  'https://angelruiz.world/cookies': new Date('2026-09-19T19:50:21+02:00'),
-  'https://angelruiz.world/aviso-legal': new Date('2026-09-14T18:33:43+02:00'),
 };
 
 export default function sitemap() {
@@ -267,24 +264,6 @@ export default function sitemap() {
       changeFrequency: 'weekly',
       priority: 0.9,
       images: ['https://angelruiz.world/images/fiesta-eventos-madrid.webp'],
-    },
-    {
-      url: 'https://angelruiz.world/privacidad',
-      lastModified: pageLastModifiedDates['https://angelruiz.world/privacidad'],
-      changeFrequency: 'yearly',
-      priority: 0.3,
-    },
-    {
-      url: 'https://angelruiz.world/cookies',
-      lastModified: pageLastModifiedDates['https://angelruiz.world/cookies'],
-      changeFrequency: 'yearly',
-      priority: 0.3,
-    },
-    {
-      url: 'https://angelruiz.world/aviso-legal',
-      lastModified: pageLastModifiedDates['https://angelruiz.world/aviso-legal'],
-      changeFrequency: 'yearly',
-      priority: 0.3,
     },
   ];
 

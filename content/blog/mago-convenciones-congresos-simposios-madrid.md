@@ -4,9 +4,8 @@ title: >-
   Grandes Audiencias
 date: '2026-07-22'
 excerpt: >-
-  Eleva el impacto de convenciones, simposios y congresos corporativos en Madrid
-  con intervenciones de magia de escenario y mentalismo conceptual diseñadas
-  para auditorios de 100 a 1.000 personas.
+  Eleva convenciones, simposios y congresos en Madrid con magia de escenario y
+  mentalismo conceptual diseñados para auditorios de 100 a 1.000 personas.
 category: Empresas
 readTime: 9 MIN
 image: /images/angel-ruiz-mago-corporativo.webp

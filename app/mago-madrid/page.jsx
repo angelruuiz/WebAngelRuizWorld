@@ -2,6 +2,7 @@ import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import NavFooterClient from '@/components/NavFooterClient';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import BioCarousel from '@/components/BioCarousel';
 import { getGoogleReviewsStats } from '@/lib/googleReviews';
 
 export const revalidate = 86400;
@@ -9,7 +10,6 @@ export const revalidate = 86400;
 const ContactButtonClient = dynamic(() => import('@/components/ContactButtonClient'), { ssr: false });
 const MagicCursor = dynamic(() => import('@/components/VisualEffects').then(mod => mod.MagicCursor), { ssr: false });
 const ParticleBackground = dynamic(() => import('@/components/VisualEffects').then(mod => mod.ParticleBackground), { ssr: false });
-const BioCarousel = dynamic(() => import('@/components/BioCarousel'), { ssr: false });
 
 export const metadata = {
     title: { absolute: 'Mago en Madrid Profesional | Bodas y Empresas · Ángel Ruiz' },
@@ -185,7 +185,7 @@ export default async function MagoMadridPage() {
                             </div>
                             <div className="p-6 rounded-2xl bg-slate-900/40 border border-white/10">
                                 <h3 className="text-amber-400 font-[Cinzel] font-bold text-base uppercase mb-2">Show Participativo de Salón</h3>
-                                <p>Pensado para cumpleaños de adultos, comuniones o cierres de cena donde todos los asistentes disfrutan a la vez de un espectáculo de 35 a 60 minutos con humor inteligente y mentalismo.</p>
+                                <p>Pensado para cumpleaños de adultos, comuniones, convenciones o cierres de cena donde todos los asistentes disfrutan a la vez de un espectáculo de 35 a 60 minutos con humor inteligente, mentalismo o formato de <Link href="/empresas/mago-conferenciante-madrid" className="text-amber-400 hover:underline">mago conferenciante</Link>.</p>
                             </div>
                         </div>
                         <div className="mt-6 p-5 rounded-2xl bg-amber-500/5 border border-amber-500/20 flex flex-col sm:flex-row items-center justify-between gap-4">

@@ -4,11 +4,11 @@ import FAQItem from '@/components/FAQItem';
 import Link from 'next/link';
 import NavFooterClient from '@/components/NavFooterClient';
 import Breadcrumbs from '@/components/Breadcrumbs';
+import BioCarousel from '@/components/BioCarousel';
 
 const ContactButtonClient = dynamic(() => import('@/components/ContactButtonClient'), { ssr: false });
 const MagicCursor = dynamic(() => import('@/components/VisualEffects').then(mod => mod.MagicCursor), { ssr: false });
 const ParticleBackground = dynamic(() => import('@/components/VisualEffects').then(mod => mod.ParticleBackground), { ssr: false });
-const BioCarousel = dynamic(() => import('@/components/BioCarousel'), { ssr: false });
 import galleryBlurs from '@/public/images/gallery-blurs.json';
 
 export const metadata = {

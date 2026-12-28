@@ -4,9 +4,8 @@ title: >-
   Dinamización
 date: '2026-08-02'
 excerpt: >-
-  Descubre cómo dinamizar la Summer Party o fiesta de verano de tu empresa en
-  Madrid con magia de cóctel, mentalismo al aire libre y experiencias
-  interactivas que refuerzan el team building.
+  Dinamiza la Summer Party de tu empresa en Madrid con magia de cóctel y
+  mentalismo al aire libre: experiencias interactivas de team building.
 category: Empresas
 readTime: 8 MIN
 image: /images/magia-al-aire-libre-eventos-madrid.webp

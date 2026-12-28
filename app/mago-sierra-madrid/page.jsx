@@ -225,6 +225,8 @@ export default async function MagoSierraMadridHub() {
                                             sizes="(max-width: 768px) 100vw, 33vw"
                                             placeholder="blur"
                                             blurDataURL={galleryBlurs[item.src]}
+                                            priority={idx === 0}
+                                            fetchPriority={idx === 0 ? "high" : undefined}
                                         />
                                         <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-80" />
                                         <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-slate-950/85 backdrop-blur-md border border-amber-400/30 text-amber-300 text-[10px] font-semibold uppercase tracking-wider">

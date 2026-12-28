@@ -2,7 +2,7 @@
 title: 'Mago para Cumpleaños de 30 Años en Madrid | Ideas Originales, Precios y Magia de Cerca'
 date: '2026-09-11'
 excerpt: >-
-  Descubre cómo celebrar tu fiesta de 30 cumpleaños en Madrid con magia de cerca y mentalismo participativo. Planes originales en locales, terrazas o casa, con tarifa transparente de 300€.
+  Celebra tu 30 cumpleaños en Madrid con magia de cerca y mentalismo participativo. Planes originales en locales, terrazas o casa desde 300€.
 author: Ángel Ruiz
 image: /images/foto-bio.webp
 tags:

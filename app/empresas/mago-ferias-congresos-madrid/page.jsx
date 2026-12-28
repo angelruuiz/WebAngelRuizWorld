@@ -366,7 +366,7 @@ export default function Page() {
           <h2 className="text-3xl md:text-4xl font-[Cinzel] font-bold text-white uppercase tracking-wide mb-4">
             Maximiza el Tráfico de tu Stand en <span className="text-amber-400">IFEMA</span>
           </h2>
-          <p className="text-base text-slate-300 mb-8 max-w-xl mx-auto font-light">Consulta disponibilidad por jornadas para ferias, congresos y exposiciones en Madrid.</p>
+          <p className="text-base text-slate-300 mb-8 max-w-xl mx-auto font-light">Consulta disponibilidad por jornadas para ferias, congresos y exposiciones en Madrid. ¿Buscas además una ponencia o cierre en auditorio? Descubre el formato de <Link href="/empresas/mago-conferenciante-madrid" className="text-amber-400 hover:underline font-medium">mago conferenciante para empresas</Link>.</p>
           <div className="mb-10 text-left">
             <CorporateInlineForm title="Solicitar Dinamización para Ferias o Stands" subtitle="Capta leads y maximiza el tráfico a tu stand en IFEMA y congresos" />
           </div>

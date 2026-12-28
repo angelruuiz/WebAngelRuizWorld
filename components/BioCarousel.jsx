@@ -46,7 +46,7 @@ export default function BioCarousel({
 
     return (
         <div ref={containerRef} className={`relative w-full h-full ${aspectRatio ? aspectRatio : ""} overflow-hidden ${className}`}>
-            <AnimatePresence mode="popLayout">
+            <AnimatePresence initial={false} mode="popLayout">
                 <motion.div
                     key={index}
                     initial={{ opacity: 0, scale: 1.05 }}
@@ -63,6 +63,7 @@ export default function BioCarousel({
                         className="absolute inset-0 w-full h-full object-cover object-[center_20%]"
                         sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 600px"
                         priority={priority}
+                        fetchPriority={priority ? "high" : undefined}
                     />
                 </motion.div>
             </AnimatePresence>

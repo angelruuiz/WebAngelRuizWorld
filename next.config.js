@@ -270,6 +270,15 @@ const nextConfig = {
                 ],
             },
             {
+                source: '/(marinagodar|butrero|multiplicar-galeria)(.*)',
+                headers: [
+                    {
+                        key: 'X-Robots-Tag',
+                        value: 'noindex, nofollow',
+                    },
+                ],
+            },
+            {
                 source: '/(.*)',
                 headers: [
                     {

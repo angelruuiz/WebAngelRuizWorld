@@ -2,7 +2,7 @@
 title: '¿Cuánto Dura un Show de Magia para Eventos? Guía para Encajarlo en el Timing de tu Fiesta'
 date: '2026-06-29'
 excerpt: >-
-  Descubre la duración óptima de una actuación de magia según el tipo de evento (bodas, empresas, cumpleaños o cenas privadas en Madrid) y aprende a sincronizarla con el catering y la música.
+  Duración óptima de un show de magia según tu evento (bodas, empresas o cenas en Madrid) y cómo encajarlo con el cóctel, el catering y la música.
 category: Consejos
 readTime: 8 MIN
 image: /images/espectaculo-magia-madrid.webp

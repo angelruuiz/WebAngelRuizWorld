@@ -33,18 +33,18 @@ export default function robots() {
       ...AI_BOTS.map((bot) => ({
         userAgent: bot,
         allow: '/',
-        disallow: ['/admin', '/api', '/panel'],
+        disallow: ['/admin', '/api', '/panel', '/cdn-cgi/'],
       })),
       // Bots de imágenes y búsqueda
       ...SEARCH_IMAGE_BOTS.map((bot) => ({
         userAgent: bot,
         allow: '/',
-        disallow: ['/admin', '/api', '/panel'],
+        disallow: ['/admin', '/api', '/panel', '/cdn-cgi/'],
       })),
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/admin', '/api', '/panel'],
+        disallow: ['/admin', '/api', '/panel', '/cdn-cgi/'],
       },
     ],
     sitemap: [

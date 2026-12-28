@@ -2,7 +2,7 @@
 title: 'Magia con Móviles y Tecnología en Madrid: La Nueva Frontera para Eventos de Empresa'
 meta_title: 'Magia con Móviles y Tecnología para Eventos de Empresa en Madrid'
 date: '2026-10-20'
-excerpt: 'Descubre cómo la magia digital y con smartphones revoluciona los eventos corporativos en Madrid: efectos interactivos en las pantallas de los asistentes, networking y alto impacto de marca.'
+excerpt: 'Magia digital y con smartphones para eventos de empresa en Madrid: efectos interactivos en las pantallas de los asistentes, networking e impacto de marca.'
 author: Ángel Ruiz
 image: /images/evento-angel-ruiz-magia.webp
 category: Empresas

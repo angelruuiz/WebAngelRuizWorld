@@ -365,7 +365,7 @@ export default function Page() {
           <h2 className="text-3xl md:text-4xl font-[Cinzel] font-bold text-white uppercase tracking-wide mb-4">
             Impulsa la Unión de tu <span className="text-amber-400">Equipo</span>
           </h2>
-          <p className="text-base text-slate-300 mb-8 max-w-xl mx-auto font-light">Diseñamos dinámicas de team building a medida para grupos de 10 a más de 200 personas en Madrid.</p>
+          <p className="text-base text-slate-300 mb-8 max-w-xl mx-auto font-light">Diseñamos dinámicas de team building a medida para grupos de 10 a más de 200 personas en Madrid, combinables con sesiones de <Link href="/empresas/mago-conferenciante-madrid" className="text-amber-400 hover:underline font-medium">mago conferenciante y keynote corporativa</Link>.</p>
           <div className="mb-10 text-left">
             <CorporateInlineForm title="Solicitar Taller o Dinámica de Team Building" subtitle="Personalización según el número de participantes y objetivos" />
           </div>
